@@ -4,6 +4,44 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-11-28T21:25:28.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3RQSGI1Rm9SNTh6NkkzaHVJV0hiRVNaR3hnbUFhSE9GTHFBVThOMUtkQmtKMEVDYjBsbEhPa3ZQeDJweTdIbThnWDZzbVgtSDR4UmNpQmNvWjctYVpseWs3R3hDYVE5X0RLWUtxYlNhbWlSTG9EeVNhTDE2eU5iUkx3LUwwTE03XzU1VFlDY25tYXB3MEt5aVFTSV9Fb2RsNlg3UW04QnF5Y1I4OHc?oc=5",
+        "title": "Rosja atakuje w Ukrainie. Jest alert RCB dla mieszkańców Lubelszczyzny",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-11-28T21:24:46.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDRkWHZyWFdrTVJGcWtsNzNOcE4tMVNTN0lmcFZ5X1N6dWxIc3ladW1qdmdwZGVRaG14Zmt2Z3ZRNkxXdm9JdDQ2TzJoRV85ZENvRGdNajhmb2g4OFR2MlU0RURYTDBFM0xHZjR1UWUzVGRQekdFN1JvcDl3UUNsOW9sX3YzSU15OTBtOXJR?oc=5",
+        "title": "Rosyjski atak w Ukrainie. Kolejny alert RCB",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-11-28T20:21:42.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLW5QVkJMTVBCTEtuRURnYkJRaUp5Qlh2UTNzeEduZW1wTzVFOTRDWGVqV3g3YXVBa3hBWTlobndjdjRad3ZlWFp1Y3hnSmtVWnFsQkNzSmUxUXdibHlYVTVnclpmWmZFVk8xTE1jSU1qck9rMkhRbFVTVWpKYmpWQ0MwMUVUdjEzNUpHVG54RQ?oc=5",
+        "title": "Chiński złom spada z kosmosu, może przelecieć nad Polską. Nowy komunikat POLSA",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-11-28T11:49:00.000Z",
         "cat": "weather",
         "sev": 2,
@@ -12,6 +50,16 @@
         "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-11-28T09:22:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFpLeEdKU3RsZWxfWEpoanFPUGN2SVZGWmlzckdTeFRwVVNocTNqWnNEaGpkQzItOV9vOTJ2QUFEa3BKaW82Mk5qUzhLcXcyeVVZWTJfbkxMOEVIRnJmMElGYjVYQ3lIWnUwcXI1M3lzeXJZMmN5QXotQzM1Z0czOHlqNThDTjlQWEdoTDlFSXZvRjloNWNKV3czOFhLa21sbWoySTlUTXMwWG5hbXlQMw?oc=5",
+        "title": "Rosyjski sabotaż w Europie. Eksperci wskazują na te kraje, wśród nich Polska",
+        "official": false,
+        "forYou": ""
       },
       {
         "at": "2026-11-28T08:19:00.000Z",
@@ -174,57 +222,33 @@
         "title": "Cicha epidemia. Jak siedzący tryb życia powoli nas zabija. Wyniki badań zaskoczyły nawet naukowców",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T06:21:28.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmlDd2NKbjlpZlZZbUtPNXp3djlfbGtzc1Z5ZUdWdThaN1h1OXBXb3czSUEwUld1WGxJUlNGS3RDdmtmUlhwZ1B5RGp1bzlvbXFlbzBhcDEwcTB5U2Yzd0lFLUF6MENGUmttWnh3bkdOU01fbmkzQktjVGxOczQzb2xHZ2NVZjFFdzVjWWN0YWtIYmh3NjU4UlJB?oc=5",
-        "title": "Alert RCB usprawiedliwi nieobecność w pracy? Padł apel do władz",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-11-26T19:17:59.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejRCd1BDZHQ3TkVGT2c1TC1yajdsZTZSb2JFX2toQ0gtcU9RemFxQXc0SUVYVHE1VUx3WXBpeGN3dXp3aGVBWVBMb0tXOFVaLXNVSEpUQ2hLQXQ0VWYtRG1mNzNZa1NScjFfVUFuS3ZOdjJSZXhCX1BfdmJTYk1kRm0xTlJfaHlNYy1WcUpiT0sxdTBLVGhGdS1UMF9YYzNaV0VGeWFoRQ?oc=5",
-        "title": "Plaga kiły. W Polsce wykryto ją u dzieci, w Niemczech padł rekord zakażeń",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-26T16:12:05.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZzNXMnBXTzJsdXI5VkN1d1kyeHRJTGcxMjIwc092SWp3bDNaN2UzVDM1bzAxUlNhQVcyX3ROX3o2Vm96UVlwMllHTzZyYWtQUUNPVnRHM042Y0xINzVub3RrLVFDU1ZsOGE2QUh5NXotZktENU9YTTRnY0stY2lYOE1yazFwa3d1Y0k3c3pqWUUwQWVkOTI0c1ZHcjlmaEJwWGQzcWgweEN4OUh5a1JCT3NXSlZwbTNwN2ttay1PQ2VxRkFUeFdyVndZZ3F5QTdzMWNGNzFWQUg4cmF6ZVA5QWFrY1RQQ25DMWtnRnExbFlkYXR4Wk5JRXRlQ0NGTzhKVnNwNlRVTEdBLXNMc19oZQ?oc=5",
-        "title": "Sztuczna inteligencja w służbie polskiego wojska. Nowy kontrakt z Palantirem",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-26T15:16:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaXVod0NWaHZKalo5TUhEU0NHcVdKUjAzWmNxMTNEdFZaNzZJV1lGSEd5YlpSMHFmOEVNd1UyWVZtbEF4LXQyTWZMRjNtSnBhWll1alJhNlZyY3R1OHhROG9DYTZaLVFrbHB2MkxVOFMwZ2ZsUm9nSWZSbGN2YWQ1ZDNmVmdhQW0zV2kxV3lEeVBjcXVVOTlOSXVZZk9UUlFpTzRhRHBQeU1tSUNiYjYtckpzNDVMaWM2?oc=5",
-        "title": "Zamach w Krakowie. Prokuratura ujawnia szczegóły śledztwa. Przesłuchano już około 250 świadków",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-28T14:36:02.417Z"
+    "updatedAt": "2026-11-28T21:56:36.077Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-11-28T21:20:13.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Euro Weekly News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHFHN3A2QllYTDdteEp6Qm1McUpHRjlqNFA0b3FDR2FuQkV3UnpfV19uU094aExlWUdxR1FkRml3VzBwSkUwSHZkeGlxd052YXJXR0ZhZGxzM1JQQzlKdUM0YjNsdzRWcWdSUDYxQlh4THNpbHcwVk1jS2NzZDJkWUJNTjd6NF9DQWl4aFNoQXNVR1lPdzM2UVU0R0E?oc=5",
+        "title": "Winter power cuts: How to keep Spanish homes warm and safe",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-28T18:42:22.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WSAU",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVJWRm1DREp4N05qTWVmVGNVNWpRd05UUExMYlhfM2toVTlZMC1NcVFVYXRhYm5uOGoxOXdBTEVZTWF4TFZRNVU1aGZPcWtCRGQ5RTl6TW9hT0UwTXo1NnVpVHgwazhmX0xUMU9RQmQ4bnBMMzRiM3RvQnQtV3loSWtWUEl3MUJPODU5MXBzbjk?oc=5",
+        "title": "UK pensions department says cyberattack hit services, payments unaffected",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-11-28T13:00:25.000Z",
         "cat": "cyber",
@@ -232,6 +256,16 @@
         "source": "Beinsure",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUN0SWtrT3p4aWNIZ1hTbUhEWThXLWNpYm1FeGxEaG44MEc2UklBUTloRmdmOVZmX0kySlRWXzIwTVNGXy1VdEV3dW5IejEtV25FVmJ3UGZDclN0d0hoemNUWmtIZlFMOWtReHZzelRrZTJVUE1wOEtqRHRsSTdxZGFSQWZ0MjlDWEZPU2xwTzRROXEzbERpam5TbGV4b3d0Mk9N?oc=5",
         "title": "pCloud confirms password manager cyberattack, exposing user email addresses",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-28T11:58:18.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcDZnbmsxR2FreGE0dE1MRkRJa0N4Wml1SGJvTEpUMUdCX24waktQWThFMWVqMDdGMjZzUUgwVkhzRjBPbU1Wa0JVVjBZN1lELUdjT1Q1OTNwbWFnU0x4R3ZXeWZTU1A2aEljSzMycUcwcUVBbGJ2Wl9UeEplTUFuNzd1cU53RWoyM3U4eU40ZW9Ucy1sMDNjS2s4OXdMSk9FLUl4RFZQT2J6WDRBWVlKcWFzRlBXdjgtc1o0RTdEUTc2Z1pGUGk2Zk1iUWtvQQ?oc=5",
+        "title": "Ukraine Used Israeli Starlink Alternative to Strike Russia’s Crimean Bridge, WSJ Reports",
         "official": false,
         "forYou": ""
       },
@@ -256,6 +290,16 @@
         "forYou": ""
       },
       {
+        "at": "2026-11-28T03:27:18.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
+        "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-11-28T03:22:28.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -272,16 +316,6 @@
         "source": "Todayville",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWZ4Q1NjWXRXbjN4U2FnTUU5Qm5zOUR0cGhVbE9yWkJ1dTRmVVJVWXB3eE1fRXFwMDNqc0thQVZWekVGNHNDZ09rUXVSSUZHMS1JcVgwc2hIMXQ1U3d1aDhnVkYyMllCaWVJQ2t5ZG1IODh4LUxvbjRNM0ZEbW84S2l6X0NtMl9mRHlHVXVNWWMzVXpoMkNTZDdoUjFnY28zNElKNEw1MA?oc=5",
         "title": "America’s skies reopen: Duffy reveals what caused nationwide blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T22:36:37.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "National Security Journal",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUGFWTVQwTGZRcWRFbzkxTkZwemJuLTBIUjZMbTl0VVNRdUpIX1FSamI2Z0EyZjJkUDc0bS1scDk1SjFCMlp2Mm1HRUNDVlkwbTYyM1JjYUc3QkZ1RDdXQTdFX1o2TlBJanBIVHItQnB6U3hJVDhlRG55UlozX3FzSVd6bGFGeUlhdEV5dlZkNWJTT2RXczk3VFdUc2RJUzhqNmZzMGxNa0hRM3EwMnBzakVpRXFnREVNV3dYdVlSenRuUk5mbVdJSmRwQzVkQ2NPdlhVVDZrbGtTUGRGOXRkcnk0SFd2c1JCOTg3RGlCSTF6VERoS0xxYkF3?oc=5",
-        "title": "Trump Just Called the Ukraine War ‘a Complete Bloodbath’ Killing Thousands Every Month as Kyiv Warns of Another Russian Mass Strike",
         "official": false,
         "forYou": ""
       },
@@ -332,16 +366,6 @@
         "source": "The Marblehead Independent",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLVQ5RlBpaEhsUEZzVC1UUWJRSG1MQllXdVE1dkRObm5vS0pmV1phMGJ5TmNfbmhkSjRNaGdJTUd2Q3pXTHRlajVvNUZ5SEM2NWhEaHB1Nmo0dER2TEg5MXk3d0l1UVVRcnZFdjdrR1lwVThkTUgyb1Utb3l2UGFOSzlyN3VyUFR2cm52STBCVWdqN3pTQUlV?oc=5",
         "title": "Widespread power outage hits Old Town, Marblehead Neck",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T07:15:46.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "NewsBytes",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTBVYmdoWWdPTVdvdWdEWnRjODVfT183YTkzdzlPbUEybV8wWTBVdzRrQ0NtMlhsdUlmcmdmLWQ0cG5MejlHS2tTaDBBWlpFbXUtLUFSclVySWhISElQaE1Oa0MyVzNzVC11WnZraTREbng1Mk5nekszTHF3SVRKVS1ydmFGWmVuZl9CRkJvMU1hdFY5TnlF?oc=5",
-        "title": "Houthi missile strike on Saudi refinery kills Nepalese worker",
         "official": false,
         "forYou": ""
       },
@@ -404,28 +428,8 @@
         "title": "Why NATO Must Build Up a ‘Deep Strike’ Munitions Arsenal",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-26T13:00:25.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Iceland Review",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWlyMDZIQUpwb2RiY0hWYjAzT0tYb1NCRUVhR3ZKalY0MTdKX3RqemF2WTJXZGZqOTlnYnZvTnJwQWFhSzZxTFluOFFtUmRxU1FWSnlsUkFhcTJUYUFUX2ktVGNxTTBDam83a3l0b0ktZWxVdlMwYkE1N3h3S3RMTFJ3QllYNXVUejc1aFdfbl9ta0tWcUhEcQ?oc=5",
-        "title": "Cyberattacks Trigger Iceland’s Critical-Infrastructure Response Plan",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-26T11:18:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Mirror",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2xSSkhuRjZYa1doVU5SWFBwRDZXZ3ZOMm1UcXI1YXlWc1Y3enVTMnNqeE50RW1BTHJfUVR2TTdYLUZCM0hMTDFuaF8ycUtlek5fdURicEF4aHNRV2pXQ1lEV3pBcUZGSUdNOS1sam9yUWMwbkJrN1ZPZlZ6SFVZNA?oc=5",
-        "title": "Burning tankers and missile strikes: The Briton who swam across wartorn Strait of Hormuz",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-28T14:37:24.200Z"
+    "updatedAt": "2026-11-28T21:58:10.835Z"
   }
 }
