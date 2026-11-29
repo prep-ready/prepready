@@ -4,6 +4,64 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-11-29T19:43:46.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFlHbzBkZVVEeU04WkExR1AzUnNDYVF1QUVwR2VWOXh0TmtiOFpJa3AxN3Nua2YwNUhPNFlwS3Y1TWExa2dkN3dSZ0Y0U0F1VzhtZEgyemVERzh3c0pGcmpZTm55YngteGk1dDFYd01SczNqSFNncDZzNWZ3NVBMMWV2VlhwanFIbk80V3hVdGlxVlVKbWNiR3lSUDMyVVRkQjFtUTFRb0ZtSGNuZHBCdzQ2dw?oc=5",
+        "title": "DORSZ ostrzega w związku z alertem RCB. \"Element celowych działań dezinformacyjnych\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T18:48:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHNTeEtHTTdnNFEtQ2ZncFZUNjVDWHZsVlo2MXhfZ2hqUlhISEhWUExzNHVoQ2xwMm9rWkZqUHBaUmwwODlxMG1XX01RRWQ3U2NTT2JYeElxWXNMOXR6MUxXUDZLZThVSFNETkFMcEtCVkRvSDYzZDQ4UVVud3M2Z2JMOGlMLWRnVmNiQnJQX2ZhMzN1TEplWld2eUxpS2w4QnhWcG1vc1ZhNUdu?oc=5",
+        "title": "Chińska rakieta nad Polską? Jej szczątki mogą spaść na Ziemię",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-11-29T18:46:36.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGVKMzFLLVhMSTR2U2k2U1B6S0RQMzlmN29hYnhReUs5SVplQmphcndUTFBJeElpZXVHQWhGS1FBc3lyVVR2YkFWazg5dF9FNko5dm5mQ0J1bDZTdmkyZHc2YjlVNE9OUEpDN2VZTi1fajVaM3lJdVFvTXZ4LXVqd3FvNnJQR1NXTmcyNnF1ZzRMSGljTnpvUFU0N1pYZw?oc=5",
+        "title": "RCB odwołuje alert o ataku na Ukrainę. \"Brak zagrożenia dla Polski\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T18:03:11.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSy1iU1BteV9DNDl3RHhVdGdCNDV3cnRBck9xTkU4UXdkRnNyWmQ4YzEwZTRWZENLRmlSRnlyZGdzZzQ3SmdXTmY4MzBKQ2tGbW5LQjR1R2hRMk9CN2ZPbHl6ZWFLV1ZqSHBMZXhxaFM2bkdXUmQzYmFWYlNYSTNFMXdwY0JzeHN4TnFYNVBaaTJJS0NiN0tCR3NyX0wxVVVwWUZQT0pB?oc=5",
+        "title": "Atak Rosji w Ukrainie. RCB odwołało alert dla mieszkańców Lubelszczyzny i Podkarpacia",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T15:13:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTRRRURKZFA3M2g3TVBtLVVBdk5HZ0JMc0tDeVJhRnN1RERxaHQ2eWJMa2VCbzVRUVVDdHZ1Rmtxd1Y5VlM5dUpzSnNvVXQxMEpERmkzcnZ3LWk3czJYWnRIQ1BkcUpXNnlNZDRyaDNsRy1MRkN6WW5rdTJNcXZBcDBuV2VKRXVBek9jWi12Zy13aFhFZmVxNFcwMU1GcFU1Uld3dWNmNm9ST196aEE?oc=5",
+        "title": "Deorbitacja chińskiej rakiety coraz bliżej. Nowy komunikat POLSA",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-11-29T12:04:50.000Z",
         "cat": "safety",
         "sev": 3,
@@ -12,6 +70,16 @@
         "title": "Strzelanina w Polsce prędzej czy później musiała się wydarzyć — mówi polsko-amerykański psychiatra",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-11-29T11:37:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-11-29T11:37:00.000Z",
@@ -40,40 +108,6 @@
         "source": "TVN24",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXFXd3FmZmJfazkzMlpJX1ZZS2hXdG1nblc2UEFwTFUzNi0xOVZ2enhBelk0MzQ1NlBYN0l6dTllRHBaa3ZFUHlZUU1VWjR0c294RS15NFNDem5wZ0FKZUFvUk5kWlhhQnlNdE40VnJHOVdoSXRjcExTdTMxb2h3Y1lzWXJjRUJKR0JFVExTVmZXU0xQeThwN0JoQ1FMUGRHc01MbU1BbGh0R3FtX2FGUDVrZw?oc=5",
         "title": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T21:25:28.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3RQSGI1Rm9SNTh6NkkzaHVJV0hiRVNaR3hnbUFhSE9GTHFBVThOMUtkQmtKMEVDYjBsbEhPa3ZQeDJweTdIbThnWDZzbVgtSDR4UmNpQmNvWjctYVpseWs3R3hDYVE5X0RLWUtxYlNhbWlSTG9EeVNhTDE2eU5iUkx3LUwwTE03XzU1VFlDY25tYXB3MEt5aVFTSV9Fb2RsNlg3UW04QnF5Y1I4OHc?oc=5",
-        "title": "Rosja atakuje w Ukrainie. RCB wysłało alert do mieszkańców Lubelszczyzny",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T21:24:46.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDRkWHZyWFdrTVJGcWtsNzNOcE4tMVNTN0lmcFZ5X1N6dWxIc3ladW1qdmdwZGVRaG14Zmt2Z3ZRNkxXdm9JdDQ2TzJoRV85ZENvRGdNajhmb2g4OFR2MlU0RURYTDBFM0xHZjR1UWUzVGRQekdFN1JvcDl3UUNsOW9sX3YzSU15OTBtOXJR?oc=5",
-        "title": "Rosyjski atak w Ukrainie. Kolejny alert RCB odwołany",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-11-28T20:21:42.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLW5QVkJMTVBCTEtuRURnYkJRaUp5Qlh2UTNzeEduZW1wTzVFOTRDWGVqV3g3YXVBa3hBWTlobndjdjRad3ZlWFp1Y3hnSmtVWnFsQkNzSmUxUXdibHlYVTVnclpmWmZFVk8xTE1jSU1qck9rMkhRbFVTVWpKYmpWQ0MwMUVUdjEzNUpHVG54RQ?oc=5",
-        "title": "Chiński złom spada z kosmosu, może przelecieć nad Polską. Nowy komunikat POLSA",
         "official": false,
         "forYou": ""
       },
@@ -188,43 +222,43 @@
         "title": "Rodzice dziecka z nagrania zgłosili się do prokuratury",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T15:21:12.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdEZNZXF5eTJiQWJGbHZYMzRQSkZvanFLY195M29GdnpFZUU1bE8wVldVVkM2dVZIeTZHZ0M0NTcxSkxfNi1hWE8xVVMycUdNUExWaHAzZTV1c1BQVEstNHpBQjdkR1RLZnRzWmt1RnNweWw5LTU0Mm9hMndYZ3VMaXJmdTZrVTVYbXRudTF5cl95VXNKTG0zVTJxSGdOWGowakhfZUxyX2pFZzByMHZJa1A4UDBpdmN0dWRDbUxlRk1mREdkSUFmbnRESjlzVDRCVUptYVktNWRBZFlObDl2N3lmb2g0VWR2U0E?oc=5",
-        "title": "Waży kilka ton, niedługo ma wejść w ziemską atmosferę. Przeleci także nad Polską",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T14:09:42.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TOK FM",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk8wMU9tWWVZTWdTcmFrZlRWTE1pUE9JRS0tdlc1Tk9vUldDZzVUWWd0cWRjYWhoSTdVTU1zaVZBWkRJNmJNUkZ4VlNYM09TTW1MZXl1TEVGSXlBcVcwQlFCQTlWQ2NkS1ZJT2pNdk5mbXBNX29VY2k1SzY1dHVxT01yQmk1SHpqdE1yS3FxNU9jOUk?oc=5",
-        "title": "MON podpisał umowę z Palantirem. Co zyska wojsko? \"To bezcenne\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T12:24:48.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTgwdldKRFVKSlNQdjJ3X2Z3c1lLUmhZUjV4eHRYdTBQSjRKMlhMaDR3SXNRUWNTcUExNXlYUmw5Z2hoSFRzNDNIdkNUNjBYbFpSU3pKMktaODBCbG55RzNKb3dlcWFpaWNhNEU5QUlvckF0UUhzSFJESWpqUEcyWjRDa016bFh1MzBCNmJ6d0t6cW8tRTA3UXI4N3l5enhpdm55dHRkTzRNQUxUb0xmQTBB?oc=5",
-        "title": "Rosja zmienia taktykę sabotażową. Polska i Niemcy w centrum uwagi",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T12:43:57.949Z"
+    "updatedAt": "2026-11-29T20:59:16.399Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-11-29T17:50:14.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Yahoo News New Zealand",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYU15QVNueklnRlZSQS00RndUd2FLaVYwY2I3TnI3ZHU4Mnl0bkFCVzFlMjhlTmRacmhxclFiMHN0VEJ3eV9FMEt5cnJiLWNGelVDbWVoNkRUSEk2UmVFWnBzUUQxTmI2SDVzMFo5QkVXb29FQ2c?oc=5",
+        "title": "Spain heads to the polls as far right eyes government for first time since Franco",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T17:41:07.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Українські Національні Новини (УНН)",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc19RUTREQ2NhZW8tY0l3MC1DTWc2YzZoUFNwZkIyM2NhQUVmb2pyYkt1aWQ0N3VoMllZbGVHN1JUV3JYRXp6N2RTaGV5UXRieE9EMFpONFRQNTU0VTlabnFRZXc2X2FXdlc2VWVqWkRUYXlRN1RYT0VpazdsLUpVdjZOZ0dnMFlKUjNubVhGdXczUVRIcEJwNS1KdVlEOElsRDgtaFhLcC1CX2Q5M3Z2ZXVyczNlTjJGYmxvRmxR0gG8AUFVX3lxTE1nZm5JUzRZYUhjZFdRaEtuQnA2MldYbmVxaWVsUWhOdHBGd0YzS2NtUHc1SDNkYUtmYjhqNWtBUlhPYnNJeHRzX0NkR0VwV3NheVVWZWlwd2tzR0V5VmxSU2ZNNDZpVnNXTUUzelNKMEo3dmlUeXNfTF9sNlRaX0V6QzVfVDh1TjJzZXpSeDRSaHlDMXlCRzFaQ0taQl9TdC10eEdKRE50bnhPUkd2eVYzN09hZ0gtWXpsYzZE?oc=5",
+        "title": "Russia may launch a massive missile strike on Ukraine within the next 2–3 days – monitoring channels",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T17:14:06.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "ukranews",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZllMMUEzUkFDYmoydDZFTG80VG9qam5TMEQyMnhFcGllOVUzVHk5SXUyR3BMTTU3N1V0LWJySnMzZ2Y2dnNCSnQwa3djRUszUVBFT1U3ckdBN0g4UFpvd0lJd0l0Z01kSGE1cENjbkU3WnBGRGVEbWN3aGVta0Y3cnJIalRiRWVPb0x3blNMMktyc3V3ai1DdUsxWU1WM2FHd0NCMEN5Mml2bXZDSy03TlI3NmowUm_SAbwBQVVfeXFMTWExbFN2ZG5RWklGN1NKcVRHVDg5YlFDVXhLRURPZ2xISlRHdGJaR1ZKWVJQVExJaEFpTl9vcnJIMEpnT1VTM0p0THlWLXp2ZEZ3LTFjbE5YRHp0S3dkLTU1aFNIV2pkcDlOVFdwWk1wU0g0allLb3hhdjE2Qm82RVFCU3NDclMxSHJPcHBqNDFnbzhSQXVXc1ZYUkw2Vlk1ZnZoaktRUUZ1dHdjX09nVWdvVkFfa1FrOFNyS3U?oc=5",
+        "title": "Russians strike postal terminal in Kharkiv. Children among wounded",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-11-29T11:48:03.000Z",
         "cat": "security",
@@ -236,22 +270,22 @@
         "forYou": ""
       },
       {
+        "at": "2026-11-29T11:20:01.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Tech Xplore",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92czY2VFdRYUZ2dWFJWXhEOFE1U3RnOXdvUEZJWDFhcVRqWUpGa25DUEp2ZUtkbEVRSXhTZTktTmFPRE1fVFlNREZrai03RnNQZmhMdUNIbmRDLWpyVUozM0xhajFLOGZ3UWp4dTRkbldEQlJ4UWU5enN6RVRqRlk?oc=5",
+        "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-11-29T11:00:35.000Z",
         "cat": "security",
         "sev": 2,
         "source": "Israel Defense",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yaE9OQnQwU3VoVzFYaTdVdFE0Z04zcUpRWU90MWw3LVhSdjlMaDBERkZtZHJWZU1tSkpuUnoxZGVod182V0tMZlM1bWFUWi1NWVFGTWxHTVU?oc=5",
         "title": "US Marines Seek to Double Naval Strike Missile Range Beyond 500 Km",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T10:19:29.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzJ0Sll3Ty1SWHlYRmdMbFlpTzMxSWQ3MmR2MXFzc1VCVEFTbENZVG9hMXlYZ0FHUzdTSk9GckRBX1BpZ0Zrb2pjamVmUXQ5c3hpR2dqMUxiNkNsd1ViZU9UM3dFMFJ1TF9EQzV4WUdVVGVjdThRUE15VkxHbG8xaW1GY0h3Vmx4N1loYjJ1UnpjT28yaWtFaVMzd0NzYmRxaTJTQlQ0RGpGa3NIcEpBWV9VR3VPYjRiNGhlaERR?oc=5",
-        "title": "Ukraine Sets Russia’s Petrochemical Heartland Ablaze in Double Drone Strike",
         "official": false,
         "forYou": ""
       },
@@ -336,16 +370,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-11-28T06:30:07.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Mezha.net",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVlMZlNFMXI2cUlqclJtUHdTai1vdGp0ZG84WnNYLUtSR1BzSDR4ZUQ4eThlZm81WjIzbmU2ZXhfNjh6QmlZY2pRLUhQa1FTSkkxU2ROWlJSX3ludm1OaWVYLVZZNmp0OGx6MUR6TFh6ckczeHBibFVvNkZlcWtxSnFHZVJ4cTJiVEc4?oc=5",
-        "title": "According to preliminary information, the enemy launched a missile strike on the Osnovianskyi district",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-11-28T03:22:28.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -362,16 +386,6 @@
         "source": "Todayville",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWZ4Q1NjWXRXbjN4U2FnTUU5Qm5zOUR0cGhVbE9yWkJ1dTRmVVJVWXB3eE1fRXFwMDNqc0thQVZWekVGNHNDZ09rUXVSSUZHMS1JcVgwc2hIMXQ1U3d1aDhnVkYyMllCaWVJQ2t5ZG1IODh4LUxvbjRNM0ZEbW84S2l6X0NtMl9mRHlHVXVNWWMzVXpoMkNTZDdoUjFnY28zNElKNEw1MA?oc=5",
         "title": "America’s skies reopen: Duffy reveals what caused nationwide blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T18:36:27.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Kyiv Independent",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2xOLTBrY2RGTDJZRjBfVWlIemJMQmh5SzRKWkhIdXkyeEVRbUc0R1RWR2FLek9rYjgwR2FPcUJ2Qjd2LXV6eDVRd19VUjVpT2xWTVc5S1RtUjNhWUo4OUtKSkZTcGlWTTJscTlWeDdQMDNyT1ZaRFlDcW1vVHBST0ZTZGt5a0ZiU1psZVN4ZVFTMlh4dm9ZRlRMbUc5WW5uZDk2RjdBMjNjakYxSF9felcyV25udkdtSlhvcmNuaGRLU3ZldHN3ZW1n?oc=5",
-        "title": "Ukraine war latest: Ukraine hits missile fuel production facility in Russia's Tula Oblast, military says",
         "official": false,
         "forYou": ""
       },
@@ -414,18 +428,8 @@
         "title": "Ukraine’s laser drone hit is a milestone, not a silver bullet",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T03:52:29.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlZcjNRWExvSC0zaURTVmE2YjJuTHI5Z3ZQb3dxMGtCS09EMEVwNVc3T1hzTnZ5Z3czZGhqWDRNU2tNb1RTTFZOempjZHFKNE95SG54NjBGSlBHb2VqVlRqTTlwd3h0UUcyd3lGMDZuejRyamV5cmg5cVBlNlVZeVdNTDlyXzRhRjR1Qm1pbWI?oc=5",
-        "title": "Middle East latest: Two Italians killed in Iranian drone attack in Kuwait",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T12:46:03.060Z"
+    "updatedAt": "2026-11-29T21:00:39.774Z"
   }
 }
