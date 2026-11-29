@@ -4,6 +4,46 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-11-29T12:04:50.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "OKO.press",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFRiVjZrUGJoMDFmbkRMTWpEU3dRbTVwZnR5V2FKdnBROGVlUndjNUVXR3BkQlY5V2tlQ2VOVGlLN0dXcTMzWmZ5ZGNUdXR1aThIRXU1LXA3UXQwOXVZQU5ibXlMZHhYNUZVMjZhUzJCM2lGRWVtNjBva2RmdGUxUmxzSFlVMUkzQV9ueHY2VWpKWWlDNjlJTzduR2ZzTTZYU3JqbXVZbEZsWEF2d0hIYnRLZjM?oc=5",
+        "title": "Strzelanina w Polsce prędzej czy później musiała się wydarzyć — mówi polsko-amerykański psychiatra",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T11:37:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-11-29T10:24:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CyberDefence24",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3NrVG14UEhWQ2pzQ0U3MWpmMXYxMXFtZmtiWXd1NlQ0LWNfVUFxa0N1dVdxNGROeGphb1FWRGFJQkFPVjlzempKSE5XX0tyRS1PS0xoUzJhblhpZkU5QWw5ZmRNYmlDaV9saENVMDhGNm5pc0hVczl3MFpWTDlVY0R4OHB3bDJ5Z0xmZTVJZEhjSFVKY19xTWRWM0NKOGllRnlVb3R4NlY3enlhd0doS21UV1RyZnJzUGlPR3ZHTjJIRDQ?oc=5",
+        "title": "Cyberatak, sabotaż i dezinformacja. Eksperci o słabościach systemów OT",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T08:51:48.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXFXd3FmZmJfazkzMlpJX1ZZS2hXdG1nblc2UEFwTFUzNi0xOVZ2enhBelk0MzQ1NlBYN0l6dTllRHBaa3ZFUHlZUU1VWjR0c294RS15NFNDem5wZ0FKZUFvUk5kWlhhQnlNdE40VnJHOVdoSXRjcExTdTMxb2h3Y1lzWXJjRUJKR0JFVExTVmZXU0xQeThwN0JoQ1FMUGRHc01MbU1BbGh0R3FtX2FGUDVrZw?oc=5",
+        "title": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-11-28T21:25:28.000Z",
         "cat": "safety",
         "sev": 3,
@@ -178,53 +218,63 @@
         "title": "Rosja zmienia taktykę sabotażową. Polska i Niemcy w centrum uwagi",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T11:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/11/CVE-2026-107189/",
-        "title": "Podatność w oprogramowaniu GNU m4",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-11-27T11:48:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Bankier.pl",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVmxYbFR5OGVvYlhTZE1UTExxY203c1hGMXpKbHIwSG1OR3pWSEZENzB6dFI3aE85c3pBZXlzcUNaZjg1b1dLN0dsMWhlT1EwMjZUaUwxU19BWVRIblZRMnZTcDIwWmJzYkV6RGEwUHUxTUtKRjlYR01YbFRRejF0YS1zRTAzSEg5ZWplemY4clVtYlNraG1zN3FwNXVWdmdXNDA5dmJQYWg3Y1Vkdm1TNWI3QWRPSldZNlhJdzJXMDNaTFZ0YXBwcXYtWm5SZDVyQWEyX29XT2xRaFk?oc=5",
-        "title": "Wojsko Polskie wdraża AI od Palantir. Szef MON: Wszystkie serwery i dane należą wyłącznie do Polski",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/11/CVE-2026-127118/",
-        "title": "Podatność w oprogramowaniu SMSEagle RCDevs OpenOTP SMS integration connector",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-11-27T10:31:34.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSU52NnBsUkJuX0ZqTzFhQWY3R1BPTWZnY2o4dHBLbmpXZmdvV3otaElhalB3UUdMT3RvU3c4bGxfTUxQRlJtYzNIR3ZHamFJRWp3N2NtbklqLUhRR1FybXFFSW84dW5rczAzUjFVMzEyckdtS2xrbzRGckdGOEFCOTBRR3BRS1E0VHpNbGkwNGxwcVp5dVZGMWNFUjE3N3lZWjFF?oc=5",
-        "title": "Cicha epidemia. Jak siedzący tryb życia powoli nas zabija. Wyniki badań zaskoczyły nawet naukowców",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T03:21:30.775Z"
+    "updatedAt": "2026-11-29T12:43:57.949Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-11-29T11:48:03.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "https://houseofsaud.com/",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzB0alcyLUVXUWR4X3NuVGFTQWp3OUlmaEhDRDJtVFNTb1NJSzJVcTRrczR2b1czeUotdFpYZ1dZdnIxTUhfbXBSNEw4N05fVTlkX2RUNW5DeUpkY0JWZVFwZUcwbnNMZUNjZUlzTE5DVjdNQjYyZEtMTTZCTDdZUQ?oc=5",
+        "title": "Houthis Claim Hawiyah Hit as Coalition Intercepts Missiles at Riyadh",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T11:00:35.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Israel Defense",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yaE9OQnQwU3VoVzFYaTdVdFE0Z04zcUpRWU90MWw3LVhSdjlMaDBERkZtZHJWZU1tSkpuUnoxZGVod182V0tMZlM1bWFUWi1NWVFGTWxHTVU?oc=5",
+        "title": "US Marines Seek to Double Naval Strike Missile Range Beyond 500 Km",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T10:19:29.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNzJ0Sll3Ty1SWHlYRmdMbFlpTzMxSWQ3MmR2MXFzc1VCVEFTbENZVG9hMXlYZ0FHUzdTSk9GckRBX1BpZ0Zrb2pjamVmUXQ5c3hpR2dqMUxiNkNsd1ViZU9UM3dFMFJ1TF9EQzV4WUdVVGVjdThRUE15VkxHbG8xaW1GY0h3Vmx4N1loYjJ1UnpjT28yaWtFaVMzd0NzYmRxaTJTQlQ0RGpGa3NIcEpBWV9VR3VPYjRiNGhlaERR?oc=5",
+        "title": "Ukraine Sets Russia’s Petrochemical Heartland Ablaze in Double Drone Strike",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T09:01:23.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Antigua News",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX1JTMS1uTmx0YTE0RmtYOVZIWDRVOTE4emNyaHhETjlBSldlTkdUU1YzWktmOHRjSGtVM3V5ZEN5T2NmVjZlVHV1N2U1bi04bEZGVWRod0RqM2Y0R2htazNmRjBQZTN0Q09TLWxRd1o5Y0QwODczNFBiazdITjBwT1dtZ1N0ekNlQThjeWdjYVFqZw?oc=5",
+        "title": "Guadeloupe hospital cyberattack disrupts monitoring of infant bronchiolitis",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T08:29:57.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "CNAW2 News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWThxWVJVNGxWd1pIeXczRkM5NF8wVVhPUzd4RFV3Rnh6bUE4UXc1ZXZMOFJseHF3V2JZYlZVXzZiazBLbjFsenk0bmhaZDRnVEZULU9uWng1ZzNXam84V1o3WUxMRHBINTY1VDMwOW9RTWhSUTZyWGlDYUxsV1NQaWR5ZXRvQzVqSGhIZFpZRzdETXd0XzdTaktybVBNLWJP?oc=5",
+        "title": "BREAKING: Police shut down Manchester Expressway in Columbus following reported crash",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-11-29T02:31:33.000Z",
         "cat": "energy",
@@ -252,26 +302,6 @@
         "source": "Euro Weekly News",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHFHN3A2QllYTDdteEp6Qm1McUpHRjlqNFA0b3FDR2FuQkV3UnpfV19uU094aExlWUdxR1FkRml3VzBwSkUwSHZkeGlxd052YXJXR0ZhZGxzM1JQQzlKdUM0YjNsdzRWcWdSUDYxQlh4THNpbHcwVk1jS2NzZDJkWUJNTjd6NF9DQWl4aFNoQXNVR1lPdzM2UVU0R0E?oc=5",
         "title": "Winter power cuts: How to keep Spanish homes warm and safe",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T20:20:41.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T16:28:24.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
-        "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
         "official": false,
         "forYou": ""
       },
@@ -394,38 +424,8 @@
         "title": "Middle East latest: Two Italians killed in Iranian drone attack in Kuwait",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T02:32:20.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "CNAW2",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3d6WkQ5ODlBdUY3SlAzUzZjbUpvRXJuOUczLVluYXVmQnJrcXNRWXNhSU5NaEVaMk82aldUN25MTjM3ZE5BZW53NXdEZHVKbW5IV2RlanFhYVVfa1BqRGZ6czdJTGMwYXNfd1dOdXZvLVM3UExKSUdUdTBWQ1h6Sw?oc=5",
-        "title": "Overturned vehicle crash on I-85 South in Macon County",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T00:28:04.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkkza095VDVCTTVhYnFkbldIVV9LTUZwa0h3MjQtQThyYjlLZkJaZFNVbkx5RnRFRHJJY200RktuaG9lOWVWYlJvMGQzaExkd0puX1FEOUFOQXZ5WkR3VkVLc0d1ZXVScWg5VXljbUFVVWtjeFhzZ3pYc2d4NEJncEdHVnFIbHdhWElJUnJ5QQ?oc=5",
-        "title": "Cyberattack halts Allied Media newspapers in New Zealand for days",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-26T21:32:31.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Sunday Guardian",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNU9LWWh2cTJrMTJ2ZFVfSFVMX1BEWW1ZWHc4d3hFd0I4ajNnSTNjLVB5Mmw5V1IxSnM4M3JSaVpUaWpGN0dEdlEtMUJ2UWRMZmtrSEZlZ2pjdUZsdy1oU1lRVGVHdmtHZW1RWHBTTU4taUxpY2VWNEJuZ3Vrang5X25pNXZ2T2F5aVBjSDU4UGU4ckRWSjlFbkw1X1Aybmc1d2pKdDBEQXVBZ29EelpPWUt5anh6bUNVM0V4UnVsX1FxeGV6bmRjNXdzVUg1VXlIR3Bfek5ZTF8zczczd1lPa0dMbXBLLW5mWDRUcUFkZzU1TmZjT0FoajBZME83MjFNN2NKdTFYamt5YmctSnc?oc=5",
-        "title": "BGE Power Outage: Hundreds Of Thousands Lose Electricity Across US On Thanksgiving As Snow Hits Missouri And Storms Lash Mid Atlantic",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T03:23:34.401Z"
+    "updatedAt": "2026-11-29T12:46:03.060Z"
   }
 }
