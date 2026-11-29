@@ -9,13 +9,9 @@
         "sev": 3,
         "source": "Wiadomości Onet",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3RQSGI1Rm9SNTh6NkkzaHVJV0hiRVNaR3hnbUFhSE9GTHFBVThOMUtkQmtKMEVDYjBsbEhPa3ZQeDJweTdIbThnWDZzbVgtSDR4UmNpQmNvWjctYVpseWs3R3hDYVE5X0RLWUtxYlNhbWlSTG9EeVNhTDE2eU5iUkx3LUwwTE03XzU1VFlDY25tYXB3MEt5aVFTSV9Fb2RsNlg3UW04QnF5Y1I4OHc?oc=5",
-        "title": "Rosja atakuje w Ukrainie. Jest alert RCB dla mieszkańców Lubelszczyzny",
+        "title": "Rosja atakuje w Ukrainie. RCB wysłało alert do mieszkańców Lubelszczyzny",
         "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
+        "forYou": ""
       },
       {
         "at": "2026-11-28T21:24:46.000Z",
@@ -23,7 +19,7 @@
         "sev": 3,
         "source": "WP Wiadomości",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDRkWHZyWFdrTVJGcWtsNzNOcE4tMVNTN0lmcFZ5X1N6dWxIc3ladW1qdmdwZGVRaG14Zmt2Z3ZRNkxXdm9JdDQ2TzJoRV85ZENvRGdNajhmb2g4OFR2MlU0RURYTDBFM0xHZjR1UWUzVGRQekdFN1JvcDl3UUNsOW9sX3YzSU15OTBtOXJR?oc=5",
-        "title": "Rosyjski atak w Ukrainie. Kolejny alert RCB",
+        "title": "Rosyjski atak w Ukrainie. Kolejny alert RCB odwołany",
         "official": false,
         "forYou": "",
         "guide": {
@@ -224,11 +220,31 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-28T21:56:36.077Z"
+    "updatedAt": "2026-11-29T03:21:30.775Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-11-29T02:31:33.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Eurasia Review",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORkJUYTRzTE93eDl1RFMxWE55czB1a0NjN1Rpc1hSYlhxWUJNT2RXcHlRQ1ZrLUl0QnNJUlB0SG90ZzZxWDNEalB5bjVkLXZIYXM0ZGx2RmZvTmdydktWN1UtcWtOeTVoWS1jUHVZR2Y2U09hSElOS1ZyYmtabnJMVGUzcERKMHA1MVdGSUNhLTR5aWdIRFpyWkZPYnhiaDRPVzUxYWRNdHZsUWVsTEE?oc=5",
+        "title": "Spain Election Candidates Clash Over Economy, Migration And Corruption",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T00:32:56.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "ET Now",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdVB3SFhwWVA1b21IMDB2clBxSlFUMGczUDlFdHliLUVFT2xkeV85bWk5bjA3NTFwZzVmdUdqb1U2bXhkZGQwblQyQVk4bkd6eGU5LVphc21GUWVZay1TeVk3Y3BUMjFsMC14YWJYbU5ucTdkSDdteERlRWJvTTZicndfM1BkUF9yTDMwM2VDN01BYXk3U2ViVlhHaGFRTlEwYjV1cW5JbGdEZG9Qai1nVGJWRWJTQmtxZXVqb3V0dUFmYnlCM2kza2l1RnFXS0RGM19vTDU5MjdQX2UzZnJ5M3hWV2pYM3lUT2ZuY1E4bnRaV09GQ0VCb3FXaFFuT2tZTHVUNXNVOGVRVDTSAZACQVVfeXFMTWlsMnVvSXl0VFNvWklOb0d4aVlQbDM3OHN5WGZNRXZFaEEySC1EVmF3Q2pNMkprZ29zM1dCcGRPMUh5NkFWWmN5bmg5dzVFbDBsSWtvREpBbng2OUdEbXFhcU93UzJHcFUtR2xKdFRkVjNhenl3ZjIyX2NiVEEyRWFNckEwOWVyc010WnY2U1hqZ2ptWjlNbUltMTdFVlQ0NWNVMXM5MmozdThNb1oyVWNBdlhsM1dZdTNxaHphZDBIWTRXb0V3LWVKZld5Y1pyeVpwTFpOcW0zeWZURk5VTEhVdmE3Y2c4WWs5VnNYSS1ZMUJzU2c5akI2bzluaTdCSlk1enRxNmVwMGhkSDRibGg?oc=5",
+        "title": "Another cyberattack in Britain? Why pensions department took some of its online services offline - Here's the reason",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-11-28T21:20:13.000Z",
         "cat": "energy",
@@ -240,12 +256,22 @@
         "forYou": ""
       },
       {
-        "at": "2026-11-28T18:42:22.000Z",
-        "cat": "cyber",
+        "at": "2026-11-28T20:20:41.000Z",
+        "cat": "security",
         "sev": 2,
-        "source": "WSAU",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVJWRm1DREp4N05qTWVmVGNVNWpRd05UUExMYlhfM2toVTlZMC1NcVFVYXRhYm5uOGoxOXdBTEVZTWF4TFZRNVU1aGZPcWtCRGQ5RTl6TW9hT0UwTXo1NnVpVHgwazhmX0xUMU9RQmQ4bnBMMzRiM3RvQnQtV3loSWtWUEl3MUJPODU5MXBzbjk?oc=5",
-        "title": "UK pensions department says cyberattack hit services, payments unaffected",
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+        "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-28T16:28:24.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
+        "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
         "official": false,
         "forYou": ""
       },
@@ -260,12 +286,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-11-28T11:58:18.000Z",
+        "at": "2026-11-28T12:16:21.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcDZnbmsxR2FreGE0dE1MRkRJa0N4Wml1SGJvTEpUMUdCX24waktQWThFMWVqMDdGMjZzUUgwVkhzRjBPbU1Wa0JVVjBZN1lELUdjT1Q1OTNwbWFnU0x4R3ZXeWZTU1A2aEljSzMycUcwcUVBbGJ2Wl9UeEplTUFuNzd1cU53RWoyM3U4eU40ZW9Ucy1sMDNjS2s4OXdMSk9FLUl4RFZQT2J6WDRBWVlKcWFzRlBXdjgtc1o0RTdEUTc2Z1pGUGk2Zk1iUWtvQQ?oc=5",
-        "title": "Ukraine Used Israeli Starlink Alternative to Strike Russia’s Crimean Bridge, WSJ Reports",
+        "source": "EnergyNow.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
         "official": false,
         "forYou": ""
       },
@@ -290,16 +316,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-11-28T03:27:18.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGw2SlRmUXgwZXlCMUpwSzBQWG82cWNVajhqOFNhSmhHd0VHQkdJTExUR21qWE9yYmNXSS05WGNicXplbVhvX3FzZjdfcVF5RjVuWWZKd0NvemcwY2pEel9fcl9WZzFld1g3RU5GS25VMDdTY2t4MEJfcWVycjF3eVk3OEhvUWhKLTRJa1JNbVo3bTM5SFJic1NjbWdLT3YyaWEtSmRpY3lBQQ?oc=5",
-        "title": "Middle East latest: Saudi Arabia intercepts Houthi ballistic missile targeting Al Shuqaiq",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-11-28T03:22:28.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -316,16 +332,6 @@
         "source": "Todayville",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWZ4Q1NjWXRXbjN4U2FnTUU5Qm5zOUR0cGhVbE9yWkJ1dTRmVVJVWXB3eE1fRXFwMDNqc0thQVZWekVGNHNDZ09rUXVSSUZHMS1JcVgwc2hIMXQ1U3d1aDhnVkYyMllCaWVJQ2t5ZG1IODh4LUxvbjRNM0ZEbW84S2l6X0NtMl9mRHlHVXVNWWMzVXpoMkNTZDdoUjFnY28zNElKNEw1MA?oc=5",
         "title": "America’s skies reopen: Duffy reveals what caused nationwide blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T21:14:27.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
         "official": false,
         "forYou": ""
       },
@@ -418,18 +424,8 @@
         "title": "BGE Power Outage: Hundreds Of Thousands Lose Electricity Across US On Thanksgiving As Snow Hits Missouri And Storms Lash Mid Atlantic",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-26T13:03:30.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National Interest",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMFZmZWh2Z1NxZXBWN1V3c2dCbTdCcWdMc3NteFlUOWZMVVU1YWFNalNGVGlSWUxFdlQ3Q2E1blpHR3F4ZFZkbFNsRUdRdmJDdVozMmpWQ2RWS1M5dVRZSklYbEQ0VVdLY2JDRDRfQ2JmYnpITzR0bWxLZkVFRXM0dnhjcERLQ0JMdGFfNnY1WE5odHN6Znc?oc=5",
-        "title": "Why NATO Must Build Up a ‘Deep Strike’ Munitions Arsenal",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-28T21:58:10.835Z"
+    "updatedAt": "2026-11-29T03:23:34.401Z"
   }
 }
