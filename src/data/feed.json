@@ -4,6 +4,20 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-11-29T22:00:11.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjdYU2ViUWxmTFVGcVBGV2RDTy11Y2s0VTZST1RtaElSZHFEalpTRm1jU25rc3N1enR3bmlzbktrZkduRzZvNnF6eUt4ZXNJQlBPQ3Vid043TTFRcDNVaTVKM25DamtSaXJXZGxkTEk3aDd3QjZqMU4zVVQxamV1NmQzWGM2bW5lMEFsaWdR?oc=5",
+        "title": "Ukraiński dron spadł w Turcji. Tyle wiadomo",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-11-29T19:43:46.000Z",
         "cat": "safety",
         "sev": 2,
@@ -12,6 +26,20 @@
         "title": "DORSZ ostrzega w związku z alertem RCB. \"Element celowych działań dezinformacyjnych\"",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-11-29T19:25:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Portal Samorządowy",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSjV4c1F6R2IzTkFpdkR1akd6ZHFjV1ZtcFMxYnh1Vk1iUk02eUJ4UUdkbmZELXNyeG1VNlNOdUVBNVNKSTFUb3ZrRHc1NW9xY29JVXlFRW54QmN4RmMxa1RjeWYxVUVjaURBaGhVNUtLaDZGN040STdYcG9CSGw5ZE5ZcVNQMGVlRFVCcXJhYktxVHZtQ2tpSFZYbE50RE1rMEJiRGpwT2c4SE02Z2J3Z2Fjbm9kaXN6UjVVX1VvcjVRZTZGX3R4NmR2ZWxac0hB?oc=5",
+        "title": "Polacy otrzymali alert RCB. Wojsko podniosło gotowość obrony powietrznej",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
       },
       {
         "at": "2026-11-29T18:48:00.000Z",
@@ -202,33 +230,53 @@
           "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
           "label": "Plan ewakuacji rodziny"
         }
-      },
-      {
-        "at": "2026-11-27T16:30:41.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZFNmbjZSaXI2b2prYlREWjd0eXpMNEZSQmhIM1VOWE4yallZQUVWR2Y4clUwdnE2OGFzaFBwcTIzT1pudXhpaUpMOXJnWFJVWE1lSTk1dk9GU3JiLVlJRUM4ejE2UWk5eVNEaDhHYWpONmxyRkdDdTBQcE9JNTJBQ0RidHFoTlNPdGJkdk1aNk8yVVNRc2p1bldINWVZbWJidTl2T1gxaTZBOW1fLTl2cEJxcDJnNlk?oc=5",
-        "title": "Umowa MON z Palantirem podpisana. Szef MON: serwery są i będą u nas",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T16:26:11.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0lYVXE1eTA1dkF0MDFSUklHckJkX0FnRVByRjNFX1EybzNkTlhuN1ItaGVOendmOWc0UGxlUWV6RVhOYUtoV0lDMWhqZFJsMjRKUDFqVGNodWZLYWtIT256RUZkQzgyQzhKV19oRnI3SExXUEdNUlVoQlI5X3RhU05Sb3M1dnNUWkNnc1RqaVZvVFlrS0lQRGQxRDhsQXdoQWZmaTA5REQtZmZWbWYw?oc=5",
-        "title": "Rodzice dziecka z nagrania zgłosili się do prokuratury",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T20:59:16.399Z"
+    "updatedAt": "2026-11-30T03:00:47.440Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-11-30T00:46:25.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "National Security Journal",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTHpoWGxvS1pKMHUyOC1oOTJhb0N4amlLd1p3bi1xN1hJeENsSnRKQ0cwQ2hMaUtkNnd5X3k5dmFuY3plSjNxSHEzOGJnXzZwdDNXNGJMcnlYdmI4cGlLT2dTTDRlZTRLNG1jSVIxRS1CX0NFOUl6YVl0OExyUDVKUEhzaVBKYTN3bm9tOGNjYl9GUkw2dEsxbnh5MF8wbXZScUN5aVJiX2dTbnljVjJSeWp6YjZQUEJ6X0Vjd1E3c3pDWGN1MjZ3M21EdzFpRWs4WElqYXlweVVPSFEzUm5zSHpqTklXVUI0MTZfX3F0Y3M?oc=5",
+        "title": "Russia Has a Problem: Ukraine's Strike on a Key Chemical Plant Could Hit Its Farms and Factories, Not Just Its Missile Makers",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T22:25:29.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Українські Національні Новини (УНН)",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdk1KUlkzdFRkVm9NQUVlci1ieTY5dTZmVlRfMDliV1FHSGtXaFg3T3NDbmFqR0hlWkFHelU4X0I2WGxsQlFkMTBCR0JUd0M5TjdOdXNMT2VLRmdmc29rRmlEeGdIU3dQMFRmQ2F3ZmZsenJMMDUyRklpeDY2Rkc0S29WRGJrUHV5QkRUY1lzVkRQRXBuRGFyRTN1MXcyM3PSAZ4BQVVfeXFMTlhFRW5CcWFlTmRZblBTRFVzeHJzOFhFczRDbDBqVFkwYWFqdHlTRldYeUxmTk5uYjVxTWY3X1NqbE5DUmlQT0JwaGZldV9mNWVxejI3YXlNSlE1RjB5Z0pxbklUdE01V3YxY1R3MHFuTVVWdEgtMEIwNEZFb0laV0pLam9KWENzd01MZ0NfWS0xaWIzWFRIZTJzbll3VVE?oc=5",
+        "title": "Ukraine's accession to NATO was merely an excuse for Russia's invasion — Scholz",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T19:15:16.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PaTM5NjFPTUdBZllhMFJma3gyS1A0Z3REUzlQOTRIZ2J4RUJNelFMMnRzUzlpMjR3dTlLa004SlRpX2lDT1pqU3FCeG1mV0pO?oc=5",
+        "title": "Cyber Security - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-29T18:00:48.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "PBS",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTENTWlFUWlBpWjdEQml2ZlZ3WG1VQ0hTYzVuOTVrT2oxX0JqcEtlRlVydzI5UnZOR3p6M3ozdUpfYWFQRVRYbEZHd1pHaTBjSVhTem15VHVBTmk1clVJS1pnV2tzRmJ3dEhkdWJNTlc4eVFlX3VpR29kV2lDODBWS0xVb0QwbkJ6bk1nZ19KVVo5MnNyd3dSNjc2ZGxLbk92a2g5clR5VWcxa1JpTFNuSjRaYkxLMHlxalNvN2dwRjfSAcABQVVfeXFMT0xDU1pRVFpQaVo3REJpdmZWd1htVUNIU2M1bjk1a09qMV9CanBLZUZVcncyOVJ2Tkd6ejN6M3VKX2FhUEVUWGxGR3daR2kwY0lYU3pteVR1QU5pNXJVSUtaZ1drc0Zid3RIZHViTU5XOHlRZV91aUdvZFdpQzgwVktMVW9EMG5Cem5NZ2dfSlVaOTJzcnd3UjY3NmRsS25PdmtoOXJUeVVnMWtSaUxTbko0WmJMSzB5cWpTbzdncEY3?oc=5",
+        "title": "Spain votes in an election dominated by housing issues and potential far-right gains",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-11-29T17:50:14.000Z",
         "cat": "energy",
@@ -236,16 +284,6 @@
         "source": "Yahoo News New Zealand",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYU15QVNueklnRlZSQS00RndUd2FLaVYwY2I3TnI3ZHU4Mnl0bkFCVzFlMjhlTmRacmhxclFiMHN0VEJ3eV9FMEt5cnJiLWNGelVDbWVoNkRUSEk2UmVFWnBzUUQxTmI2SDVzMFo5QkVXb29FQ2c?oc=5",
         "title": "Spain heads to the polls as far right eyes government for first time since Franco",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T17:41:07.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Українські Національні Новини (УНН)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc19RUTREQ2NhZW8tY0l3MC1DTWc2YzZoUFNwZkIyM2NhQUVmb2pyYkt1aWQ0N3VoMllZbGVHN1JUV3JYRXp6N2RTaGV5UXRieE9EMFpONFRQNTU0VTlabnFRZXc2X2FXdlc2VWVqWkRUYXlRN1RYT0VpazdsLUpVdjZOZ0dnMFlKUjNubVhGdXczUVRIcEJwNS1KdVlEOElsRDgtaFhLcC1CX2Q5M3Z2ZXVyczNlTjJGYmxvRmxR0gG8AUFVX3lxTE1nZm5JUzRZYUhjZFdRaEtuQnA2MldYbmVxaWVsUWhOdHBGd0YzS2NtUHc1SDNkYUtmYjhqNWtBUlhPYnNJeHRzX0NkR0VwV3NheVVWZWlwd2tzR0V5VmxSU2ZNNDZpVnNXTUUzelNKMEo3dmlUeXNfTF9sNlRaX0V6QzVfVDh1TjJzZXpSeDRSaHlDMXlCRzFaQ0taQl9TdC10eEdKRE50bnhPUkd2eVYzN09hZ0gtWXpsYzZE?oc=5",
-        "title": "Russia may launch a massive missile strike on Ukraine within the next 2–3 days – monitoring channels",
         "official": false,
         "forYou": ""
       },
@@ -398,38 +436,8 @@
         "title": "Inside the ‘Black Sky’ plans for a nationwide blackout",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-27T13:58:47.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "TechStory",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUNCUzhWZk5YbkkyTEYwdC1NdWRmZ2lzcDIxbEtIRl9aUUJOOUJycFBZUzJzRkJhM1BpNHRnbEdlU19kUjZjNE95VktwUk1RLWQ1WnQtOFhCZjhoUHF4T0wtMjFfLTV6T3lKVWRINUtTQkloV0FBdUpJTjlVNElwaXQ5bmFYMWdNRC1ucFB1LWNjcWdNOGlvSkF4ZXZvYWNXNloyb2ln?oc=5",
-        "title": "The US Government Is Under AI Cyberattack as Hackers Target Intelligence Agencies",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T13:18:54.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Marblehead Independent",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLVQ5RlBpaEhsUEZzVC1UUWJRSG1MQllXdVE1dkRObm5vS0pmV1phMGJ5TmNfbmhkSjRNaGdJTUd2Q3pXTHRlajVvNUZ5SEM2NWhEaHB1Nmo0dER2TEg5MXk3d0l1UVVRcnZFdjdrR1lwVThkTUgyb1Utb3l2UGFOSzlyN3VyUFR2cm52STBCVWdqN3pTQUlV?oc=5",
-        "title": "Widespread power outage hits Old Town, Marblehead Neck",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-27T05:06:26.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Asia Times",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQclVrSC1sRnVmRWlYaGlKUlZCWFpZdHNfSm5sUVlHYTJSNWZ4Y0F0MmdxRDBwdkNjUmZpMjFhYUNybUZPd183S21Fc3VsZjJudnQ1MW1WYXh0VzY5SVVqY3BURFRiOWFqZHpuRVFXQzM4NHJraGxQZmpoVEJEQ3lhZm1LdlpsZkN2TzFWODJxazJtclhv?oc=5",
-        "title": "Ukraine’s laser drone hit is a milestone, not a silver bullet",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-29T21:00:39.774Z"
+    "updatedAt": "2026-11-30T03:02:56.178Z"
   }
 }
