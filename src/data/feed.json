@@ -4,6 +4,54 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-01T04:41:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnZIWTZLM0xSSjFJMUxOZ2RLVVdRcm0xS0hwUXBWV2ZWejdiY2VuV3F5cWZWNnBvVWhBUDNxUzBhVnBqN2RUblYxWDQwcUthN0JidEczTkNWN0dabUpya2NKZDZQbnlkQTlyM1FIZzB3Wkg0dWg1VGVTbGl6NzFvREppNHhJQWlVZXZteTB6ZlVTLXdBQ0oxR2NhaUxhU24yVTdVd3hn?oc=5",
+        "title": "Sabotaż na kolei na Łotwie. Dwaj mężczyźni skazani na więzienie",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-30T17:05:22.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wdm1BOG1sbno4ZWczTTd6RHEwM09IY1d2OXJmR1VoN2xNLXVuckRzWF9DSktrX1d6V0FtcmNIaTVhSlRRRVdnWlBvcmdrRThfTndmU0t3c0hVSEZzTkdmZndVbkRDU0xLN2JoYUR2eC1IS1ZFNGdKM2FSNG9hdw?oc=5",
+        "title": "Wojsko zgubiło granatnik. Apel do Polaków",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-30T16:31:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHJDYmV3V0hTRDFtWWh0a0hrTzhwLW45U1NWekFVT0JPd2ZwRVVIUDBkUEJaVURzLTZ5aV9ELWZ5MWRMZnk3SlhnNVJzQjRWczc4NXVKbl82LVQ0a2xieUNGbHl5VUZrYS1EbGUwQ1ZCS3lmZlhBNWdUc3hna2pkYXliSTRGLTlwRWFrR2daYWo5NjdTOXRxZE9iNHk4eGNDQVdhTUFjNEZWSlZZXzdXMlVJQk9zWDQ?oc=5",
+        "title": "Rosyjski dron zniszczył polską klinikę PMM w Ukrainie",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-11-30T14:59:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Portal Samorządowy",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGdaWVFwd3Z5NWVnc19XQXpLcGhESHI5eG5ZUDFFSFVzSEZzV2F4Ry1WV1FrSVg2X2xFVkVaU19YdUF6X2hYZW15Z2d2dVZiOXRBNHJaZkVpLWZGbEw4NmhFTUxkTDF3bEY3OFAtRjcwV2xSU1k3Nnh5SWoxSDRtWi1QaHE2NlZ4NHl0Z3JZc3k5Y2xHdmtqeDZOdGVQM2g2LWJiLVJab0FyYjNWRlpZU3NFWjNteWtNRjdadGdQYw?oc=5",
+        "title": "Alarm i ewakuacja uczniów podczas ataku. Szkoły dostały modelowy plan",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
         "at": "2026-11-30T14:04:50.000Z",
         "cat": "security",
         "sev": 2,
@@ -22,20 +70,6 @@
         "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-11-30T11:45:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rynek Zdrowia",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVGhZczU2SmFFWkpEVHJla0ZhSWxjNnhtQVVDTHNpVldzc0xRbVc1TXZTQWx3dlhiTDJ4VzFVcm5oXzQwSUZsUkNpSzg4MUhnRkJXNXFpTXdGWVRyLXJCdjBSQUN6Rk5MYUpsY2luaE84aVZHMkFjUE5FRXNTNDJlTU02UTJJZFdyVWNaQk5fYzkzZHJrZ2pyMlFxY0l2TFNnLVpxZ3JhY0ZYMlUtX0p5QWVDa3A0bnJ2V1NoNG50bVRxbHlyLUNmdmxpd1ByVG5pOWVNdGlFQl9tbzA?oc=5",
-        "title": "Rosyjski dron uderzył w auto polskich medyków. Mobilna klinika za 80 tys. zł zniszczona",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       },
       {
         "at": "2026-11-30T11:27:02.000Z",
@@ -200,43 +234,53 @@
         "title": "Cyberatak, sabotaż i dezinformacja. Eksperci o słabościach systemów OT",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-29T08:51:48.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXFXd3FmZmJfazkzMlpJX1ZZS2hXdG1nblc2UEFwTFUzNi0xOVZ2enhBelk0MzQ1NlBYN0l6dTllRHBaa3ZFUHlZUU1VWjR0c294RS15NFNDem5wZ0FKZUFvUk5kWlhhQnlNdE40VnJHOVdoSXRjcExTdTMxb2h3Y1lzWXJjRUJKR0JFVExTVmZXU0xQeThwN0JoQ1FMUGRHc01MbU1BbGh0R3FtX2FGUDVrZw?oc=5",
-        "title": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T11:49:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-11-28T09:22:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFpLeEdKU3RsZWxfWEpoanFPUGN2SVZGWmlzckdTeFRwVVNocTNqWnNEaGpkQzItOV9vOTJ2QUFEa3BKaW82Mk5qUzhLcXcyeVVZWTJfbkxMOEVIRnJmMElGYjVYQ3lIWnUwcXI1M3lzeXJZMmN5QXotQzM1Z0czOHlqNThDTjlQWEdoTDlFSXZvRjloNWNKV3czOFhLa21sbWoySTlUTXMwWG5hbXlQMw?oc=5",
-        "title": "Rosyjski sabotaż w Europie. Eksperci wskazują na te kraje, wśród nich Polska",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-30T14:36:26.531Z"
+    "updatedAt": "2026-12-01T05:14:29.664Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-01T04:52:09.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "OFFGRID Survival",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
+        "title": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-30T23:14:50.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSU1WbGVvMWlqb19wenY1SHBmRjREdjFEOC0xdzlYaUZONFZxY0prSlRmVmxnb3J1LUszQjFoN1JUS25tY2EtX21NQWRrNUJSZ1Vkc08tbms4WGlIb2xhZ2J4NjRtSUt1LXZxQmFhanBPZzdGVmhNemdpeHhfYUVnTTcxekVCdjJPdjZWcTQwSENCTUhTdGdjeHdRZjJDeTdNeEtUUklkQnl6TWptSXdv?oc=5",
+        "title": "Iranian blogger faces execution over photo of missile strike site — France 24",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-30T22:10:14.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "EnergyNow.com",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5",
+        "title": "Cuba’s National Electric Grid Collapses, Reason Unknown",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-11-30T15:10:18.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "ECDC",
+        "url": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks",
+        "title": "Shamonda: EFSA and ECDC assess animal- and public health risks",
+        "official": true,
+        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
+      },
       {
         "at": "2026-11-30T14:27:11.000Z",
         "cat": "security",
@@ -396,48 +440,8 @@
         "title": "BREAKING: Police shut down Manchester Expressway in Columbus following reported crash",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-29T02:31:33.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Eurasia Review",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORkJUYTRzTE93eDl1RFMxWE55czB1a0NjN1Rpc1hSYlhxWUJNT2RXcHlRQ1ZrLUl0QnNJUlB0SG90ZzZxWDNEalB5bjVkLXZIYXM0ZGx2RmZvTmdydktWN1UtcWtOeTVoWS1jUHVZR2Y2U09hSElOS1ZyYmtabnJMVGUzcERKMHA1MVdGSUNhLTR5aWdIRFpyWkZPYnhiaDRPVzUxYWRNdHZsUWVsTEE?oc=5",
-        "title": "Spain Election Candidates Clash Over Economy, Migration And Corruption",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T00:32:56.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "ET Now",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdVB3SFhwWVA1b21IMDB2clBxSlFUMGczUDlFdHliLUVFT2xkeV85bWk5bjA3NTFwZzVmdUdqb1U2bXhkZGQwblQyQVk4bkd6eGU5LVphc21GUWVZay1TeVk3Y3BUMjFsMC14YWJYbU5ucTdkSDdteERlRWJvTTZicndfM1BkUF9yTDMwM2VDN01BYXk3U2ViVlhHaGFRTlEwYjV1cW5JbGdEZG9Qai1nVGJWRWJTQmtxZXVqb3V0dUFmYnlCM2kza2l1RnFXS0RGM19vTDU5MjdQX2UzZnJ5M3hWV2pYM3lUT2ZuY1E4bnRaV09GQ0VCb3FXaFFuT2tZTHVUNXNVOGVRVDTSAZACQVVfeXFMTWlsMnVvSXl0VFNvWklOb0d4aVlQbDM3OHN5WGZNRXZFaEEySC1EVmF3Q2pNMkprZ29zM1dCcGRPMUh5NkFWWmN5bmg5dzVFbDBsSWtvREpBbng2OUdEbXFhcU93UzJHcFUtR2xKdFRkVjNhenl3ZjIyX2NiVEEyRWFNckEwOWVyc010WnY2U1hqZ2ptWjlNbUltMTdFVlQ0NWNVMXM5MmozdThNb1oyVWNBdlhsM1dZdTNxaHphZDBIWTRXb0V3LWVKZld5Y1pyeVpwTFpOcW0zeWZURk5VTEhVdmE3Y2c4WWs5VnNYSS1ZMUJzU2c5akI2bzluaTdCSlk1enRxNmVwMGhkSDRibGg?oc=5",
-        "title": "Another cyberattack in Britain? Why pensions department took some of its online services offline - Here's the reason",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T21:20:13.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Euro Weekly News",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHFHN3A2QllYTDdteEp6Qm1McUpHRjlqNFA0b3FDR2FuQkV3UnpfV19uU094aExlWUdxR1FkRml3VzBwSkUwSHZkeGlxd052YXJXR0ZhZGxzM1JQQzlKdUM0YjNsdzRWcWdSUDYxQlh4THNpbHcwVk1jS2NzZDJkWUJNTjd6NF9DQWl4aFNoQXNVR1lPdzM2UVU0R0E?oc=5",
-        "title": "Winter power cuts: How to keep Spanish homes warm and safe",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-28T13:00:25.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Beinsure",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUN0SWtrT3p4aWNIZ1hTbUhEWThXLWNpYm1FeGxEaG44MEc2UklBUTloRmdmOVZmX0kySlRWXzIwTVNGXy1VdEV3dW5IejEtV25FVmJ3UGZDclN0d0hoemNUWmtIZlFMOWtReHZzelRrZTJVUE1wOEtqRHRsSTdxZGFSQWZ0MjlDWEZPU2xwTzRROXEzbERpam5TbGV4b3d0Mk9N?oc=5",
-        "title": "pCloud confirms password manager cyberattack, exposing user email addresses",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-11-30T14:38:36.488Z"
+    "updatedAt": "2026-12-01T05:16:39.071Z"
   }
 }
