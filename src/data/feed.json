@@ -4,6 +4,108 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-02T00:28:24.484Z",
+        "cat": "energy",
+        "sev": 3,
+        "source": "PSE",
+        "url": "https://www.pse.pl/",
+        "title": "PSE: dziś zalecane oszczędzanie energii",
+        "official": true,
+        "forYou": "Ogranicz zużycie prądu w godzinach szczytu, naładuj powerbanki i latarki.",
+        "guide": {
+          "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
+          "label": "Jak przygotować się na blackout"
+        }
+      },
+      {
+        "at": "2026-12-01T21:09:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 8 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-01T19:10:12.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzJlb0NwRC1MM0hCX2ZGLTNPRDlQSkRzaWRJRUtNaE4xTjktRlNrSllaUjJkYy0xb2dIS3B3UXJPTjZDaEp2Q0x4TFlSZy1LWUR4cV9PbVNFQk1HTHdpWDR6UnJoV3VoYXR5OVk3dktfdGhSZWo2OFJnSVF5SUszaHAwQXNhS1pkaF9sMVFpZXNZVGtVVFpmTzRkdkY3bVZjQlVabzE4b1YxRUdCOUxJ?oc=5",
+        "title": "Ewakuacja basenu w Skierniewicach. Niebezpieczny gaz podtruł osoby na pływalni",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-01T18:30:47.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMEZqYzY2OEc3eWJqaGl0MWJuZktPNGtWZ3g5NHZFOG9lb3gwa1dNd3RXQ3pOdXFjSzI2YkV1VHREMmo1YkZ4R0l1bFhVcnZMcXpHOVh0cU5qd1QxSGhBeS1KS1Q5N29FRFNCdDVROXN5MzkyNFNlank0RFFCU0paNkxmWUh3THh3VVZ4VHJBdWhPVjZPR1RmUTZDYkRuMXNTMnA2U3UtOFI?oc=5",
+        "title": "Jak GROM zgubił granatnik i dlaczego jednostka próbowała to ukryć. W tle nagły ruch MON",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T16:22:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUxZQm5zeU5TQ0lXbDVfcTRfT2paTVhyQTVCTUJtQXNGRmZlMnM0OWZGQnVONHpfcHlVY0l4Z29QMlBsV3A4MWFzR0N4YkJVbENvWFNIV3plbV9tYk5ZUV9zdTVyclU4ZTAxTWJCV0NuWENPWmE2ZkpiMUtMa3ZmQkZTdnVWSmtnV014azFRY3J4aHgyX0lkbGFraTI1QVQxMmlqa2lQOXFlRk1qMXV6NUc4QUdnWms3UzJKMw?oc=5",
+        "title": "Ważna zmiana. Polska uznaje, że zagrożenie naszej granicy jest czymś stałym",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T15:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-67280/",
+        "title": "Podatność w oprogramowaniu Mikrotik RouterOS",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-01T15:33:06.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVms2NWtJZC1RRlMtVGZ0Z0M4THlhYUYxdlIwYnM0RV94cDlxY1dkcG1vbWVCRUJ3Z2hWQkZpV0ZxQzNBX2tjem9rRXZIdjlDOFM3dzcyQUtSYkdnTFAxNWZzd01HRVg5eUlOQXQwTC1PYkdvWVFNVjExdHJwbGo2aGIyU09RaWF4d2pIa0VtaTBhRXNlWE1ZeGNaNE0xeXVqdjBjZFE0bVZVNV9HLXk0?oc=5",
+        "title": "Sabotaż na kolei w Rosji. Funkcjonariusze FSB zastrzelili podejrzanego",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T15:04:33.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbTJCQk1EU2ZISUExRVJRSkNfX3Z6MHdkZW9wM0Z6OE9RYnZVREpBTTRacEdyVHpwMGhrRFpsdUNQR1ZBUWdPWkdoWFdDRnVka2JhdkJXQUxFa2FUS2R0MTQxVUhwY0lDN09tZTgwUWxLRjhQX2lDQUIyVmlKTEVZeVJDOXhpczJfT01YbFcxYkdEbTFUWnZTVldRLTZ6Zw?oc=5",
+        "title": "Wirus Zachodniego Nilu wykryty w Polsce. Naukowcy wskazali miasto",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T09:49:32.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1NCdU5fdGdyOXFPQ3JvV09YM2dnelp6XzdLLUNwUjcyN3B6bVpqUUtVbTMyNE52OXQ2UndWWXdmOFFYR0k5alhVVHJhd01VLS1SQmgzb2lyeG1fcjNWZ0U1MllLdlBSZ1JTNjcxcWVYQzZrTzhGVWFULThpRjFoUXJXRUJpWWgyS0dtVWZ3TEdtTnh6ZFNBaElFNTh3MzQ?oc=5",
+        "title": "Ewakuacje w szkołach w całej Polsce. „Młodzież musi być gotowa\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
         "at": "2026-12-01T04:41:39.000Z",
         "cat": "security",
         "sev": 2,
@@ -132,122 +234,50 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-11-29T19:43:46.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUFlHbzBkZVVEeU04WkExR1AzUnNDYVF1QUVwR2VWOXh0TmtiOFpJa3AxN3Nua2YwNUhPNFlwS3Y1TWExa2dkN3dSZ0Y0U0F1VzhtZEgyemVERzh3c0pGcmpZTm55YngteGk1dDFYd01SczNqSFNncDZzNWZ3NVBMMWV2VlhwanFIbk80V3hVdGlxVlVKbWNiR3lSUDMyVVRkQjFtUTFRb0ZtSGNuZHBCdzQ2dw?oc=5",
-        "title": "DORSZ ostrzega w związku z alertem RCB. \"Element celowych działań dezinformacyjnych\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T19:25:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSjV4c1F6R2IzTkFpdkR1akd6ZHFjV1ZtcFMxYnh1Vk1iUk02eUJ4UUdkbmZELXNyeG1VNlNOdUVBNVNKSTFUb3ZrRHc1NW9xY29JVXlFRW54QmN4RmMxa1RjeWYxVUVjaURBaGhVNUtLaDZGN040STdYcG9CSGw5ZE5ZcVNQMGVlRFVCcXJhYktxVHZtQ2tpSFZYbE50RE1rMEJiRGpwT2c4SE02Z2J3Z2Fjbm9kaXN6UjVVX1VvcjVRZTZGX3R4NmR2ZWxac0hB?oc=5",
-        "title": "Polacy otrzymali alert RCB. Wojsko podniosło gotowość obrony powietrznej",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-11-29T18:48:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHNTeEtHTTdnNFEtQ2ZncFZUNjVDWHZsVlo2MXhfZ2hqUlhISEhWUExzNHVoQ2xwMm9rWkZqUHBaUmwwODlxMG1XX01RRWQ3U2NTT2JYeElxWXNMOXR6MUxXUDZLZThVSFNETkFMcEtCVkRvSDYzZDQ4UVVud3M2Z2JMOGlMLWRnVmNiQnJQX2ZhMzN1TEplWld2eUxpS2w4QnhWcG1vc1ZhNUdu?oc=5",
-        "title": "Chińska rakieta nad Polską? Jej szczątki mogą spaść na Ziemię",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-11-29T18:46:36.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGVKMzFLLVhMSTR2U2k2U1B6S0RQMzlmN29hYnhReUs5SVplQmphcndUTFBJeElpZXVHQWhGS1FBc3lyVVR2YkFWazg5dF9FNko5dm5mQ0J1bDZTdmkyZHc2YjlVNE9OUEpDN2VZTi1fajVaM3lJdVFvTXZ4LXVqd3FvNnJQR1NXTmcyNnF1ZzRMSGljTnpvUFU0N1pYZw?oc=5",
-        "title": "RCB odwołuje alert o ataku na Ukrainę. \"Brak zagrożenia dla Polski\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T18:03:11.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSy1iU1BteV9DNDl3RHhVdGdCNDV3cnRBck9xTkU4UXdkRnNyWmQ4YzEwZTRWZENLRmlSRnlyZGdzZzQ3SmdXTmY4MzBKQ2tGbW5LQjR1R2hRMk9CN2ZPbHl6ZWFLV1ZqSHBMZXhxaFM2bkdXUmQzYmFWYlNYSTNFMXdwY0JzeHN4TnFYNVBaaTJJS0NiN0tCR3NyX0wxVVVwWUZQT0pB?oc=5",
-        "title": "Atak Rosji w Ukrainie. RCB odwołało alert dla mieszkańców Lubelszczyzny i Podkarpacia",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T15:13:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTRRRURKZFA3M2g3TVBtLVVBdk5HZ0JMc0tDeVJhRnN1RERxaHQ2eWJMa2VCbzVRUVVDdHZ1Rmtxd1Y5VlM5dUpzSnNvVXQxMEpERmkzcnZ3LWk3czJYWnRIQ1BkcUpXNnlNZDRyaDNsRy1MRkN6WW5rdTJNcXZBcDBuV2VKRXVBek9jWi12Zy13aFhFZmVxNFcwMU1GcFU1Uld3dWNmNm9ST196aEE?oc=5",
-        "title": "Deorbitacja chińskiej rakiety coraz bliżej. Nowy komunikat POLSA",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-11-29T11:37:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-11-29T11:37:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-11-29T10:24:56.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "CyberDefence24",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3NrVG14UEhWQ2pzQ0U3MWpmMXYxMXFtZmtiWXd1NlQ0LWNfVUFxa0N1dVdxNGROeGphb1FWRGFJQkFPVjlzempKSE5XX0tyRS1PS0xoUzJhblhpZkU5QWw5ZmRNYmlDaV9saENVMDhGNm5pc0hVczl3MFpWTDlVY0R4OHB3bDJ5Z0xmZTVJZEhjSFVKY19xTWRWM0NKOGllRnlVb3R4NlY3enlhd0doS21UV1RyZnJzUGlPR3ZHTjJIRDQ?oc=5",
-        "title": "Cyberatak, sabotaż i dezinformacja. Eksperci o słabościach systemów OT",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-01T05:14:29.664Z"
+    "updatedAt": "2026-12-02T00:28:52.470Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-01T04:52:09.000Z",
+        "at": "2026-12-01T23:27:51.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Tempo.co English",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjNGaG9ReXRBMmg4a1dYRURTRnNtd0tSTDkyakFlQ1VTMnRxN3ZKdFFvX2REVlF5RzFWNlJHRVkxRGthaWw2MTgtMWZTR214dkg3eGtVRHpGQmZLbFRDeEg0Y0VHbVJXOHN0dEJhWWVTVktNd09LcWthMDBBLVgwODdPRlhHaFBmNGpDc0hEdFliNFQ0S09rM1E2a2VWdkdRWHFTeUZSUnVienludDVBaHBhSGhSczRtaGtPV3FMMV90bHN3Q3BtaXRLN04?oc=5",
+        "title": "Sri Lanka Reports 20% Drop in Elephant Deaths in 2026",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T21:38:12.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CBC",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
+        "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T19:21:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRTliblhnclpGdVpldmVLcnZndWFCVzlDdTZlM3g1ZE5OTE8yRTdMM1FxVnZQd21Na1JJOTljNGFENlMxeldZRGppdHUyRDVQcV9XRV9vQTdLYldGd1NQdXB5U0pMRDhqSHZXS2VsbjhWQmJRUDZOVzExSHh0NzduNlNzZER3SzlwUDhMaDRxa2lUWkVJQ1QwR0FjNXh4bVA5ZTExSjJSRkdHckJFMTlBdg?oc=5",
+        "title": "Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-01T15:30:39.000Z",
         "cat": "cyber",
         "sev": 2,
-        "source": "OFFGRID Survival",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
-        "title": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline",
+        "source": "TechStory",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUlrc2RVQTdQQ1d0N29GSndNQURSTkdSd2xPWE5rcEIxY2lJVWU2d05sckpEU0E3VzBIZWpvSlBzUkUyR2FzNm9YZEUtemx5YkJuR0pPeWRaTTB2bXdGY0VRN1ZzSTdLNXd6bGZ1ZVNfOHNKWjlibTJhMHpfMEdmMlgtR3ZUZ0haLTdVWXN6bkNMRGQ5UmJaY2xReko5NDRJOUQ4YzZRamNNQzIxNF9EZ0tkVlZMSXhfQkVGZVpWakZRSUZtV3VYWkh6VC1yQQ?oc=5",
+        "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Public Websites and Services May Go Offline",
         "official": false,
         "forYou": ""
       },
@@ -410,38 +440,8 @@
         "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-29T11:00:35.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Israel Defense",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yaE9OQnQwU3VoVzFYaTdVdFE0Z04zcUpRWU90MWw3LVhSdjlMaDBERkZtZHJWZU1tSkpuUnoxZGVod182V0tMZlM1bWFUWi1NWVFGTWxHTVU?oc=5",
-        "title": "US Marines Seek to Double Naval Strike Missile Range Beyond 500 Km",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T09:01:23.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Antigua News",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX1JTMS1uTmx0YTE0RmtYOVZIWDRVOTE4emNyaHhETjlBSldlTkdUU1YzWktmOHRjSGtVM3V5ZEN5T2NmVjZlVHV1N2U1bi04bEZGVWRod0RqM2Y0R2htazNmRjBQZTN0Q09TLWxRd1o5Y0QwODczNFBiazdITjBwT1dtZ1N0ekNlQThjeWdjYVFqZw?oc=5",
-        "title": "Guadeloupe hospital cyberattack disrupts monitoring of infant bronchiolitis",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T08:29:57.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "CNAW2 News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWThxWVJVNGxWd1pIeXczRkM5NF8wVVhPUzd4RFV3Rnh6bUE4UXc1ZXZMOFJseHF3V2JZYlZVXzZiazBLbjFsenk0bmhaZDRnVEZULU9uWng1ZzNXam84V1o3WUxMRHBINTY1VDMwOW9RTWhSUTZyWGlDYUxsV1NQaWR5ZXRvQzVqSGhIZFpZRzdETXd0XzdTaktybVBNLWJP?oc=5",
-        "title": "BREAKING: Police shut down Manchester Expressway in Columbus following reported crash",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-01T05:16:39.071Z"
+    "updatedAt": "2026-12-02T00:30:11.372Z"
   }
 }
