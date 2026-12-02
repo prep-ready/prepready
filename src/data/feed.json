@@ -4,6 +4,60 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-02T17:39:33.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUxaRFJFdUNTT0lSanRFZm5DVTVlR3RGMzBwMXJZdk1EY3hoRGcwUnhZbE9DV0QwT3pfUXBJdC1HZzdEdmpRWThicTljZWtqcElWUWpUSkZHQ1c0R1lvVU01TmpGdkM2em9GRzF1enBSZVRpMS02LXpCRFYtbmtQQzhUYjdjeGVHTjl2Nk5LU1hQcWYwX1J6Z21Vb04wR1JqNFBiS2FFejlDT2pkel9oVXVBT192aEpX?oc=5",
+        "title": "Palantir w polskim wojsku. Jakie są wątpliwości i kontrowersje? -",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T12:22:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTm4weGh4bW5Sa1lLN2tnZUJ2NVotX25acnJFUGJoQzBVNTUwV0RmejZpclRHcDExZ1k5YVM3ZW5RNUNGNkRrWlEyNGNCM2JQT1NaMHlZSmxQTGxNUHo1b2tfYWNNb3Y4dTUteVMzVk5hZWFHLXNvZzZMd1d1RmdDU24tOVNGeV8zRUtBeTdzWUg1SlJuOElyQ3BjR2hrVWgxNUI3dHQtOU9hZVNjUDhF?oc=5",
+        "title": "Polska przechwyciła rosyjski samolot. Szef MON pokazał nagranie",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T08:48:57.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1BOX2xFU2pqdFhkMS1qR0JYVldyYV9MN0taSjRnd0xnQmZXNWVUWF9hbUNTTEdkOHdQNGktNFBJWU9wRzRISHQ4NkhWTGY1ZkEzZ0FtUWk1VnB3RFFYMDktcndGQmJ2VFhVaFNycmYtSmtmMjJHRW12dkFRQlBfbURpV01UdzM5REZEcVR5bVlFZnp2aFdzbnRRWlNLSzB5VzdmRVlNaDdqc0kyY1p6Zg?oc=5",
+        "title": "Toksyczne powietrze w części trzech województw. \"Ogranicz wietrzenie pomieszczeń\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T08:29:08.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOU1xWGJabUdFM1BTVVNOZzhxQ05VQ0VKdGtRM2kxRm1PenRsamtWdV84TThvcFZqR0VpRzZDMGRxckJZQ3hDa19SZDlPUkg2X2hjUDZST3FjQTc0eXVNcHVwMFJYQ2g2N0VHSTJFRGpVemktVDdwZjdDeEdWdkE1YkNURlNfUmRh?oc=5",
+        "title": "Litwa wysyła wojsko na granicę z Rosją",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T07:05:09.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1hvOUYyUG1uNW9zSjB5dVNPZE1ZU0kxX0lpa2ZJbjFyVHhES2t6d3prUThLUHJNZUVqaGx5RkRUajVmUUtSeFY0QUliTnl4MkozcHdFZ0hXeFQtYUJ3LVMwM0RCcGEzNnVvNUNPek1vRE1ZRW4tRnczMElCNnRrMVo2ekJPZnBO?oc=5",
+        "title": "Alert RCB dla mieszkańców Gliwic. \"Zachowaj spokój\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
         "at": "2026-12-02T00:28:24.484Z",
         "cat": "energy",
         "sev": 3,
@@ -16,6 +70,16 @@
           "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
           "label": "Jak przygotować się na blackout"
         }
+      },
+      {
+        "at": "2026-12-01T21:09:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 9 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-01T21:09:00.000Z",
@@ -162,85 +226,53 @@
         "title": "Finał pancernego programu. Wojsko Polskie z kompletem Abramsów [ANALIZA]",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-30T12:01:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny mróz",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-11-30T11:27:02.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "OKO.press",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFRiVjZrUGJoMDFmbkRMTWpEU3dRbTVwZnR5V2FKdnBROGVlUndjNUVXR3BkQlY5V2tlQ2VOVGlLN0dXcTMzWmZ5ZGNUdXR1aThIRXU1LXA3UXQwOXVZQU5ibXlMZHhYNUZVMjZhUzJCM2lGRWVtNjBva2RmdGUxUmxzSFlVMUkzQV9ueHY2VWpKWWlDNjlJTzduR2ZzTTZYU3JqbXVZbEZsWEF2d0hIYnRLZjM?oc=5",
-        "title": "Strzelanina w Polsce prędzej czy później musiała się wydarzyć — mówi polsko-amerykański psychiatra",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T09:42:38.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTVLa05pSE9RMzNoWmgzYVZwZWhpVDJ3UWhHRjg3OTVrbDB2YUMzZ2UxcWVEak5NbXpZemNLYjNld0tScUROb0Z0ZGtRRVphTGxSdURmY0d4ZnBfcUt3M1U4Z3NGZkRycWozckpnYXBrYkdhVnpRbHM3dEVfQjlpdGJURmdSTTUtVlpNQzVCMDZnb3A5VkpXdzhzUGNEYzMteGJncjRDSmw0bHgzN1hHckZPS2JmekU?oc=5",
-        "title": "Cicha epidemia dziesiątkuje Rosjan. Zbiera największe żniwo w Europie. Władze tuszują prawdę",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T08:40:27.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFZqeTRiSk9Ubk5vUHRTZllTTkJNcE9KMXY3dXRCYV82UjZpMHptem9tbjhETTh0b3dHOTNnY2xPVUE4LUpvbC1vdHVMMk1nX1J5bUVLRkRrNzhyLWd4dGVGNkxzTkdUcWxVU3hBOGlLczdjOGtJWHB4YTRpMnpXU3NlSTZ0SXZza19ENU1SR3o2WEx5X0R6Tk42RVptcjkydVo2QnNxckpVWHN3NmkzbXZMRXdMWDFOaEl6RmNvb2VDUQ?oc=5",
-        "title": "Rosyjski dron uderzył 7 km od Dorohuska. Odwołano alert RCB",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-11-30T05:18:31.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1V3UjdrQ1NlSW1PRnJFZXBWNW5ydzVGRkp2Um0tZUFwVHU3Z2pEd2NDS0QwaW9ybVRfN2dPNndZMU9jejJySElWS2J4bnpLSmJmOVcteU1pNnVqRGd2Qk5WX1VkMVJDNTQyUjVXTzA3cHNQT0RfRVUwNTVyMzR6NzNTMXBJQ2RVb1ZZUzZLN2FpYkxpV1hVdHdGQlRYT2VuQ3lXZ21FRUlEVmFwSDJzTVhlWjI3SW1V?oc=5",
-        "title": "Alert RCB na wschodzie kraju. W Hiszpanii triumfuje prawica. Podsumowanie nocy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-11-29T22:00:11.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjdYU2ViUWxmTFVGcVBGV2RDTy11Y2s0VTZST1RtaElSZHFEalpTRm1jU25rc3N1enR3bmlzbktrZkduRzZvNnF6eUt4ZXNJQlBPQ3Vid043TTFRcDNVaTVKM25DamtSaXJXZGxkTEk3aDd3QjZqMU4zVVQxamV1NmQzWGM2bW5lMEFsaWdR?oc=5",
-        "title": "Ukraiński dron spadł w Turcji. Tyle wiadomo",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-02T00:28:52.470Z"
+    "updatedAt": "2026-12-02T22:09:42.179Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-02T21:30:04.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0poSncxUVduellxNkZrazFGVGg5bHItaHFSSFZNVzY1dGk1MnlGODVSWXpYWGpjcGxJOXMzYjlZaGFyWDZqMmYxOWVWTW5ORVE1M1UyT0YzUFl2Zlhja2JROFU5S0JCTXFqbUhKdEs2YXdZRDRmM3BfYXp3cjNPYk5HNkFPYTBWX3dRdGRRV2RUeEV5cWFqS1RB?oc=5",
+        "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T17:07:29.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Hoodline",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9kUjVuYmJua3BFMWpjUEs1UGlPMU4zOVQteEhTV2ttbDFTRDhycFhfRWk0ZVpQVFFHR3NyT1o3XzNfbjNuMHlwVjU3dW5iMGw2UXUyZ2lqQ2oxVjV2MjllNE4yOGlVbk13NTA0ekI5Q0dxc2NXUE1WcXZIWG14QXFTaUx2OTlxRzlIeHJpNkJzdmQwQ0hIUUxlR3dsbGh3?oc=5",
+        "title": "Seaside Crash Causes Power Outage, Driver Hospitalized",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T16:45:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
+        "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-02T13:03:42.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Odessa Journal",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVpYRnAybF9qdWpZc2IzdFh6QklZRFF0anRNZHljNk9OckNhYXdtcjNnYi1rcGZMaTB0eDZ2MXR5blhKVHJRYkJEbExyX3ZBeWZjQzgyN19SUnlPMDMySGdqWDRxNHdNMXdNU2NWcDBUOFpuU29WcDFya18xdDdoeGx0N2N3X1RXcUFsLXJIbVhQd2ZFM0dYVW5TQ0pCQ2dzbnVpM0pOcVloSHVBQ2FYTw?oc=5",
+        "title": "Russia Spends Over $100 Million on December 1 Missile Attack - Oj",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-01T23:27:51.000Z",
         "cat": "energy",
@@ -400,48 +432,8 @@
         "title": "Spain votes in an election dominated by housing issues and potential far-right gains",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-29T17:50:14.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Yahoo News New Zealand",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NYU15QVNueklnRlZSQS00RndUd2FLaVYwY2I3TnI3ZHU4Mnl0bkFCVzFlMjhlTmRacmhxclFiMHN0VEJ3eV9FMEt5cnJiLWNGelVDbWVoNkRUSEk2UmVFWnBzUUQxTmI2SDVzMFo5QkVXb29FQ2c?oc=5",
-        "title": "Spain heads to the polls as far right eyes government for first time since Franco",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T17:14:06.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ukranews",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZllMMUEzUkFDYmoydDZFTG80VG9qam5TMEQyMnhFcGllOVUzVHk5SXUyR3BMTTU3N1V0LWJySnMzZ2Y2dnNCSnQwa3djRUszUVBFT1U3ckdBN0g4UFpvd0lJd0l0Z01kSGE1cENjbkU3WnBGRGVEbWN3aGVta0Y3cnJIalRiRWVPb0x3blNMMktyc3V3ai1DdUsxWU1WM2FHd0NCMEN5Mml2bXZDSy03TlI3NmowUm_SAbwBQVVfeXFMTWExbFN2ZG5RWklGN1NKcVRHVDg5YlFDVXhLRURPZ2xISlRHdGJaR1ZKWVJQVExJaEFpTl9vcnJIMEpnT1VTM0p0THlWLXp2ZEZ3LTFjbE5YRHp0S3dkLTU1aFNIV2pkcDlOVFdwWk1wU0g0allLb3hhdjE2Qm82RVFCU3NDclMxSHJPcHBqNDFnbzhSQXVXc1ZYUkw2Vlk1ZnZoaktRUUZ1dHdjX09nVWdvVkFfa1FrOFNyS3U?oc=5",
-        "title": "Russians strike postal terminal in Kharkiv. Children among wounded",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T11:48:03.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "https://houseofsaud.com/",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTzB0alcyLUVXUWR4X3NuVGFTQWp3OUlmaEhDRDJtVFNTb1NJSzJVcTRrczR2b1czeUotdFpYZ1dZdnIxTUhfbXBSNEw4N05fVTlkX2RUNW5DeUpkY0JWZVFwZUcwbnNMZUNjZUlzTE5DVjdNQjYyZEtMTTZCTDdZUQ?oc=5",
-        "title": "Houthis Claim Hawiyah Hit as Coalition Intercepts Missiles at Riyadh",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T11:20:01.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Tech Xplore",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92czY2VFdRYUZ2dWFJWXhEOFE1U3RnOXdvUEZJWDFhcVRqWUpGa25DUEp2ZUtkbEVRSXhTZTktTmFPRE1fVFlNREZrai03RnNQZmhMdUNIbmRDLWpyVUozM0xhajFLOGZ3UWp4dTRkbldEQlJ4UWU5enN6RVRqRlk?oc=5",
-        "title": "UK's biggest-spending government department confirms it was hit by a cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-02T00:30:11.372Z"
+    "updatedAt": "2026-12-02T22:11:54.093Z"
   }
 }
