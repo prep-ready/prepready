@@ -4,14 +4,90 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-02T17:39:33.000Z",
+        "at": "2026-12-03T20:39:55.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Onet",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQUxaRFJFdUNTT0lSanRFZm5DVTVlR3RGMzBwMXJZdk1EY3hoRGcwUnhZbE9DV0QwT3pfUXBJdC1HZzdEdmpRWThicTljZWtqcElWUWpUSkZHQ1c0R1lvVU01TmpGdkM2em9GRzF1enBSZVRpMS02LXpCRFYtbmtQQzhUYjdjeGVHTjl2Nk5LU1hQcWYwX1J6Z21Vb04wR1JqNFBiS2FFejlDT2pkel9oVXVBT192aEpX?oc=5",
-        "title": "Palantir w polskim wojsku. Jakie są wątpliwości i kontrowersje? -",
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeS1pQmpjQ2hPZXY0OFhhSUtTRjJ6RUFwUlcxaU5kWkFSWkNadHJMeThCUHE2T2lNUHF3bTYtVzZHUS01bXNBV2d2UjczSmR4aDZsS1hZcEZkRW5jU1NFUXBtelhoTEk1Vm1ycDgtM1lmRGl5enc4VUlnSVhvc3ZVUFFqaHY1VlkyVUJPUEQ5YmpGOGZfS2NOZ2RvM0hEYTkyTWNKcUxjbmVhV1FQaVNhaXB0QUg1QQ?oc=5",
+        "title": "Berlin reaguje na działania Rosji. Wyśle pociski Ukrainie",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-03T14:59:22.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS1FuVGZUU3RhbEh3ZVlXWnJOT1g1V0kwSG5QYmN1WkRuUEg1R3pfRmlMRmxFV2dzZDBMQ0RvV2puUVVOSFQybHludWhpbTFfRUUzd1JiRHhDOTVSWkV5QmVJeF9UT1VaTVRVVHNIV2xILW52NWVPVmREbmE4U21PVm9OQnBPNXV4YXpxU3NtX3d4VU1sZGV1VXhjRHUxX05TdkZpbHJxMkJjQkZWSjZEdQ?oc=5",
+        "title": "Powstrzymał zamachowca z Krakowa. Drugi policjant wyszedł ze szpitala",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-03T14:22:11.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2lldTlxajRYcmZvaGJtTGV4X1N3cU1vOEJMeGdybEhfUWN0YXNBWU54YkpHVFhrRlhnNFFPdHJHUTBoMlJEY1pIVTMwOGxPd2VSWXdlblhCbFQ4RHJvRW9reUZsd2FfYjQ0d0lKQmE3dTZmanpSMlJGa2ozLVhtV3RuLWd1WWcyZjBzRWlhQUpjekZ2MktTbTlHRU1TUHh2MC1QOFQydklSYnB0ZGc?oc=5",
+        "title": "Dron uderzył w polską bibliotekę w Kijowie. Zniszczone sale, uszkodzone tysiące książek",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-03T14:20:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGJXeEh3TFRNNWt6VDdhZGFqLTNzVTQ2WHBvZk9CemR3OUlsRGw3S0UtNU9UaW01ZTE4bFpYTG1LLWFwdWt0RWxiY0YxdVJhZ0M5eEpxd2dYREFxQk9LRzdUbl9ONkRDNWVwWERkendWam5uZjBpNzZlQ1ItSE9PWVB5MHdKODNfdmFsUk9fQzROWDM4OUdMel9pejZTU3A0M2YtdkNORzE?oc=5",
+        "title": "\"Rewolucja dronowa\" w polskim wojsku. \"Nie mamy już wątpliwości\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-03T13:42:57.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Policja Zachodniopomorska",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd0V1cWpkZXRFS210WWFYRnhYaE04bUROUzVrS2trOGtGeDl5amNPc2tQcDVtNmlOUzFFSTlJOFh6eUhONWxRaWYxWmJIOWpJVFd1Y2MxYUFPb2dMd3ZyVzNLdEl5SDk5Y2swVjI4Z0NrVldqM3BReTVUeTJEVmRPT21GMzlTQTZzSmlvdHpqNGpjQWx6b3hnbjlGbXVHWF9mU3FGYXc5QkJEUkRSbDRPWWJmVjNNYl9CRjU5ajYzclE4RENBUXFCTEtVbTZkMC1sYWktWmwwVW1LYWQyWlBWN1EtanNZMy1IMDdFSTRsaHk?oc=5",
+        "title": "Uważaj, uciekaj, ukryj się, udaremnij atak – policyjne szkolenie na rzecz bezpieczeństwa w szkole",
+        "official": true,
+        "forYou": "Przypomnij dziecku zasady: słuchaj nauczyciela, uciekaj od zagrożenia albo schowaj się w sali i wycisz telefon. Nie dzwoń do dziecka i nie jedź od razu pod szkołę, czekaj na komunikat szkoły lub policji.",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-03T11:57:53.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDJoTUpuVjN2NWs1QXhuWVVHcnRqdTdpOURFZHlNdTlTU2o0QkFGTUg1c1otdGluYkpFODZZVjVkcVIyWGh5N19SVGp5eGZWNTVUZWZMWURnUzJ4WEVQcXVSVEVHRDM2UV9RMjB0em9hUzlnZWpjYnJ3RkZnYWdsYWo1bHFvcWVaajFIcWZRN0hEMWRDMEZBaGctTFRlaWFQZXp5aE1wczFxem56TVU4?oc=5",
+        "title": "Ewakuacja w Kołaczkowie. \"Zagrożenie osuwiskiem\". Ponad 500 osób musi opuścić swoje domy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-03T11:44:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-02T12:22:00.000Z",
@@ -154,85 +230,53 @@
         "title": "Wirus Zachodniego Nilu wykryty w Polsce. Naukowcy wskazali miasto",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-01T09:49:32.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1NCdU5fdGdyOXFPQ3JvV09YM2dnelp6XzdLLUNwUjcyN3B6bVpqUUtVbTMyNE52OXQ2UndWWXdmOFFYR0k5alhVVHJhd01VLS1SQmgzb2lyeG1fcjNWZ0U1MllLdlBSZ1JTNjcxcWVYQzZrTzhGVWFULThpRjFoUXJXRUJpWWgyS0dtVWZ3TEdtTnh6ZFNBaElFNTh3MzQ?oc=5",
-        "title": "Ewakuacje w szkołach w całej Polsce. „Młodzież musi być gotowa\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-01T04:41:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnZIWTZLM0xSSjFJMUxOZ2RLVVdRcm0xS0hwUXBWV2ZWejdiY2VuV3F5cWZWNnBvVWhBUDNxUzBhVnBqN2RUblYxWDQwcUthN0JidEczTkNWN0dabUpya2NKZDZQbnlkQTlyM1FIZzB3Wkg0dWg1VGVTbGl6NzFvREppNHhJQWlVZXZteTB6ZlVTLXdBQ0oxR2NhaUxhU24yVTdVd3hn?oc=5",
-        "title": "Sabotaż na kolei na Łotwie. Dwaj mężczyźni skazani na więzienie",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T17:05:22.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wdm1BOG1sbno4ZWczTTd6RHEwM09IY1d2OXJmR1VoN2xNLXVuckRzWF9DSktrX1d6V0FtcmNIaTVhSlRRRVdnWlBvcmdrRThfTndmU0t3c0hVSEZzTkdmZndVbkRDU0xLN2JoYUR2eC1IS1ZFNGdKM2FSNG9hdw?oc=5",
-        "title": "Wojsko zgubiło granatnik. Apel do Polaków",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T16:31:16.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Onet",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSHJDYmV3V0hTRDFtWWh0a0hrTzhwLW45U1NWekFVT0JPd2ZwRVVIUDBkUEJaVURzLTZ5aV9ELWZ5MWRMZnk3SlhnNVJzQjRWczc4NXVKbl82LVQ0a2xieUNGbHl5VUZrYS1EbGUwQ1ZCS3lmZlhBNWdUc3hna2pkYXliSTRGLTlwRWFrR2daYWo5NjdTOXRxZE9iNHk4eGNDQVdhTUFjNEZWSlZZXzdXMlVJQk9zWDQ?oc=5",
-        "title": "Rosyjski dron zniszczył polską klinikę PMM w Ukrainie",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-11-30T14:59:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGdaWVFwd3Z5NWVnc19XQXpLcGhESHI5eG5ZUDFFSFVzSEZzV2F4Ry1WV1FrSVg2X2xFVkVaU19YdUF6X2hYZW15Z2d2dVZiOXRBNHJaZkVpLWZGbEw4NmhFTUxkTDF3bEY3OFAtRjcwV2xSU1k3Nnh5SWoxSDRtWi1QaHE2NlZ4NHl0Z3JZc3k5Y2xHdmtqeDZOdGVQM2g2LWJiLVJab0FyYjNWRlpZU3NFWjNteWtNRjdadGdQYw?oc=5",
-        "title": "Alarm i ewakuacja uczniów podczas ataku. Szkoły dostały modelowy plan",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-11-30T14:04:50.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnA1VEZVRjVQdkJPMVR4aGJPM1JKLTRoQ2hjY19QTWpXbFBvck5ydjdCMVN3d2tTN0tnektiZ3BGS1gtRTA3TUZJVHBySDVEcWc1RDAwd0FSdzFOaHpXSmprTG45OUkzYS1nT2czaFhYRnVEQUxjOHZTcHF4OHgwNWF2cVFEVUFqQkdZQ214dEhBSHJ3clZxeENDS2hrWDdu?oc=5",
-        "title": "Finał pancernego programu. Wojsko Polskie z kompletem Abramsów [ANALIZA]",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-02T22:09:42.179Z"
+    "updatedAt": "2026-12-03T21:54:25.494Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-03T20:31:58.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLW9KT0plQ1ctd3FlN3B3TXMtMmFSRlZqMTVqdDY3Q0haZmZUQnVSSWh0LVhRb2RLSDRpX2VaUGpJNXh2YU11Z3pVXzUxVHVRSzRqSTl6Z1VoU3hxS3QwTVlYbGYwN3ZkSDFIeGl2ZlNmbUNUaUlrcjRBV1BORms2OTlvdnJJaHB3c0JWaXhNX250ekU2a0hqRUUyX0lKSUdEZVNCOTBzUXBZSTJ1b2lPdzRUaGlQTVc3Nkl2UXY1aWwtdXB0SFhSb2pVSm9QNTFPWHRRTU1CaXhkbTlDOVlB?oc=5",
+        "title": "Germany Rushes Emergency Iris-T Missiles to Ukraine After Russian Drone Strike Near Embassy in Kyiv",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-03T19:38:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
+        "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-03T19:31:27.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Nation Newspaper",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa01YeGlfelBPTFhickpkb0hyX2tLb2t4cFg3NzVubFFnYlZnR1hzU2JHdFVxSk9uSTJ6eFhBVW14RFh5NTA1M3lET2F1SDVjdWZhcGtSUTBwTmtzeXgyMTVCWk45NUowQlVhY0NjRWNTT1k1ZFV6WEI2MWk0bWl1N3FNQURJcm0tb3hIZjR5aW1VTnFIcEVNZlEyLUE4TjhTYks5V3B3Z9IBrAFBVV95cUxORkxYMTMwelNtT0V4N0VSZDNIdUV1bU5ZSjhSRjUxc0NoSktVb1ZIb0hIWl9mb08wVU9NVGRSU0h5QkZ6dEVNanJLUDJXWFlhZzVycVA5Y25DdjdJdVNBcktGb0RRRmhKblV3N2lXd19XTjVDdEhiVUg5MjYtdEdwQ1dOb1V3QnZUNmtVMHhwcTNBSkVvYV94eHdTVmJqMF81TUhaSEdRdzhHcFg1?oc=5",
+        "title": "Ogun Power Outage: IBEDC appeals to residents, blames inadequate generation",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-03T19:00:09.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "LinkedIn",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3pkMlBtWlh6TzIzVzdjNEMyYlNCZHd4TnoyVnBGQ3hTTXlaREp6VHFFemVwWE1XWndaM055SUV5YjQxcHpDMzF1RmdUcnl5ZUdTMXJNSTh0RXI1ek5YYkxfcVVlM3N4Q29sWFk1dmtFU2YxX0luV0l5bmRCcEx2cFRFcUlPQ1pxVDBBZU1INXcxTkYxTlE?oc=5",
+        "title": "UK To Ban Ransomware Payments Made By Public Sector and Critical Infrastructure",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-02T21:30:04.000Z",
         "cat": "cyber",
@@ -254,16 +298,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-02T16:45:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWENDamtKUFdUbkZNd0hLZmNWVVIyelNoZXlNSktnZEQyLU5XUHFSUXo1RkN4YXBqWk52THB6blhwel9zZWdWN2lwTS1yREUwLWpaSnRxRHd5dTZsYzB3NXlGNEFxU1ZSazRaQmtmaVV1bUtoOHVBSG5Gdll4clpRbVpyYXk3TEVM?oc=5",
-        "title": "U.S. warns Russia's war in Ukraine could \"metastasize\" as Poland renews push to shoot down missiles",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-02T13:03:42.000Z",
         "cat": "security",
         "sev": 2,
@@ -280,16 +314,6 @@
         "source": "Tempo.co English",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjNGaG9ReXRBMmg4a1dYRURTRnNtd0tSTDkyakFlQ1VTMnRxN3ZKdFFvX2REVlF5RzFWNlJHRVkxRGthaWw2MTgtMWZTR214dkg3eGtVRHpGQmZLbFRDeEg0Y0VHbVJXOHN0dEJhWWVTVktNd09LcWthMDBBLVgwODdPRlhHaFBmNGpDc0hEdFliNFQ0S09rM1E2a2VWdkdRWHFTeUZSUnVienludDVBaHBhSGhSczRtaGtPV3FMMV90bHN3Q3BtaXRLN04?oc=5",
         "title": "Sri Lanka Reports 20% Drop in Elephant Deaths in 2026",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-01T21:38:12.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "CBC",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
-        "title": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
         "official": false,
         "forYou": ""
       },
@@ -342,16 +366,6 @@
         "title": "Shamonda: EFSA and ECDC assess animal- and public health risks",
         "official": true,
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-11-30T14:27:11.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "National Security Journal",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWS1hRnBNN0pmU1g2VFViWGNCVklqMUJ4T19BazNoSDBSQ1ZQM1FwVGJhQkhCTFhTVXg0VFJ3RzgtSW5lMmtTVmlpbDVxMElCcjNrT2t4MXF1Q3d0WEQ3V2NfWHVvZUMwbExza0djUGd1MV8xWmJfcTRLLWUtdWEwSm1taDg4Um9kOFFJWFlnZl9Yd0s4eVBIR3ZVMXNvNUpNaF82QWV2VDVka0YxakQ1OTU4TkhnbHF0SGpqeHkxajMybFhrd0V2NjR5LXNKWTFYR1ZjSWYxZThlNHlsZms0aElIWWU0dWhfWHA1NllCdE5XSXJY?oc=5",
-        "title": "Ukraine Is Doing What Seems Impossible: Its Strikes on Russian Targets Now Reach More Than 1,500 Miles and Span at Least 5 Seas",
-        "official": false,
-        "forYou": ""
       },
       {
         "at": "2026-11-30T14:19:19.000Z",
@@ -422,18 +436,8 @@
         "title": "Cyber Security - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-29T18:00:48.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "PBS",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTENTWlFUWlBpWjdEQml2ZlZ3WG1VQ0hTYzVuOTVrT2oxX0JqcEtlRlVydzI5UnZOR3p6M3ozdUpfYWFQRVRYbEZHd1pHaTBjSVhTem15VHVBTmk1clVJS1pnV2tzRmJ3dEhkdWJNTlc4eVFlX3VpR29kV2lDODBWS0xVb0QwbkJ6bk1nZ19KVVo5MnNyd3dSNjc2ZGxLbk92a2g5clR5VWcxa1JpTFNuSjRaYkxLMHlxalNvN2dwRjfSAcABQVVfeXFMT0xDU1pRVFpQaVo3REJpdmZWd1htVUNIU2M1bjk1a09qMV9CanBLZUZVcncyOVJ2Tkd6ejN6M3VKX2FhUEVUWGxGR3daR2kwY0lYU3pteVR1QU5pNXJVSUtaZ1drc0Zid3RIZHViTU5XOHlRZV91aUdvZFdpQzgwVktMVW9EMG5Cem5NZ2dfSlVaOTJzcnd3UjY3NmRsS25PdmtoOXJUeVVnMWtSaUxTbko0WmJMSzB5cWpTbzdncEY3?oc=5",
-        "title": "Spain votes in an election dominated by housing issues and potential far-right gains",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-02T22:11:54.093Z"
+    "updatedAt": "2026-12-03T21:56:31.246Z"
   }
 }
