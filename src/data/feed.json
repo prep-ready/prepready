@@ -4,6 +4,30 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-04T16:47:53.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Szczecin Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVFTWmxoV1o1U2Fzald0c1dOTXRSbW1ETWxvZmtRYjNwcVB2dkRUVTRGVGFTQkxhM0VrZzNJNWpEWmlTdXU2STJ3dTNUQzY4RG8zN01tc2RvbzBsUG5md3hUZ2tJN0RGNHFBc2NobXktZmd0aFBiR05kVGtZQmdjUktLWENVY2N6cUVmZFNsR29hNnlsQnpHYlNQb2RGdWdkODNocXRxUDFtTDE5azZFYjNRMWZQaDdBMTQzSjJ2OWo1dmV2?oc=5",
+        "title": "655 dzieci na dźwięk syreny ukryło się w szkolnej piwnicy. Pierwsze ćwiczenia reakcji na atak z powietrza",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/syreny-alarmowe/",
+          "label": "Sygnały syren alarmowych"
+        }
+      },
+      {
+        "at": "2026-12-04T13:39:24.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZk9xbVRvbUkxMFRNR2ppcGFzNFR0RjlhY2FmNXhRNzlDenNBNWNpYzhKLUJtLXZ2ejlHdmVEYldvWkc4MFdVakJvT0xSbmt4Qk8tN0d2a2ZSWFpZWUdUY1ZGcF9nbjZka3RPVGRTV1o1QTBOZDVMS1Y1MHFKQ28tRlVNY2xxRTl2ODNCeV9iR2JmZmt4ek9VdF93S2g4Q1N5SnpWTGFR?oc=5",
+        "title": "Generał Piotr Błazeusz o liście generała Wiesława Kukuły do NATO. \"Wojsko zawsze zakłada najgorszy scenariusz\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-04T10:55:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -12,6 +36,16 @@
         "title": "Podatność w oprogramowaniu proCertum SmartSign",
         "official": true,
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-04T09:34:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-04T09:34:00.000Z",
@@ -204,47 +238,23 @@
           "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
           "label": "Jak przygotować się na blackout"
         }
-      },
-      {
-        "at": "2026-12-01T21:09:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 9 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-01T21:09:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 8 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-01T19:10:12.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzJlb0NwRC1MM0hCX2ZGLTNPRDlQSkRzaWRJRUtNaE4xTjktRlNrSllaUjJkYy0xb2dIS3B3UXJPTjZDaEp2Q0x4TFlSZy1LWUR4cV9PbVNFQk1HTHdpWDR6UnJoV3VoYXR5OVk3dktfdGhSZWo2OFJnSVF5SUszaHAwQXNhS1pkaF9sMVFpZXNZVGtVVFpmTzRkdkY3bVZjQlVabzE4b1YxRUdCOUxJ?oc=5",
-        "title": "Ewakuacja basenu w Skierniewicach. Niebezpieczny gaz podtruł osoby na pływalni",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
       }
     ],
-    "updatedAt": "2026-12-04T11:22:54.585Z"
+    "updatedAt": "2026-12-04T19:57:23.225Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-04T18:02:18.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Sun",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54OUctd1E4SXhSaUxEeVlEZ1QycVB4dkh2czVJeHl5U1NwTk11RmJOdGszOHN1azVoZXBxXzNqMk5PRTRkZ1prTlVTSHN5TXRtZlVWcHJHSWZvZGVnYzhUMmJsaDY1Y1NxTWtFM01MdkNuTldm?oc=5",
+        "title": "Millions on SSI warned they will face a January 2027 payment blackout",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-04T16:36:21.000Z",
         "cat": "health",
@@ -256,22 +266,22 @@
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       },
       {
+        "at": "2026-12-04T15:44:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CircleID",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFpEbE9kOWUxcWxESmV0dVRuREFybEJzNEJCQmFpZnFUN2NBaW5DdXlWX1FnenlGUmRzdGdKSDFHem1mclNBTlBCUzlmLWIxVklpMlp6TFN4Q0JGU0J2Rm1HNDZxbDFmbERfdFl2TDRtOGxXbmRQSVZtc0xVWmhObE44cXhNNVVHOF9FNkFjenIxdnVERnYwQktMT2lXaUY1VDRrUUx4aHdnb2xYM2c?oc=5",
+        "title": "UK Proposes Ransomware Payment Ban for Public Services and Critical Infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-04T10:48:38.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
         "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T10:13:59.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "www.labourhome.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUYyOFJNY1lkSmRxWUlkMFVXdEtqNGg0OEVRazVJdzBQQTlvTUk4OGRQb2VTU3pxaEFCTjh1T3hlWmhYclNtVzYxdWl5Y1NqQzN3eUxzdm45YkFnV3dJaUdnakxtcGpQZkM4MEpEWlNKdDcxejdpSTZMTVVabWU1TjVGajZqTF9Mam5iaF9GajZlbTVWZEE?oc=5",
-        "title": "Dan Jarvis sets out ransomware payment ban for public services",
         "official": false,
         "forYou": ""
       },
@@ -434,18 +444,8 @@
         "title": "One Region, three HIV epidemics: Why the European Region needs more than one response",
         "official": true,
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-11-30T05:00:07.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/world-aids-day-2026",
-        "title": "World AIDS Day 2026",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       }
     ],
-    "updatedAt": "2026-12-04T11:24:17.404Z"
+    "updatedAt": "2026-12-04T19:58:45.955Z"
   }
 }
