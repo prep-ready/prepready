@@ -4,6 +4,50 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-04T10:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-113585/",
+        "title": "Podatność w oprogramowaniu proCertum SmartSign",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-04T09:34:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-04T07:08:54.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRl95Q0tjMG1GemhKMW9lcnpzc0toSTY0cVBncHo5N21sdjFyRV9QYWx4RG9CdjVNcnRhUGt3OFlFdWdpRXBabG40bFpfMUlpMHV3QVNFNzRRLUJMSFpHejR5dmN3Q1I3WnBfNlBjc3JhWWRBeU9CcWpidTNIajhZS2RSd1Y?oc=5",
+        "title": "Alert RCB przy granicy z Rosją. Jest komunikat",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-04T05:27:20.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVG5pWWRUSUU3NHJvbHBUWjFXalduNEI4TjdveEFSTHpsYkF2UUwtLV9JN0swZmlpMHRLbzJuclY3WkUxWG8zR0RITG5GeEwxR0RmZWFNemswM3lNSzg4bjkzZWJwR1BEZDVFTi1qTUF0QXpTNml4TzZQbHZLMkdabWVUMWNBTzZIdXhtMm10Nmw5aVQ2RGRURDBiWHpQMS1nSFVUaEJxdGM3OEJz?oc=5",
+        "title": "Poruszenie po nowych doniesieniach na temat stałej bazy wojsk USA w Polsce. \"Rząd jest gotowy\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-03T20:39:55.000Z",
         "cat": "security",
         "sev": 2,
@@ -88,6 +132,20 @@
         "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-03T11:41:21.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVhRZzZ4dTRXM0pxZERPdVFzTmpyR3Q0enJnd0hCWmJVN0loUnQtcjMyeDk2b2YyZXM0enJOdmg4V1J5b3ZWZmlrUUNERTVzelk0cXVlbVJ2bnNuQzBZN1RvQjNqT0lPMjgtSGJna0gwVG1mcEF6eG1BWFBrN2dDdA?oc=5",
+        "title": "Alert RCB. \"Nie wietrz pomieszczeń\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
       },
       {
         "at": "2026-12-02T12:22:00.000Z",
@@ -180,80 +238,70 @@
           "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
           "label": "Plan ewakuacji rodziny"
         }
-      },
-      {
-        "at": "2026-12-01T18:30:47.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMEZqYzY2OEc3eWJqaGl0MWJuZktPNGtWZ3g5NHZFOG9lb3gwa1dNd3RXQ3pOdXFjSzI2YkV1VHREMmo1YkZ4R0l1bFhVcnZMcXpHOVh0cU5qd1QxSGhBeS1KS1Q5N29FRFNCdDVROXN5MzkyNFNlank0RFFCU0paNkxmWUh3THh3VVZ4VHJBdWhPVjZPR1RmUTZDYkRuMXNTMnA2U3UtOFI?oc=5",
-        "title": "Jak GROM zgubił granatnik i dlaczego jednostka próbowała to ukryć. W tle nagły ruch MON",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-01T16:22:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeUxZQm5zeU5TQ0lXbDVfcTRfT2paTVhyQTVCTUJtQXNGRmZlMnM0OWZGQnVONHpfcHlVY0l4Z29QMlBsV3A4MWFzR0N4YkJVbENvWFNIV3plbV9tYk5ZUV9zdTVyclU4ZTAxTWJCV0NuWENPWmE2ZkpiMUtMa3ZmQkZTdnVWSmtnV014azFRY3J4aHgyX0lkbGFraTI1QVQxMmlqa2lQOXFlRk1qMXV6NUc4QUdnWms3UzJKMw?oc=5",
-        "title": "Ważna zmiana. Polska uznaje, że zagrożenie naszej granicy jest czymś stałym",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-01T15:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-67280/",
-        "title": "Podatność w oprogramowaniu Mikrotik RouterOS",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-01T15:33:06.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVms2NWtJZC1RRlMtVGZ0Z0M4THlhYUYxdlIwYnM0RV94cDlxY1dkcG1vbWVCRUJ3Z2hWQkZpV0ZxQzNBX2tjem9rRXZIdjlDOFM3dzcyQUtSYkdnTFAxNWZzd01HRVg5eUlOQXQwTC1PYkdvWVFNVjExdHJwbGo2aGIyU09RaWF4d2pIa0VtaTBhRXNlWE1ZeGNaNE0xeXVqdjBjZFE0bVZVNV9HLXk0?oc=5",
-        "title": "Sabotaż na kolei w Rosji. Funkcjonariusze FSB zastrzelili podejrzanego",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-01T15:04:33.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbTJCQk1EU2ZISUExRVJRSkNfX3Z6MHdkZW9wM0Z6OE9RYnZVREpBTTRacEdyVHpwMGhrRFpsdUNQR1ZBUWdPWkdoWFdDRnVka2JhdkJXQUxFa2FUS2R0MTQxVUhwY0lDN09tZTgwUWxLRjhQX2lDQUIyVmlKTEVZeVJDOXhpczJfT01YbFcxYkdEbTFUWnZTVldRLTZ6Zw?oc=5",
-        "title": "Wirus Zachodniego Nilu wykryty w Polsce. Naukowcy wskazali miasto",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-03T21:54:25.494Z"
+    "updatedAt": "2026-12-04T11:22:54.585Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-03T20:31:58.000Z",
-        "cat": "security",
+        "at": "2026-12-04T16:36:21.000Z",
+        "cat": "health",
         "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLW9KT0plQ1ctd3FlN3B3TXMtMmFSRlZqMTVqdDY3Q0haZmZUQnVSSWh0LVhRb2RLSDRpX2VaUGpJNXh2YU11Z3pVXzUxVHVRSzRqSTl6Z1VoU3hxS3QwTVlYbGYwN3ZkSDFIeGl2ZlNmbUNUaUlrcjRBV1BORms2OTlvdnJJaHB3c0JWaXhNX250ekU2a0hqRUUyX0lKSUdEZVNCOTBzUXBZSTJ1b2lPdzRUaGlQTVc3Nkl2UXY1aWwtdXB0SFhSb2pVSm9QNTFPWHRRTU1CaXhkbTlDOVlB?oc=5",
-        "title": "Germany Rushes Emergency Iris-T Missiles to Ukraine After Russian Drone Strike Near Embassy in Kyiv",
-        "official": false,
-        "forYou": ""
+        "source": "ECDC",
+        "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+        "title": "Ebola disease: Multi-country outbreak 2026",
+        "official": true,
+        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       },
       {
-        "at": "2026-12-03T19:38:00.000Z",
+        "at": "2026-12-04T10:48:38.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
         "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T10:13:59.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "www.labourhome.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUYyOFJNY1lkSmRxWUlkMFVXdEtqNGg0OEVRazVJdzBQQTlvTUk4OGRQb2VTU3pxaEFCTjh1T3hlWmhYclNtVzYxdWl5Y1NqQzN3eUxzdm45YkFnV3dJaUdnakxtcGpQZkM4MEpEWlNKdDcxejdpSTZMTVVabWU1TjVGajZqTF9Mam5iaF9GajZlbTVWZEE?oc=5",
+        "title": "Dan Jarvis sets out ransomware payment ban for public services",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T10:12:55.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE5YllKMDlYaktDOFBVX3dkTF9CNzNubzVaT01VVGdINHlOTkJQWndVU3M1S1hZMWdzSXBJMkd2WEU2bXZOY2NrRXBJTFhyeWZPX21FYTNmWDRfNjgzWXhZaHZzVTg0YUVfQ1pmYXFxeFUxN2o0OWpPX1I2RUZua3hDWWZlcDFzejZiX3dia09kWHNWUTNUR25RMk0yM096MnJ6cXlaZGnSAa8BQVVfeXFMUG5KN2hvOGVnNDJzb0hRbDYwd3RJaVpMU3V5UjFTSzhIVkFqMnFNcXpmUi13M2JZSWpMTHlSRmNWZ2RoX2M5emZxQWNYMHlxazBWNURKMUxXYm5lN0w5NG02Z2VmUDBkUW9XUkN6RTg2YmxxZ3pqRDFDRUMtU3RzS2taRlZVOUl6Zm1aODRvZHVhRWdPckU5bHpndjNPY09DMmozMmNESHJLenp2cHR0MA?oc=5",
+        "title": "Blackouts, sirens, air raid drills: Gujarat to test emergency preparedness today",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T07:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New Voice of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTVCYVFtb1Y2WjNYaXhmamdCbHBRNWhFMnVhQnd4dTM0NW9fMy1LVUVFQXlLNWRhU0JqVDJnaWpHNXdMT1lDUkRxWk5oNngyNDJpb1VZbUdmOTJyQ1ZKQ3hoS2tDbGQtN25GVFV5NW83a0xtYUYyNC15MlItcmV5SXh0OWVQN3Y0RWVYQ2tmb1JjRVdmSE5qSWhxTUxCZVlEMnVFNFRUSHpqU2dPNDN5UDRIdkNEQ1A2R2xSV9IBsgFBVV95cUxPclZPNmdLLWVMTjNjUzRVSVJkODdza1hPSEdNcm1Jc3ZWMl9meXFTWGxUaUFPbDBQU1cxRmZwMDZPelFSeVltdDd3ZWdobkdzMENtQXpWZmgyUEREaG9objBpWEFlLWtPTng5RzY3aUllRlFLMnc4c1V2cFBnVlZKdTgtRExuWVBKN1dWd0lHcEVrTDYxbmkzbGZIUzlqV0FSbV94d2ZycUctRnlOT1ZJMXRB?oc=5",
+        "title": "Drones slam major Russian missile plant and weapons arsenal in overnight attack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T05:42:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "India News Network",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenN5UzBSZzJRZDJzMzROUmNWOTM5Z3lqMVYwcTFGei0tSU9DbDZtdEdORDdqVlJNY3Nfc2RHZ2hMWG95UTZVZmRaTC1leEFzc0tQVElEeU5sRUMxejc3ajVXRDRWN09QVGZCQ3l0VHl6XzVacDRpcXd2b0NTaFNOUktFMENlUXBZaWs1TXZNMG42UXRvVGxkaE1XR1p1Y0NjZUE?oc=5",
+        "title": "Four killed in Russian missile strike on Kyiv shopping centre",
         "official": false,
         "forYou": ""
       },
@@ -264,16 +312,6 @@
         "source": "The Nation Newspaper",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa01YeGlfelBPTFhickpkb0hyX2tLb2t4cFg3NzVubFFnYlZnR1hzU2JHdFVxSk9uSTJ6eFhBVW14RFh5NTA1M3lET2F1SDVjdWZhcGtSUTBwTmtzeXgyMTVCWk45NUowQlVhY0NjRWNTT1k1ZFV6WEI2MWk0bWl1N3FNQURJcm0tb3hIZjR5aW1VTnFIcEVNZlEyLUE4TjhTYks5V3B3Z9IBrAFBVV95cUxORkxYMTMwelNtT0V4N0VSZDNIdUV1bU5ZSjhSRjUxc0NoSktVb1ZIb0hIWl9mb08wVU9NVGRSU0h5QkZ6dEVNanJLUDJXWFlhZzVycVA5Y25DdjdJdVNBcktGb0RRRmhKblV3N2lXd19XTjVDdEhiVUg5MjYtdEdwQ1dOb1V3QnZUNmtVMHhwcTNBSkVvYV94eHdTVmJqMF81TUhaSEdRdzhHcFg1?oc=5",
         "title": "Ogun Power Outage: IBEDC appeals to residents, blames inadequate generation",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-03T19:00:09.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "LinkedIn",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3pkMlBtWlh6TzIzVzdjNEMyYlNCZHd4TnoyVnBGQ3hTTXlaREp6VHFFemVwWE1XWndaM055SUV5YjQxcHpDMzF1RmdUcnl5ZUdTMXJNSTh0RXI1ek5YYkxfcVVlM3N4Q29sWFk1dmtFU2YxX0luV0l5bmRCcEx2cFRFcUlPQ1pxVDBBZU1INXcxTkYxTlE?oc=5",
-        "title": "UK To Ban Ransomware Payments Made By Public Sector and Critical Infrastructure",
         "official": false,
         "forYou": ""
       },
@@ -294,16 +332,6 @@
         "source": "Hoodline",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9kUjVuYmJua3BFMWpjUEs1UGlPMU4zOVQteEhTV2ttbDFTRDhycFhfRWk0ZVpQVFFHR3NyT1o3XzNfbjNuMHlwVjU3dW5iMGw2UXUyZ2lqQ2oxVjV2MjllNE4yOGlVbk13NTA0ekI5Q0dxc2NXUE1WcXZIWG14QXFTaUx2OTlxRzlIeHJpNkJzdmQwQ0hIUUxlR3dsbGh3?oc=5",
         "title": "Seaside Crash Causes Power Outage, Driver Hospitalized",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-02T13:03:42.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Odessa Journal",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVpYRnAybF9qdWpZc2IzdFh6QklZRFF0anRNZHljNk9OckNhYXdtcjNnYi1rcGZMaTB0eDZ2MXR5blhKVHJRYkJEbExyX3ZBeWZjQzgyN19SUnlPMDMySGdqWDRxNHdNMXdNU2NWcDBUOFpuU29WcDFya18xdDdoeGx0N2N3X1RXcUFsLXJIbVhQd2ZFM0dYVW5TQ0pCQ2dzbnVpM0pOcVloSHVBQ2FYTw?oc=5",
-        "title": "Russia Spends Over $100 Million on December 1 Missile Attack - Oj",
         "official": false,
         "forYou": ""
       },
@@ -416,28 +444,8 @@
         "title": "World AIDS Day 2026",
         "official": true,
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-11-29T22:25:29.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Українські Національні Новини (УНН)",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdk1KUlkzdFRkVm9NQUVlci1ieTY5dTZmVlRfMDliV1FHSGtXaFg3T3NDbmFqR0hlWkFHelU4X0I2WGxsQlFkMTBCR0JUd0M5TjdOdXNMT2VLRmdmc29rRmlEeGdIU3dQMFRmQ2F3ZmZsenJMMDUyRklpeDY2Rkc0S29WRGJrUHV5QkRUY1lzVkRQRXBuRGFyRTN1MXcyM3PSAZ4BQVVfeXFMTlhFRW5CcWFlTmRZblBTRFVzeHJzOFhFczRDbDBqVFkwYWFqdHlTRldYeUxmTk5uYjVxTWY3X1NqbE5DUmlQT0JwaGZldV9mNWVxejI3YXlNSlE1RjB5Z0pxbklUdE01V3YxY1R3MHFuTVVWdEgtMEIwNEZFb0laV0pLam9KWENzd01MZ0NfWS0xaWIzWFRIZTJzbll3VVE?oc=5",
-        "title": "Ukraine's accession to NATO was merely an excuse for Russia's invasion — Scholz",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-29T19:15:16.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PaTM5NjFPTUdBZllhMFJma3gyS1A0Z3REUzlQOTRIZ2J4RUJNelFMMnRzUzlpMjR3dTlLa004SlRpX2lDT1pqU3FCeG1mV0pO?oc=5",
-        "title": "Cyber Security - ABC News",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-03T21:56:31.246Z"
+    "updatedAt": "2026-12-04T11:24:17.404Z"
   }
 }
