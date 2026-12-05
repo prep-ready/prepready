@@ -4,7 +4,17 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-05T02:42:40.599Z",
+        "at": "2026-12-05T11:39:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-05T11:14:31.629Z",
         "cat": "energy",
         "sev": 3,
         "source": "PSE",
@@ -16,6 +26,58 @@
           "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
           "label": "Jak przygotować się na blackout"
         }
+      },
+      {
+        "at": "2026-12-05T08:53:41.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Portal Samorządowy",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZzUtNEFZNXllekt2U3NoMkNDdGhldUQwUXM4UFlPT0hUcjlwTXR3aU1wZnN4Vl9UNmNsS2xRck9qUFZiNGJLQnM3c3Q1NVFwYnlMRmJqQjdtQXIwSTFnNEZNTi1xcWZYdXBTM0U3cWVVWGo1UlBySDZqN1ltWkNjazEyMDV3VXI4NV96TllGXzRVSHBvTEpFVFI0RmZrenFVZDdldXc3N3V5dVhqdi1jTW1uZmxYaXJZRnRGQm9jX3VrNENJYzEyOEcxMzVQeFRrbURWNzRtcTZ4LUtRSFNQQXBQM0JUVFU4WDlmTGlmT2dTcVFuaXVEV0NR?oc=5",
+        "title": "Odwołano alert RCB dla części Podkarpacia; sytuacja była monitorowana, a wojsko w gotowości (aktl.2)",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-05T08:18:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHo4QlNxRzJqWVFkX3RMMzdqaHRjQ2dRb2FEUDlhekUyenIwc0RjOGZDdXJvMXhacmZSY1VrWkVDWnJ1V3k4ZWFoQlBVU1pxNzRQTzNLYm5lNW1tSExQRnZtRkh4bHlzQlR6MFVGT2Mwb29ReGlOU0NWX2k2QmJfSFI5T01vTjlnb2ZWRGUybUtEOC1yM1I0YkZKSFhIa3paNHMzTkFSckhsa1Utdko3Z1FCREQxOHFzRkNVcw?oc=5",
+        "title": "Rosyjskie drony w pobliżu polskiej granicy. Wojsko wydało komunikat",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-05T07:48:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzVyZjROeU1iQnNDQllCak1vYjYwQW55RGs1MEZBWUtRVFZFeGlKZmkxVVE3SlVCUmk3MXd6RUp3YmdQR1g0WnZWdUlKRWRrZWNZUE11aVVIM3M5Y2pfd1NXaWh5c0NRd0dBNE51VVRvMGxPQjR3Zl83Y2xuMjNRdUNkakVMOW96cGJaQWc2U3A4VmcxN2YwM25Ia3h1NlJzWjJVSFo4MVFmQ2NYTkpQYlJ0QzFNX1ppcXFLOWM0YnFpWllzZzh4R19kNXc1VW8?oc=5",
+        "title": "Alert RCB na Podkarpaciu, pożar w Meksyku i las Johna Wayne'a.",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-05T06:15:56.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFFXb3FzX0FvYWZTTVR2enk5QXNFS2JjdlRXLXNEN2RSQTVuWndTdWM2d1VUNHBMb012OEY3b2ZsTEhWblJwUW9qbXFVampYZl9xMXh3UDFzRmNCQnpucFNnNEpyLWNMaGFXblEycFJVazZuNHNZa3BacnpxdW1wNlJZaW1DVkNKNzJMMzF0UnVTQ1JnWDBpX3R6QmlUd21zWjN3?oc=5",
+        "title": "Fentanyl wspominają jako \"stare czasy\". Europejski kraj w obliczu nowej epidemii",
+        "official": false,
+        "forYou": ""
       },
       {
         "at": "2026-12-04T21:31:28.000Z",
@@ -184,79 +246,53 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-03T14:20:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGJXeEh3TFRNNWt6VDdhZGFqLTNzVTQ2WHBvZk9CemR3OUlsRGw3S0UtNU9UaW01ZTE4bFpYTG1LLWFwdWt0RWxiY0YxdVJhZ0M5eEpxd2dYREFxQk9LRzdUbl9ONkRDNWVwWERkendWam5uZjBpNzZlQ1ItSE9PWVB5MHdKODNfdmFsUk9fQzROWDM4OUdMel9pejZTU3A0M2YtdkNORzE?oc=5",
-        "title": "\"Rewolucja dronowa\" w polskim wojsku. \"Nie mamy już wątpliwości\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-03T13:42:57.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Policja Zachodniopomorska",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd0V1cWpkZXRFS210WWFYRnhYaE04bUROUzVrS2trOGtGeDl5amNPc2tQcDVtNmlOUzFFSTlJOFh6eUhONWxRaWYxWmJIOWpJVFd1Y2MxYUFPb2dMd3ZyVzNLdEl5SDk5Y2swVjI4Z0NrVldqM3BReTVUeTJEVmRPT21GMzlTQTZzSmlvdHpqNGpjQWx6b3hnbjlGbXVHWF9mU3FGYXc5QkJEUkRSbDRPWWJmVjNNYl9CRjU5ajYzclE4RENBUXFCTEtVbTZkMC1sYWktWmwwVW1LYWQyWlBWN1EtanNZMy1IMDdFSTRsaHk?oc=5",
-        "title": "Uważaj, uciekaj, ukryj się, udaremnij atak – policyjne szkolenie na rzecz bezpieczeństwa w szkole",
-        "official": true,
-        "forYou": "Przypomnij dziecku zasady: słuchaj nauczyciela, uciekaj od zagrożenia albo schowaj się w sali i wycisz telefon. Nie dzwoń do dziecka i nie jedź od razu pod szkołę, czekaj na komunikat szkoły lub policji.",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-03T11:57:53.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDJoTUpuVjN2NWs1QXhuWVVHcnRqdTdpOURFZHlNdTlTU2o0QkFGTUg1c1otdGluYkpFODZZVjVkcVIyWGh5N19SVGp5eGZWNTVUZWZMWURnUzJ4WEVQcXVSVEVHRDM2UV9RMjB0em9hUzlnZWpjYnJ3RkZnYWdsYWo1bHFvcWVaajFIcWZRN0hEMWRDMEZBaGctTFRlaWFQZXp5aE1wczFxem56TVU4?oc=5",
-        "title": "Ewakuacja w Kołaczkowie. \"Zagrożenie osuwiskiem\". Ponad 500 osób musi opuścić swoje domy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-03T11:44:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-03T11:41:21.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVhRZzZ4dTRXM0pxZERPdVFzTmpyR3Q0enJnd0hCWmJVN0loUnQtcjMyeDk2b2YyZXM0enJOdmg4V1J5b3ZWZmlrUUNERTVzelk0cXVlbVJ2bnNuQzBZN1RvQjNqT0lPMjgtSGJna0gwVG1mcEF6eG1BWFBrN2dDdA?oc=5",
-        "title": "Alert RCB. \"Nie wietrz pomieszczeń\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-05T02:43:46.176Z"
+    "updatedAt": "2026-12-05T11:15:34.636Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-05T08:38:13.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWR6SWxnZk5VYWhkc0t2X0RmV1VIS3RPS1ZuTHN5c0tGcmoxcXBJR2t1N0tDS0dhQUNzcFZ3c1NmVVdqN0hFUmdHdGZmMGNlSFFMVG44WnBLbjl4RXlEbDlORGZQQ3Q0TjNkbVF2V3dSOGRHZ09XQ2dRWWNDMWpDd081Q0g2cUZjMFIzV0xTZF93bGhUN19zSFJB0gGfAUFVX3lxTE81RGtaZ1dyZ2t6U1dKc1NKZzg5dm5qNTI1S1h5cmNzNkpCaWVYbGFuZlRWNzM5UmZCSDhaSEhmZlc2Z1luRU4wd3NaRkNJNC1qalpuYXJrWlVCR2tYY3F5WUgxUHZBYjhWc1VvV3hWNjc3QXNfaHdPcVFBVnM4d05vUTJiNUV2SW1xRlA5SWoyRHJPQVltOUdnTlVodWVJYw?oc=5",
+        "title": "'Stretched to the limit': Heat wave prompts US electrical grid emergency - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T07:03:17.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFZRV0RZN0E1VGY2VXZmWTV5aG9WV1M1NTMzb3dPNTdod3M5Z2R5RXJIemlvN2JEQ2dMR19HM1U5cGNkZGgyd095WFJIemVFdkVDZU56Vks3TVh1TWxfLVJYakVhcjViX3VjMVJwT3NUdS1TZ29hd0JyT0RPMVd4NF9fWnd5YURQSTFwRGFMZ3BWUQ?oc=5",
+        "title": "Middle East latest: Ballistic missile targeting Riyadh intercepted",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T06:46:51.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "SOCRadar",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
+        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T02:07:51.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1o0WW5MeGpUdE9PVmlhelkyZWhiTTEyUlliUGd6RHQwNHFEUV8xTTkwd3hJQkMzZkJwOHV5VGQ1SXNDeHdDTFE0bUE2YUt0UGlTMWVYNTBuVF9KSUVXX1l1RXNFekdtR19xakQ2VnhKYVNTa3MxZnpqS2R3dEM4U1NvQXU5bjdPNHBtRzFnckdhTjVHREVIaDdxdzA3NTVfVTd3YdIBugFBVV95cUxOdGVLODMxdWQ5OWNGVlN1amVfUjFCQWh6b01PMUIwUEt6VnZKWlhZelhDTW44T3NFcElRSmRWd1hCcmFjcXo3RlN1VFBfa2dmTkhXTVg4R2NRdk93SG9zNTlLUEZIdWVqS0UybmsxWmZ0UU0xSEoxNG5kLWpfV2Ywd3pUSWtkSDNhYjMyRHNBOC15akR6dUQ4UDFQblNCcS04cU9jSVhRNWc3ZGtqNGVDMWJVaVc1RFN1TkE?oc=5",
+        "title": "Saudi-led coalition downed missile headed for Riyadh",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-04T22:11:06.000Z",
         "cat": "cyber",
@@ -316,16 +352,6 @@
         "title": "Ebola disease: Multi-country outbreak 2026",
         "official": true,
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-04T10:48:38.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
-        "title": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
-        "official": false,
-        "forYou": ""
       },
       {
         "at": "2026-12-04T10:33:34.000Z",
@@ -426,38 +452,8 @@
         "title": "Iranian blogger faces execution over photo of missile strike site — France 24",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-30T22:10:14.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHM5Z0w3dFFfNEtpem9naS1GakppY2drNmxqQ2xWRDB3b1hmMHBDWUZZc2ZKY2ZJR2RKejd4YW9CMTYxMzFqX01ZcmNXZG9WMVVKaXFIVlY2WVpBWUpMQnZMOEJaM2xtRW9IMnEzelgwQmQ4djVuYTA1MmVZWVB0a01IeWhuNkJnMnR3TA?oc=5",
-        "title": "Cuba’s National Electric Grid Collapses, Reason Unknown",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T15:10:18.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks",
-        "title": "Shamonda: EFSA and ECDC assess animal- and public health risks",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-11-30T14:19:19.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Asaase Radio",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1RRTW5hV0dab1JzUXJLbVdfYTl4aUs5V0Q2Q1l3b1hyQ3R5ekJlTG5hM3lzSUdfWWdsYlRBN1ZyVlVsMTdHR25iQ3hjRmZsMHhnYnNGYWozeURONmgtSUpYQkszT004OHJSX3FfRnVzMnBZanMxOF9YNGxtSnpDQzFOZThrOXVMU1lzV0NtdHU0T0luZGRtUGpaZUl1VTZQazRxU1I3RTMxOWM4aXVCVk9jTVU?oc=5",
-        "title": "“Let’s all be truthful to the matter”: Issaka calls for transparency over banking cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-05T02:45:52.573Z"
+    "updatedAt": "2026-12-05T11:17:41.532Z"
   }
 }
