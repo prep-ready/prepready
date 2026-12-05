@@ -4,6 +4,76 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-05T02:42:40.599Z",
+        "cat": "energy",
+        "sev": 3,
+        "source": "PSE",
+        "url": "https://www.pse.pl/",
+        "title": "PSE: dziś zalecane oszczędzanie energii",
+        "official": true,
+        "forYou": "Ogranicz zużycie prądu w godzinach szczytu, naładuj powerbanki i latarki.",
+        "guide": {
+          "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
+          "label": "Jak przygotować się na blackout"
+        }
+      },
+      {
+        "at": "2026-12-04T21:31:28.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Lublin.Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzNSZXpqSl9pMmxuajdKeUtqTVdvb2JfRUFweHIyYzdGOXRpYVFmNGFtRU5JOExwM056bzhjRFNFaWpjenRKWldLRjBGQ1E1N1ZrdzJjTlBMYzNIclJrX0VNT3VtSjRITktGcTk0cUJUUE51N0otOUJIUXlLaC1ERC1oOVFfcS1WeWVkWmlGVWVGODFQVFhUTHdXeEk5UGJTdlpDZm5xZGV4ZGw5dE1WOEk2R2c?oc=5",
+        "title": "Alert RCB odwołany. Rosyjski dron uderzył 7 km od granicy z Polską",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-04T21:29:43.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlB1TElQUmpIZHFmMFBWZzlzS20wb3FnVEFadm5ycS0tbmlhaVNzWG1SY0hlV1cwNzhsNzEtZVEtcjZUUWRoUlp5eVBITUhubk9tSEhIa0U5Mmw0QU1VZDBpWHQtak12Zll1bHBNb2x0NDZISktoUW45cjB3Mk5xOXJ1MVZuc1VYM2FjRTZ1cGplclY2bG9OTkJDYWhaa2pBWG93bVExc0RRVHRpU0E?oc=5",
+        "title": "Wojna w Ukrainie. Rosjanie zaatakowali Kijów rakietami balistycznymi, są ranni",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-04T20:39:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkFQRmhrYlVkMHBmRnVkZ29lYTg1XzJ1a1BoYVRfcTBiWTluNDVNcURzYktTUzY2M21yeHAzbUkwWDVVUGczWC1MOERLY21nT0dnellXQTZKWUkyY3JuV21qWkdRTUlBOEJXbkROaGtOSVA5RTdHNklRazJ0U2JhZkI1MWVsWUNlU3czd2sxR0xjYTdaRTZvTy1oRDIyT2tTaFJFTTAwZDF1VTFETmRTUmhMSTVkM256TU8wNlZaRDFMSzdfZWctYg?oc=5",
+        "title": "Rosyjski dron uderzył zaledwie 7 km od Polski. Obrona powietrzna zakończyła działania",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-04T20:18:12.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3EzTFBSRFNVR2h5OExMdjZmcFdUSzJROVVKajZjWnlIV3VjTG9rX1A4b0ZOVG9UOEI1T2R1YVlINFRfRmx6U0FwUlVLUmQtVlk1bHVINlRHWTl0bFhZWE1XaThBVUlTNkdjaUlYNEVuYVI0THYzMThveGhSUEhQOFZXcV9rU1NLcnVnOVpzZ0JKa2pfNmFlLU1aTFZfdURqUDNmazZsa0p6MmhDNTVPQ0pB?oc=5",
+        "title": "\"Zagrożenie atakiem z powietrza\". Alert RCB dla Lubelszczyzny odwołany",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
         "at": "2026-12-04T16:47:53.000Z",
         "cat": "safety",
         "sev": 3,
@@ -180,71 +250,53 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-02T12:22:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTm4weGh4bW5Sa1lLN2tnZUJ2NVotX25acnJFUGJoQzBVNTUwV0RmejZpclRHcDExZ1k5YVM3ZW5RNUNGNkRrWlEyNGNCM2JQT1NaMHlZSmxQTGxNUHo1b2tfYWNNb3Y4dTUteVMzVk5hZWFHLXNvZzZMd1d1RmdDU24tOVNGeV8zRUtBeTdzWUg1SlJuOElyQ3BjR2hrVWgxNUI3dHQtOU9hZVNjUDhF?oc=5",
-        "title": "Polska przechwyciła rosyjski samolot. Szef MON pokazał nagranie",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-02T08:48:57.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1BOX2xFU2pqdFhkMS1qR0JYVldyYV9MN0taSjRnd0xnQmZXNWVUWF9hbUNTTEdkOHdQNGktNFBJWU9wRzRISHQ4NkhWTGY1ZkEzZ0FtUWk1VnB3RFFYMDktcndGQmJ2VFhVaFNycmYtSmtmMjJHRW12dkFRQlBfbURpV01UdzM5REZEcVR5bVlFZnp2aFdzbnRRWlNLSzB5VzdmRVlNaDdqc0kyY1p6Zg?oc=5",
-        "title": "Toksyczne powietrze w części trzech województw. \"Ogranicz wietrzenie pomieszczeń\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-02T08:29:08.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOU1xWGJabUdFM1BTVVNOZzhxQ05VQ0VKdGtRM2kxRm1PenRsamtWdV84TThvcFZqR0VpRzZDMGRxckJZQ3hDa19SZDlPUkg2X2hjUDZST3FjQTc0eXVNcHVwMFJYQ2g2N0VHSTJFRGpVemktVDdwZjdDeEdWdkE1YkNURlNfUmRh?oc=5",
-        "title": "Litwa wysyła wojsko na granicę z Rosją",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-02T07:05:09.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb1hvOUYyUG1uNW9zSjB5dVNPZE1ZU0kxX0lpa2ZJbjFyVHhES2t6d3prUThLUHJNZUVqaGx5RkRUajVmUUtSeFY0QUliTnl4MkozcHdFZ0hXeFQtYUJ3LVMwM0RCcGEzNnVvNUNPek1vRE1ZRW4tRnczMElCNnRrMVo2ekJPZnBO?oc=5",
-        "title": "Alert RCB dla mieszkańców Gliwic. \"Zachowaj spokój\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-02T00:28:24.484Z",
-        "cat": "energy",
-        "sev": 3,
-        "source": "PSE",
-        "url": "https://www.pse.pl/",
-        "title": "PSE: dziś zalecane oszczędzanie energii",
-        "official": true,
-        "forYou": "Ogranicz zużycie prądu w godzinach szczytu, naładuj powerbanki i latarki.",
-        "guide": {
-          "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
-          "label": "Jak przygotować się na blackout"
-        }
       }
     ],
-    "updatedAt": "2026-12-04T19:57:23.225Z"
+    "updatedAt": "2026-12-05T02:43:46.176Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-04T22:11:06.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jZm12bTcxMmQtNDE1Wmo0dkE4Q0pvb3B3NnhyanhxMS1fQXcwUmFoUmttNnlPN3Uxb0M4?oc=5",
+        "title": "U.K. Plans Ransomware Payment Ban for Public Sector and Critical Infrastructure · cyber.hendryadrian.com",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T22:02:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Iran ready for dialogue with US as Pakistan calls for renewed peace talks",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T21:30:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xMHN0Q2hYUS1IRVY4RElfNjVmODA1RHM1dHlMN3QtZEJXX3Axam1yalozYVAyV2ZYR2lHU0xoWE5KbWt4ZzJjSlhnMDJ2a0Rlck1sdk83RHpleU40ZjRFMXRINWNtZw?oc=5",
+        "title": "ATCO Reports Power Outage Affecting 3760 Grande Prairie Customers",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-04T19:11:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Military Watch Magazine",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOV9uU01hbG0xOW56MXhMSGp6U0V0aHZBTUFIbkU3WmNrV2dJTXVPZzVSZ3RySWpuRkJKX3lENTJ0TlFBSUtUT0FZMHJDT1kxLW1KZTl4MDUyN25fZDJEWEowbkdHV0U4SExGU0lfbXBoTE02QzZMeXY4R3E4bnZqRENELW5xaW9JMkp6clo1YlZETUNJWFdzUkw2cw?oc=5",
+        "title": "Yemeni Ansuruallah Coalition Precision Strike Eliminates Top Syrian Commanders",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-04T18:02:18.000Z",
         "cat": "energy",
@@ -266,16 +318,6 @@
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       },
       {
-        "at": "2026-12-04T15:44:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CircleID",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFpEbE9kOWUxcWxESmV0dVRuREFybEJzNEJCQmFpZnFUN2NBaW5DdXlWX1FnenlGUmRzdGdKSDFHem1mclNBTlBCUzlmLWIxVklpMlp6TFN4Q0JGU0J2Rm1HNDZxbDFmbERfdFl2TDRtOGxXbmRQSVZtc0xVWmhObE44cXhNNVVHOF9FNkFjenIxdnVERnYwQktMT2lXaUY1VDRrUUx4aHdnb2xYM2c?oc=5",
-        "title": "UK Proposes Ransomware Payment Ban for Public Services and Critical Infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-04T10:48:38.000Z",
         "cat": "security",
         "sev": 2,
@@ -286,22 +328,22 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-04T10:33:34.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1pZdHNUMjJEQ05reDE1a05yVER4WnpXVUxud3dzVmFLRE9KYkptQnh6RGkwem9DR2FuMHU0NDAwZDBXWnN3YldVSjliX2JmMkdBTGhRR3E2MnNEQ3E4NHhCZExSelV6Zm9uTXdJdEVTaG90aW5Gd2pkM2JhZ1Z3eHd3ZFBEX0twMTVjNGRnMnRYdmxaMHBoSTN0SXhJSHpmbV9TalFPX25vcjF1RGt5ZHRZc2pRZkVib3hUYWJmX2FQdkJiZXdrS04ySWJYZ1RrYkMyc1B5Q0RCQVYxWlE?oc=5",
+        "title": "Explosions Hit Russian Plant Supplying Iskander, Kinzhal and Zircon Missiles and Major Bomb Arsenal",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-04T10:12:55.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "The Indian Express",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE5YllKMDlYaktDOFBVX3dkTF9CNzNubzVaT01VVGdINHlOTkJQWndVU3M1S1hZMWdzSXBJMkd2WEU2bXZOY2NrRXBJTFhyeWZPX21FYTNmWDRfNjgzWXhZaHZzVTg0YUVfQ1pmYXFxeFUxN2o0OWpPX1I2RUZua3hDWWZlcDFzejZiX3dia09kWHNWUTNUR25RMk0yM096MnJ6cXlaZGnSAa8BQVVfeXFMUG5KN2hvOGVnNDJzb0hRbDYwd3RJaVpMU3V5UjFTSzhIVkFqMnFNcXpmUi13M2JZSWpMTHlSRmNWZ2RoX2M5emZxQWNYMHlxazBWNURKMUxXYm5lN0w5NG02Z2VmUDBkUW9XUkN6RTg2YmxxZ3pqRDFDRUMtU3RzS2taRlZVOUl6Zm1aODRvZHVhRWdPckU5bHpndjNPY09DMmozMmNESHJLenp2cHR0MA?oc=5",
         "title": "Blackouts, sirens, air raid drills: Gujarat to test emergency preparedness today",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T07:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTVCYVFtb1Y2WjNYaXhmamdCbHBRNWhFMnVhQnd4dTM0NW9fMy1LVUVFQXlLNWRhU0JqVDJnaWpHNXdMT1lDUkRxWk5oNngyNDJpb1VZbUdmOTJyQ1ZKQ3hoS2tDbGQtN25GVFV5NW83a0xtYUYyNC15MlItcmV5SXh0OWVQN3Y0RWVYQ2tmb1JjRVdmSE5qSWhxTUxCZVlEMnVFNFRUSHpqU2dPNDN5UDRIdkNEQ1A2R2xSV9IBsgFBVV95cUxPclZPNmdLLWVMTjNjUzRVSVJkODdza1hPSEdNcm1Jc3ZWMl9meXFTWGxUaUFPbDBQU1cxRmZwMDZPelFSeVltdDd3ZWdobkdzMENtQXpWZmgyUEREaG9objBpWEFlLWtPTng5RzY3aUllRlFLMnc4c1V2cFBnVlZKdTgtRExuWVBKN1dWd0lHcEVrTDYxbmkzbGZIUzlqV0FSbV94d2ZycUctRnlOT1ZJMXRB?oc=5",
-        "title": "Drones slam major Russian missile plant and weapons arsenal in overnight attack",
         "official": false,
         "forYou": ""
       },
@@ -414,38 +456,8 @@
         "title": "“Let’s all be truthful to the matter”: Issaka calls for transparency over banking cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-11-30T13:31:13.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Demokratis.co.id",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaGlSSlVCWDRfbl81UXEzcXdHM2dQZDVDMVdaSWpWRlJ6b0cyZi12bWp4NXk3dXUwa2FadWJ1R3ppb1ppdk0xNnlXQTQ5RS1wa28yTWdNcE1ibWFfVWQ5SFdtNTBRVnd1RWdUbGJXR0tUdVBNLTlCNTdUX1NMM05zU2J3ZHJyWkZEdGVfN1ZB?oc=5",
-        "title": "Estonia Closes Russian Border as Moscow Warns of Open War",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T12:26:54.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "LADbible",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmFENmhibzVDdTJmSXQ0SHdTMnhNamtoZzI3ck9UMGNGa2U3MFR2bHpiUldCUGN6b0VTa2dJeGFtaXpKMTNNUHVucHB0OUk3TVpiR3BtRkZWMkV6R3F4VEcycE5EWUJ3QVU2Z0ZZM0d3TDBTWUlVd3ZSRFJUWmtuanRoZ1IyaHJYRklTdFFnVEI1UlhNSXdF?oc=5",
-        "title": "Parents warned schools could keep children overnight under new Government blackout emergency plans",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-11-30T05:00:07.000Z",
-        "cat": "health",
-        "sev": 2,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/one-region-three-hiv-epidemics-why-european-region-needs-more-one-response",
-        "title": "One Region, three HIV epidemics: Why the European Region needs more than one response",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       }
     ],
-    "updatedAt": "2026-12-04T19:58:45.955Z"
+    "updatedAt": "2026-12-05T02:45:52.573Z"
   }
 }
