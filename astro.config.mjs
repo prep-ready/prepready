@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { withLastmod } from './scripts/lastmod.mjs';
 
 
 export default defineConfig({
@@ -18,6 +19,8 @@ export default defineConfig({
     sitemap({
       i18n: { defaultLocale: 'pl', locales: { pl: 'pl-PL', en: 'en-US' } },
       filter: (page) => !page.includes('/newsletter/'),
+      // Prawdziwe daty zmian z treści i danych PSP, nie data budowania. Szczegóły: scripts/lastmod.mjs
+      serialize: withLastmod(),
     }),
   ],
 });
