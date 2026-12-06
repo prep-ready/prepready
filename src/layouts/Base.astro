@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import Analytics from '../components/Analytics.astro';
 import TgBar from '../components/TgBar.astro';
 import type { Lang } from '../i18n/ui';
+import { community } from '../data/community';
 // Fonty z nagłówków i tekstu: preload skraca czas do wyświetlenia największego elementu (LCP).
 import archivoLatin from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
 import archivoLatinExt from '@fontsource-variable/archivo/files/archivo-latin-ext-wdth-normal.woff2?url';
@@ -32,7 +33,7 @@ const ld = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 if (!ld.some((o: any) => o['@type'] === 'WebSite')) ld.unshift({
   '@context': 'https://schema.org', '@type': 'WebSite', name: 'PrepReady', url: new URL(`/${lang}/`, site).href, inLanguage: lang,
   description: lang === 'pl' ? 'Poradniki na czas kryzysu, mapa schronów w Polsce, sygnały alarmowe i indeks gotowości.' : 'Crisis preparedness guides, checklists and a daily readiness index.',
-  publisher: { '@type': 'Organization', name: 'PrepReady', url: site.href, logo: new URL('/favicon.svg', site).href, sameAs: ['https://t.me/prepreadyPL', 'https://t.me/prepready_global'] },
+  publisher: { '@type': 'Organization', name: 'PrepReady', url: site.href, logo: new URL('/favicon.svg', site).href, sameAs: [community.social.youtube, community.social.instagram, community.social.pinterest, community.tg.pl, community.tg.en].filter(Boolean) },
 });
 ---
 <!doctype html>
