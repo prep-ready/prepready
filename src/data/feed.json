@@ -4,6 +4,58 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-06T07:21:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTG9WemlVN3ROWEhIc3FnV0pFaEplOG9oZm11LS0wNldHNTlOY3cxSmRLRE1yc3BzeUUxSXB3TUJMd092QXNWd2NNQTNzc2JYWV9INjJvX2h0NDZyYjlHOS1uc0NtUVB1QVZVX25jbm41MjdxUF9OUG1UbWFZdnNyLW1LVVF0VE1pdklzbzZIUEc0SXN0MlY1bkhKemJ3X3VhUjdaNnVGRV9VN2s?oc=5",
+        "title": "Nocny atak Rosji na Ukrainę. Dron uderzył 2 km od polskiej granicy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-06T07:09:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTkhiRFFVTE03bGxMMlpNazZ3ZTNUbzBPOU5xNEFCeURPaGs1cnFkQllOSlk1dUlVTWtvQjU0OXBJTnBNbVhiaFlrcndaZTY0eFcwUjNzV0l6WWx1eW9vRlJlWGt3dnBoSmpTVkhXV2FGZzFiT0UtVldUX05wcjBIOXlES0JNQUtFcHI0aklJT2RmX0JlQ3A4WnJvNXFmSzM1WHo3ZFU3eTNMcURVWnJoN1MyTVNReVNzSl9wOGJxZlZfQjhieHpIUVlhRjFfNEozOVAtQQ?oc=5",
+        "title": "Rosyjskie drony w pobliżu Polski. Szef CIA nie spodziewa się końca wojny tej zimy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-06T07:03:23.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS0pEcnZRUzY4NGhlZ2V0Q0ZtV2VSOUZPbEN4WE9RZWdLYkw0WFZZODBNWGFFelVwU1JUTUlUZFY0dUxYM1I4OTdKRlJxVjRaZ2p0bXZsTGYtQ2VnclhLYTMzQ0kzaFFjVEtKZHRxWVNOa2xoN2pXc1pyemtOOTM3OGVuS2w4QURpZThJck80YnNXS0Y4aDJWa1RMOGtyYjdrREcyUGcwOFNuUzJ6cDVUNXFQY20?oc=5",
+        "title": "F-35 w polskiej armii. Karol Nawrocki ogłasza historyczny moment",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T05:49:39.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3BqM2pwTmRxWmR3aWpTWUhjS254dEF3bnNza3JSU1hVNFE3QkRjX0JrSE5NLTZKdUU5dDRZMXlEN1JvSUFtUTNqVEdoejJpQnhlZHJncTVad1JXZTVSYkE1TVl4Vk84Sy1WMUwzOVRoUjFpR0JqY0lRRW5jeDNGYTJCeUw0QVdjel80WHhxVWVLaU1KTmVHQ3RqSW5zZER2TXVybGJn?oc=5",
+        "title": "Dron spadł 2 km od polskiej granicy. RCB wydało alert dla Lubelszczyzny",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-06T01:17:17.280Z",
         "cat": "energy",
         "sev": 3,
@@ -29,7 +81,7 @@
       },
       {
         "at": "2026-12-05T22:13:14.000Z",
-        "cat": "security",
+        "cat": "safety",
         "sev": 2,
         "source": "Wiadomości Onet",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1otSVRCbWtRc01TZHlPbVdBT2pJOXVfZUxraHNaUUtyWlhRZUlfcXdaVHc4MnIxdkZKQVUxdEJQMF9JZC1sSm5XWWFQYnVmRVpwNTlORDRYQVh2SjA2dGxHa1Y1R2NUZjBNdFFxX2xETUdGUkhSeVJFU2NBVWFya1kzdmtJVDFGWHppWjZBZHBPUzRHNjNvaHRBV2dyZ0l0aGEzUzdBdlIzZw?oc=5",
@@ -95,6 +147,16 @@
         "sev": 2,
         "source": "IMGW",
         "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 7 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-05T11:39:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
         "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
@@ -121,20 +183,6 @@
         "guide": {
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-05T08:18:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHo4QlNxRzJqWVFkX3RMMzdqaHRjQ2dRb2FEUDlhekUyenIwc0RjOGZDdXJvMXhacmZSY1VrWkVDWnJ1V3k4ZWFoQlBVU1pxNzRQTzNLYm5lNW1tSExQRnZtRkh4bHlzQlR6MFVGT2Mwb29ReGlOU0NWX2k2QmJfSFI5T01vTjlnb2ZWRGUybUtEOC1yM1I0YkZKSFhIa3paNHMzTkFSckhsa1Utdko3Z1FCREQxOHFzRkNVcw?oc=5",
-        "title": "Rosyjskie drony w pobliżu polskiej granicy. Wojsko wydało komunikat",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
         }
       },
       {
@@ -202,64 +250,50 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-04T16:47:53.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Szczecin Wyborcza.pl",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVFTWmxoV1o1U2Fzald0c1dOTXRSbW1ETWxvZmtRYjNwcVB2dkRUVTRGVGFTQkxhM0VrZzNJNWpEWmlTdXU2STJ3dTNUQzY4RG8zN01tc2RvbzBsUG5md3hUZ2tJN0RGNHFBc2NobXktZmd0aFBiR05kVGtZQmdjUktLWENVY2N6cUVmZFNsR29hNnlsQnpHYlNQb2RGdWdkODNocXRxUDFtTDE5azZFYjNRMWZQaDdBMTQzSjJ2OWo1dmV2?oc=5",
-        "title": "655 dzieci na dźwięk syreny ukryło się w szkolnej piwnicy. Pierwsze ćwiczenia reakcji na atak z powietrza",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/syreny-alarmowe/",
-          "label": "Sygnały syren alarmowych"
-        }
-      },
-      {
-        "at": "2026-12-04T13:39:24.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZk9xbVRvbUkxMFRNR2ppcGFzNFR0RjlhY2FmNXhRNzlDenNBNWNpYzhKLUJtLXZ2ejlHdmVEYldvWkc4MFdVakJvT0xSbmt4Qk8tN0d2a2ZSWFpZWUdUY1ZGcF9nbjZka3RPVGRTV1o1QTBOZDVMS1Y1MHFKQ28tRlVNY2xxRTl2ODNCeV9iR2JmZmt4ek9VdF93S2g4Q1N5SnpWTGFR?oc=5",
-        "title": "Generał Piotr Błazeusz o liście generała Wiesława Kukuły do NATO. \"Wojsko zawsze zakłada najgorszy scenariusz\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-113585/",
-        "title": "Podatność w oprogramowaniu proCertum SmartSign",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-04T09:34:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2026-12-06T01:18:25.908Z"
+    "updatedAt": "2026-12-06T09:32:36.578Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-06T00:52:18.000Z",
+        "at": "2026-12-06T09:01:21.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The 420.in",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6eUJvRFBEQVhHbzVDeVd0YVJzVFY0emNfTV9lWWxnb1NZem94cUdEZ1puZFU1bG50U3FINGJ4LU9wbXNJbGVXb2dUbExZREw5MDVzbUpUWlZadnZFa1pjX1hZbGpITnUzbG5nT2R3?oc=5",
+        "title": "FBI Expands AI Cyberattack Warning as CISA Identifies Five Hacking Frameworks",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T07:30:18.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vU1pJWXVfeF9vckdJVkxEdmpTcDkwLWNaMnB1Y0U1azhqQmVFeXNUZkxoOEhTR3lscERQdmpSSXhZbXpfQzVNUHE2TQ?oc=5",
+        "title": "Drones Strike Redkino Missile Fuel Chemical Plant in Russia’s Tver Region",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T05:13:05.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1dDcC1oT1hscGtUZFZhNGhOTTZfS2VjUXotV25OZk56NjBKM09XRk1kWk9zSnAySVE4aU54LVdiNzBSMkRGMU9jb1lEaXJKcVZjcWt6QnM1NUV4Q0REblhJWnJYMEJvRlZZSFUyX3dhekNNVjRaVEh3bk5KdGlxYzdyWjdZa3UzYnRweUc2Wnc3OEh2Zlo3NkFGbHJ1Y0hYSGxNS09BMjFWSDg3aDZ1WC1iTVI?oc=5",
         "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T01:41:46.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "FBC News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
+        "title": "Wailoa fault causes widespread Western power outage",
         "official": false,
         "forYou": ""
       },
@@ -394,32 +428,12 @@
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       },
       {
-        "at": "2026-12-04T10:33:34.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1pZdHNUMjJEQ05reDE1a05yVER4WnpXVUxud3dzVmFLRE9KYkptQnh6RGkwem9DR2FuMHU0NDAwZDBXWnN3YldVSjliX2JmMkdBTGhRR3E2MnNEQ3E4NHhCZExSelV6Zm9uTXdJdEVTaG90aW5Gd2pkM2JhZ1Z3eHd3ZFBEX0twMTVjNGRnMnRYdmxaMHBoSTN0SXhJSHpmbV9TalFPX25vcjF1RGt5ZHRZc2pRZkVib3hUYWJmX2FQdkJiZXdrS04ySWJYZ1RrYkMyc1B5Q0RCQVYxWlE?oc=5",
-        "title": "Explosions Hit Russian Plant Supplying Iskander, Kinzhal and Zircon Missiles and Major Bomb Arsenal",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-04T10:12:55.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "The Indian Express",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE5YllKMDlYaktDOFBVX3dkTF9CNzNubzVaT01VVGdINHlOTkJQWndVU3M1S1hZMWdzSXBJMkd2WEU2bXZOY2NrRXBJTFhyeWZPX21FYTNmWDRfNjgzWXhZaHZzVTg0YUVfQ1pmYXFxeFUxN2o0OWpPX1I2RUZua3hDWWZlcDFzejZiX3dia09kWHNWUTNUR25RMk0yM096MnJ6cXlaZGnSAa8BQVVfeXFMUG5KN2hvOGVnNDJzb0hRbDYwd3RJaVpMU3V5UjFTSzhIVkFqMnFNcXpmUi13M2JZSWpMTHlSRmNWZ2RoX2M5emZxQWNYMHlxazBWNURKMUxXYm5lN0w5NG02Z2VmUDBkUW9XUkN6RTg2YmxxZ3pqRDFDRUMtU3RzS2taRlZVOUl6Zm1aODRvZHVhRWdPckU5bHpndjNPY09DMmozMmNESHJLenp2cHR0MA?oc=5",
         "title": "Blackouts, sirens, air raid drills: Gujarat to test emergency preparedness today",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T05:42:56.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "India News Network",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNenN5UzBSZzJRZDJzMzROUmNWOTM5Z3lqMVYwcTFGei0tSU9DbDZtdEdORDdqVlJNY3Nfc2RHZ2hMWG95UTZVZmRaTC1leEFzc0tQVElEeU5sRUMxejc3ajVXRDRWN09QVGZCQ3l0VHl6XzVacDRpcXd2b0NTaFNOUktFMENlUXBZaWs1TXZNMG42UXRvVGxkaE1XR1p1Y0NjZUE?oc=5",
-        "title": "Four killed in Russian missile strike on Kyiv shopping centre",
         "official": false,
         "forYou": ""
       },
@@ -442,18 +456,8 @@
         "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-02T17:07:29.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Hoodline",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZV9kUjVuYmJua3BFMWpjUEs1UGlPMU4zOVQteEhTV2ttbDFTRDhycFhfRWk0ZVpQVFFHR3NyT1o3XzNfbjNuMHlwVjU3dW5iMGw2UXUyZ2lqQ2oxVjV2MjllNE4yOGlVbk13NTA0ekI5Q0dxc2NXUE1WcXZIWG14QXFTaUx2OTlxRzlIeHJpNkJzdmQwQ0hIUUxlR3dsbGh3?oc=5",
-        "title": "Seaside Crash Causes Power Outage, Driver Hospitalized",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-06T01:20:31.032Z"
+    "updatedAt": "2026-12-06T09:34:46.793Z"
   }
 }

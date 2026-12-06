@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-06T01:18:25.905Z",
-    "score": 45,
-    "delta7": 22,
+    "updatedAt": "2026-12-06T09:32:36.574Z",
+    "score": 42,
+    "delta7": 19,
     "ago30": 26,
     "history": [
       26,
@@ -36,14 +36,14 @@
       48,
       49,
       45,
-      45
+      42
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 62,
+        "value": 59,
         "sources": "GDELT · Google News",
         "trend": [
           23,
@@ -53,7 +53,7 @@
           58,
           63,
           44,
-          62
+          59
         ],
         "mode": "auto",
         "raw": [
@@ -86,7 +86,7 @@
           79,
           82,
           45,
-          58
+          83
         ],
         "stale": false
       },
@@ -112,7 +112,7 @@
         "id": "energy",
         "name": "Energia",
         "weight": 15,
-        "value": 55,
+        "value": 25,
         "sources": "PSE",
         "trend": [
           25,
@@ -122,7 +122,7 @@
           25,
           25,
           55,
-          55
+          25
         ],
         "mode": "auto",
         "raw": [],
@@ -132,7 +132,7 @@
         "id": "weather",
         "name": "Pogoda i żywioły",
         "weight": 15,
-        "value": 33,
+        "value": 34,
         "sources": "IMGW · GDACS",
         "trend": [
           34,
@@ -142,7 +142,7 @@
           34,
           34,
           33,
-          33
+          34
         ],
         "mode": "auto",
         "raw": [],
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 38,
+        "value": 54,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           5,
@@ -182,7 +182,7 @@
           95,
           89,
           73,
-          38
+          54
         ],
         "mode": "auto",
         "raw": [
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-06T01:20:31.031Z",
-    "score": 38,
-    "delta7": 3,
+    "updatedAt": "2026-12-06T09:34:46.792Z",
+    "score": 41,
+    "delta7": 6,
     "ago30": 26,
     "history": [
       26,
@@ -289,14 +289,14 @@
       39,
       24,
       37,
-      38
+      41
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 49,
+        "value": 59,
         "sources": "GDELT · Google News",
         "trend": [
           52,
@@ -306,7 +306,7 @@
           50,
           25,
           42,
-          49
+          59
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           22,
           25,
           51,
-          44
+          39
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 27,
+        "value": 25,
         "sources": "Google News",
         "trend": [
           48,
@@ -375,7 +375,7 @@
           36,
           31,
           31,
-          27
+          25
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           32,
           29,
           30,
-          28
+          27
         ],
         "stale": false
       },
