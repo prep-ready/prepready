@@ -4,6 +4,26 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-06T12:14:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXJiUFFrUTg4VWlCZ2c1TjdXeFJHN0ppaHUtQXA1cVRjb0RTVzljbWtVallDRkhNX3BBZVd3MURITlB0TE1LUEpKVzVuejdTMDFSMld3YTRCeE1oM2dkYjYzSy1zQXh3Ynk3NVVlakdaVTZqRldJODR2N1hSNlJVaGRVcUNpa3FKdnU2c3c0Rk16MjRGTS1jb2ItZVJJejVfemUxcFJSYi1vMTliRXRpTWZaWk1Qdw?oc=5",
+        "title": "Incydent z rosyjskim samolotem nad Bałtykiem. W akcji polskie wojsko",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T09:52:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 7 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2026-12-06T07:21:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -147,16 +167,6 @@
         "sev": 2,
         "source": "IMGW",
         "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 7 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-05T11:39:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
         "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
@@ -236,27 +246,53 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-04T20:39:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkFQRmhrYlVkMHBmRnVkZ29lYTg1XzJ1a1BoYVRfcTBiWTluNDVNcURzYktTUzY2M21yeHAzbUkwWDVVUGczWC1MOERLY21nT0dnellXQTZKWUkyY3JuV21qWkdRTUlBOEJXbkROaGtOSVA5RTdHNklRazJ0U2JhZkI1MWVsWUNlU3czd2sxR0xjYTdaRTZvTy1oRDIyT2tTaFJFTTAwZDF1VTFETmRTUmhMSTVkM256TU8wNlZaRDFMSzdfZWctYg?oc=5",
-        "title": "Rosyjski dron uderzył zaledwie 7 km od Polski. Obrona powietrzna zakończyła działania",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-06T09:32:36.578Z"
+    "updatedAt": "2026-12-06T18:19:55.019Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-06T17:32:35.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5",
+        "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T17:30:42.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The 420.in",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa09tU1BuRHEtWDhaN3ZVbWlQUEIxbVFmV1pucmZwR2FqZDV3bFEzZm5sbUZNTXA2ekpyeVlLNDJWVWZpNFJHWUpHX1R4SngydkhoX1RueVZNMmdUcEM2blU2MU5hVzNYYkpKdGdNWjJOY2JGRUdxV2RjUWhtUmxrT2tFUTJaSnlYOWpQbC1STVc0V3ZWdEtXcldtdi1NQzhnZHdJM1pKbGZrQQ?oc=5",
+        "title": "South Africa Declares Force Majeure After Cyberattack Disrupts Five Container Terminals",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T14:00:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Sun",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nTmNUWGdhTzJLR0hQV3pSeHBhWU9CUDYyWWtJNkp1aE9WUHo4Y3dKMVhXeTNTd2VoVGpzNVExVElIbWZGb0tEN0VGOVYzTFB1RTBobTRZb1c3bC01NzJpVFhORDZCQ0hWTDlXOHdCZ0R2Tk5aSE1KTDh3?oc=5",
+        "title": "Full timeline of major UK power outages as fears of a ‘Black Sky’ event grow",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T13:23:59.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Gulf stock markets fall as Saudi-Houthi hostilities weigh on investor sentiment",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-06T09:01:21.000Z",
         "cat": "cyber",
@@ -416,48 +452,8 @@
         "title": "Millions on SSI warned they will face a January 2027 payment blackout",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-04T16:36:21.000Z",
-        "cat": "health",
-        "sev": 2,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
-        "title": "Ebola disease: Multi-country outbreak 2026",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-04T10:12:55.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Indian Express",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlE5YllKMDlYaktDOFBVX3dkTF9CNzNubzVaT01VVGdINHlOTkJQWndVU3M1S1hZMWdzSXBJMkd2WEU2bXZOY2NrRXBJTFhyeWZPX21FYTNmWDRfNjgzWXhZaHZzVTg0YUVfQ1pmYXFxeFUxN2o0OWpPX1I2RUZua3hDWWZlcDFzejZiX3dia09kWHNWUTNUR25RMk0yM096MnJ6cXlaZGnSAa8BQVVfeXFMUG5KN2hvOGVnNDJzb0hRbDYwd3RJaVpMU3V5UjFTSzhIVkFqMnFNcXpmUi13M2JZSWpMTHlSRmNWZ2RoX2M5emZxQWNYMHlxazBWNURKMUxXYm5lN0w5NG02Z2VmUDBkUW9XUkN6RTg2YmxxZ3pqRDFDRUMtU3RzS2taRlZVOUl6Zm1aODRvZHVhRWdPckU5bHpndjNPY09DMmozMmNESHJLenp2cHR0MA?oc=5",
-        "title": "Blackouts, sirens, air raid drills: Gujarat to test emergency preparedness today",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-03T19:31:27.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Nation Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa01YeGlfelBPTFhickpkb0hyX2tLb2t4cFg3NzVubFFnYlZnR1hzU2JHdFVxSk9uSTJ6eFhBVW14RFh5NTA1M3lET2F1SDVjdWZhcGtSUTBwTmtzeXgyMTVCWk45NUowQlVhY0NjRWNTT1k1ZFV6WEI2MWk0bWl1N3FNQURJcm0tb3hIZjR5aW1VTnFIcEVNZlEyLUE4TjhTYks5V3B3Z9IBrAFBVV95cUxORkxYMTMwelNtT0V4N0VSZDNIdUV1bU5ZSjhSRjUxc0NoSktVb1ZIb0hIWl9mb08wVU9NVGRSU0h5QkZ6dEVNanJLUDJXWFlhZzVycVA5Y25DdjdJdVNBcktGb0RRRmhKblV3N2lXd19XTjVDdEhiVUg5MjYtdEdwQ1dOb1V3QnZUNmtVMHhwcTNBSkVvYV94eHdTVmJqMF81TUhaSEdRdzhHcFg1?oc=5",
-        "title": "Ogun Power Outage: IBEDC appeals to residents, blames inadequate generation",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-02T21:30:04.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0poSncxUVduellxNkZrazFGVGg5bHItaHFSSFZNVzY1dGk1MnlGODVSWXpYWGpjcGxJOXMzYjlZaGFyWDZqMmYxOWVWTW5ORVE1M1UyT0YzUFl2Zlhja2JROFU5S0JCTXFqbUhKdEs2YXdZRDRmM3BfYXp3cjNPYk5HNkFPYTBWX3dRdGRRV2RUeEV5cWFqS1RB?oc=5",
-        "title": "Foxconn and Accenture confirm breaches after ransomware gangs post claims",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-06T09:34:46.793Z"
+    "updatedAt": "2026-12-06T18:21:18.036Z"
   }
 }
