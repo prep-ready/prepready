@@ -4,7 +4,7 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-05T19:34:24.328Z",
+        "at": "2026-12-06T01:17:17.280Z",
         "cat": "energy",
         "sev": 3,
         "source": "PSE",
@@ -15,6 +15,40 @@
         "guide": {
           "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
           "label": "Jak przygotować się na blackout"
+        }
+      },
+      {
+        "at": "2026-12-05T22:14:03.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORURQbnBaZnEzUTRUNHF6TWpuZUtwaWNwS21jcDhOX1NvX1RzOWVyWGF4QTNRc3g2VVNzeHZmQ25WYnR5a3cwXzRGbURTWFktOGRzTW9SRFI4bENFWExFZTZmM2pERUk5clczbGFjbzlkV1Fta0c1Y2Q3N3YwYXBOU2dnQkN0YkJNaVF4QUhSdw?oc=5",
+        "title": "RCB alarmuje. \"Zagrożenie atakiem z powietrza\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T22:13:14.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1otSVRCbWtRc01TZHlPbVdBT2pJOXVfZUxraHNaUUtyWlhRZUlfcXdaVHc4MnIxdkZKQVUxdEJQMF9JZC1sSm5XWWFQYnVmRVpwNTlORDRYQVh2SjA2dGxHa1Y1R2NUZjBNdFFxX2xETUdGUkhSeVJFU2NBVWFya1kzdmtJVDFGWHppWjZBZHBPUzRHNjNvaHRBV2dyZ0l0aGEzUzdBdlIzZw?oc=5",
+        "title": "Kolejne alerty RCB. Rosja uderzyła tuż przy granicy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T20:29:30.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUlMc0t2TEVPSWNMZ2RNT2h2U3BLdGFFQXBpM0x4WlM4WFpXcHJYY2E1Z1FBdUJQa3dOM2RMaEhad3ZwOE5IQmV1Sm9fU09aSGh4WU9BNDVxTmVFOUN4WmY3aENrbVBMUUpNdzFnMzQzSVAxdmN2QUdOT3VvQ205RWlfZ2duQW8?oc=5",
+        "title": "Alert RCB odwołany. Komunikat dowództwa",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
         }
       },
       {
@@ -170,20 +204,6 @@
         }
       },
       {
-        "at": "2026-12-04T20:18:12.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3EzTFBSRFNVR2h5OExMdjZmcFdUSzJROVVKajZjWnlIV3VjTG9rX1A4b0ZOVG9UOEI1T2R1YVlINFRfRmx6U0FwUlVLUmQtVlk1bHVINlRHWTl0bFhZWE1XaThBVUlTNkdjaUlYNEVuYVI0THYzMThveGhSUEhQOFZXcV9rU1NLcnVnOVpzZ0JKa2pfNmFlLU1aTFZfdURqUDNmazZsa0p6MmhDNTVPQ0pB?oc=5",
-        "title": "\"Zagrożenie atakiem z powietrza\". Alert RCB dla Lubelszczyzny odwołany",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
         "at": "2026-12-04T16:47:53.000Z",
         "cat": "safety",
         "sev": 3,
@@ -226,49 +246,15 @@
         "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-04T07:08:54.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRl95Q0tjMG1GemhKMW9lcnpzc0toSTY0cVBncHo5N21sdjFyRV9QYWx4RG9CdjVNcnRhUGt3OFlFdWdpRXBabG40bFpfMUlpMHV3QVNFNzRRLUJMSFpHejR5dmN3Q1I3WnBfNlBjc3JhWWRBeU9CcWpidTNIajhZS2RSd1Y?oc=5",
-        "title": "Alert RCB przy granicy z Rosją. Jest komunikat",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-04T05:27:20.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVG5pWWRUSUU3NHJvbHBUWjFXalduNEI4TjdveEFSTHpsYkF2UUwtLV9JN0swZmlpMHRLbzJuclY3WkUxWG8zR0RITG5GeEwxR0RmZWFNemswM3lNSzg4bjkzZWJwR1BEZDVFTi1qTUF0QXpTNml4TzZQbHZLMkdabWVUMWNBTzZIdXhtMm10Nmw5aVQ2RGRURDBiWHpQMS1nSFVUaEJxdGM3OEJz?oc=5",
-        "title": "Poruszenie po nowych doniesieniach na temat stałej bazy wojsk USA w Polsce. \"Rząd jest gotowy\"",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-05T19:35:03.625Z"
+    "updatedAt": "2026-12-06T01:18:25.908Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-05T19:15:44.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Technext24.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SRkhiTEhhc3UxUUJBR3YwaWZxYVNVLUl6SmIzN2JwVXhxekcxX0Q3b0hyZDZfZ19QdTYyTnM2djUyRzUwWHhmMmU3aExWR2VtdUJ1WmtDYkh2eEpBUjRSYk04M1d2Y1JsSEtfTEpWRVVGU293SVQ1SFR1TkQ?oc=5",
-        "title": "MTN restores voice and data services after hours-long fibre cut blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T18:52:18.000Z",
+        "at": "2026-12-06T00:52:18.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
@@ -278,12 +264,42 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-05T18:51:22.000Z",
+        "at": "2026-12-06T00:41:00.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR3d2YmxfU2FXTkY2aWpXT1RPWmtxU2VwdVNveFJidVlKX1M5Z21WenhOYnhZa1RxMHljdGtZeldIZG15MTcydE1Ea0szWm5nNEFvaGdyckg4NVdfV1JqUnp4aExZaWRiQ3lUQkNtbTVJR1F0LVRQLUtnR1hlOWVmdlY4V09TOVBtMFNVdjdsYnFaejJYTmZpUGN6a1hwc2JLVmxJYllYWjZBUjZOWmlWRklVWEVoNlAwVjRxMUU4ZzZLcTBTSTR1d1J0NXJfdmUwY3BkM1NlMWlXX2ND?oc=5",
-        "title": "Russia has suffered over 1.6 million casualties in Ukraine war, says MI6 chief; 600,000 troops killed",
+        "source": "Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFgtZXhFU0t6RldtNW5JT2JnZFl4c2J5WF9uVWhkeFVaOVVwQlZLT0JaN1BRN18tLWhvV2pOb2h3R3RxdC1PVk03QWFKTUlmcFRsaHRETlBYeGc0SHJSYVZFZGxVVlpPWjd3UGJleDFpY1pWTWVvcWtyQnZvQW9DSjdFTmRKeUZtQlNpR1hQMW4zMk1PekFGN00yU0ExZExpOXFQeG9RTk1VYmR4dFRmSjR30gHEAUFVX3lxTE5PZV8wYlUtMl9LM2xEYUYtcHROVUVRQTZyVE5RR091a2I2U2FiS21rZVRCaGZJeEhMY3d1QXdjcnZwc1cxTU1Ca3JyRUV6Y2xjM2NlQlFGbWxwaG5fTkc5d0NZR2VWMzVKbXJtbXE4U1VoTEp5QklLVUVCMEp6REo4RW5tVEFyQkpZcVEtbXBlMEE0OFVxUzliZVVyS0J1RDV2ZXM1YjEzLWRKNk1lTkJPUUtvV3lpZGdPME5oaTVDbTg1N3o?oc=5",
+        "title": "Iranian missile or friendly fire? Mystery deepens over downed US F-16",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T00:25:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "KSLA",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZRFl2UElkdTRRelVROG04UnpCMDd3MVBlTHBYbVU3NjBNRUZkQUNhREQtUWJ0dkJEMEZoN3VEV1VtSDFjcjZxTWFfRF9ldThjOUMwNjdRSzZJbW9hUF94cEFxSmFhSC0ySE5tOUVRc2w?oc=5",
+        "title": "How to report a power outage to SWEPCO",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T21:17:43.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5",
+        "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-05T19:15:44.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Technext24.com",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SRkhiTEhhc3UxUUJBR3YwaWZxYVNVLUl6SmIzN2JwVXhxekcxX0Q3b0hyZDZfZ19QdTYyTnM2djUyRzUwWHhmMmU3aExWR2VtdUJ1WmtDYkh2eEpBUjRSYk04M1d2Y1JsSEtfTEpWRVVGU293SVQ1SFR1TkQ?oc=5",
+        "title": "MTN restores voice and data services after hours-long fibre cut blackout",
         "official": false,
         "forYou": ""
       },
@@ -344,16 +360,6 @@
         "source": "Arabian Business",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
         "title": "Iran war live: Iran ready for dialogue with US as Pakistan calls for renewed peace talks",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T21:30:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xMHN0Q2hYUS1IRVY4RElfNjVmODA1RHM1dHlMN3QtZEJXX3Axam1yalozYVAyV2ZYR2lHU0xoWE5KbWt4ZzJjSlhnMDJ2a0Rlck1sdk83RHpleU40ZjRFMXRINWNtZw?oc=5",
-        "title": "ATCO Reports Power Outage Affecting 3760 Grande Prairie Customers",
         "official": false,
         "forYou": ""
       },
@@ -446,18 +452,8 @@
         "title": "Seaside Crash Causes Power Outage, Driver Hospitalized",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-01T23:27:51.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Tempo.co English",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZjNGaG9ReXRBMmg4a1dYRURTRnNtd0tSTDkyakFlQ1VTMnRxN3ZKdFFvX2REVlF5RzFWNlJHRVkxRGthaWw2MTgtMWZTR214dkg3eGtVRHpGQmZLbFRDeEg0Y0VHbVJXOHN0dEJhWWVTVktNd09LcWthMDBBLVgwODdPRlhHaFBmNGpDc0hEdFliNFQ0S09rM1E2a2VWdkdRWHFTeUZSUnVienludDVBaHBhSGhSczRtaGtPV3FMMV90bHN3Q3BtaXRLN04?oc=5",
-        "title": "Sri Lanka Reports 20% Drop in Elephant Deaths in 2026",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-05T19:36:52.241Z"
+    "updatedAt": "2026-12-06T01:20:31.032Z"
   }
 }
