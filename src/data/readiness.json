@@ -2,12 +2,11 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-06T18:19:55.016Z",
-    "score": 39,
-    "delta7": 16,
-    "ago30": 26,
+    "updatedAt": "2026-12-07T00:43:28.035Z",
+    "score": 43,
+    "delta7": 5,
+    "ago30": 31,
     "history": [
-      26,
       31,
       22,
       28,
@@ -36,24 +35,25 @@
       48,
       49,
       45,
-      39
+      39,
+      43
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 62,
+        "value": 61,
         "sources": "GDELT · Google News",
         "trend": [
-          23,
           56,
           10,
           58,
           58,
           63,
           44,
-          62
+          62,
+          61
         ],
         "mode": "auto",
         "raw": [
@@ -120,8 +120,8 @@
           25,
           25,
           25,
-          25,
           55,
+          25,
           25
         ],
         "mode": "auto",
@@ -137,11 +137,11 @@
         "trend": [
           34,
           34,
-          34,
           35,
           34,
           34,
           33,
+          34,
           34
         ],
         "mode": "auto",
@@ -155,7 +155,7 @@
         "value": 27,
         "sources": "ECDC",
         "trend": [
-          12,
+          27,
           27,
           27,
           27,
@@ -172,17 +172,17 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 24,
+        "value": 56,
         "sources": "GDELT · Google News · CERT",
         "trend": [
-          5,
           33,
           5,
           55,
           95,
           89,
           73,
-          24
+          24,
+          56
         ],
         "mode": "auto",
         "raw": [
@@ -221,7 +221,6 @@
       }
     ],
     "historyDates": [
-      "2026-11-07",
       "2026-11-08",
       "2026-11-09",
       "2026-11-10",
@@ -250,17 +249,17 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ]
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-06T18:21:18.035Z",
-    "score": 45,
-    "delta7": 10,
-    "ago30": 26,
+    "updatedAt": "2026-12-07T00:44:27.252Z",
+    "score": 38,
+    "delta7": 8,
+    "ago30": 33,
     "history": [
-      26,
       33,
       26,
       19,
@@ -289,7 +288,8 @@
       39,
       24,
       37,
-      45
+      45,
+      38
     ],
     "components": [
       {
@@ -299,13 +299,13 @@
         "value": 62,
         "sources": "GDELT · Google News",
         "trend": [
-          52,
           56,
           23,
           16,
           50,
           25,
           42,
+          62,
           62
         ],
         "mode": "auto",
@@ -365,21 +365,20 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 44,
+        "value": 42,
         "sources": "Google News",
         "trend": [
-          48,
           23,
           28,
           58,
           36,
           31,
           31,
-          44
+          44,
+          42
         ],
         "mode": "auto",
         "raw": [
-          12,
           16,
           13,
           16,
@@ -408,7 +407,8 @@
           32,
           29,
           30,
-          42
+          42,
+          40
         ],
         "stale": false
       },
@@ -439,11 +439,11 @@
         "value": 28,
         "sources": "ECDC",
         "trend": [
-          12,
           20,
           20,
           20,
           20,
+          28,
           28,
           28,
           28
@@ -456,17 +456,17 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 64,
+        "value": 21,
         "sources": "GDELT · Google News",
         "trend": [
-          23,
           5,
           5,
           5,
           60,
           14,
           63,
-          64
+          64,
+          21
         ],
         "mode": "auto",
         "raw": [
@@ -505,7 +505,6 @@
       }
     ],
     "historyDates": [
-      "2026-11-07",
       "2026-11-08",
       "2026-11-09",
       "2026-11-10",
@@ -534,7 +533,8 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ]
   },
   "doomsdayClock": {

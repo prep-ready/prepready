@@ -248,13 +248,33 @@
         }
       }
     ],
-    "updatedAt": "2026-12-06T18:19:55.019Z"
+    "updatedAt": "2026-12-07T00:43:28.039Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-06T17:32:35.000Z",
+        "at": "2026-12-06T21:40:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New Voice of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT2VMVzFRUlk5a19ZbXRxbTlsc0R6T2JBTFhJemhEZ1IyQ3lyX2VJQVFQY09YNlc4YVpmNGlWanhGNlQtd3dWMjY4ZkhNVnEyWEF6bEdXbmVzMWg4NlRTVlRYYU54ZGxHcEdSNVV6TXZ5dW1KaTlyNTBwZDdhOHZlWXo1SkFsNFRjMC1hMG9iSEJEcFQ3UDBrT3N3VjdzWGhNT2lBMUlnU2MzcUFYNE1GV3pOLUZSXzVCTTdIMWhRb2VDR3o2RHB6S3l5clRMUVBuTy1NTllJNNIB0wFBVV95cUxNRndMUUJydVRBV3ZhelB4X0dxOWtpaGY1YzJPa0lXV29NaUZYdlZjYXR0ZXZCc29ZUnZTUVptQnZPWVhWNjIzX2JkdzdSZUNQR1BmQm1vcVhQRGdtXy1WeFJPdmp5cVRjRzNucXQzRDRoZjU3cVBxUkRrNXdSVXlRcWhBZmtQZUlidXVYWXp0TVRUY2hvd2ZtVEVFd1FFYU9qYXdWN2pTMXJyazlrYThza1RvZ2VwYW04R2w4QUlSWk5pQ21UdUVQazFpbWZ3Vy1YMkNV?oc=5",
+        "title": "Drapatyi reveals two asymmetric operations against Russia’s missile and drone threat",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T18:33:16.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Informat.ro",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXNqT19JS0laRmNHcmp1OXBVeV9JQ3d5UWJrTnppQUhKRlM3MnRqdTY3QkJ6RVlRNzRJbU1ISmdKNDFsVG5HaU9ncVBval9nTzVXLXE4VGMySnJITE1CdTkzeS15M0VQUERTTnlGcGNYZTJGbjM0cGtNRF9aWXNCNThuSnA4UmQ2U09OMjZLNzRjcGg0cENMa2haX19zcldOOTRxbFNmemZDQQ?oc=5",
+        "title": "Zelensky warns that Russia could cause a nationwide blackout",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T18:23:05.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
@@ -270,6 +290,16 @@
         "source": "The 420.in",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa09tU1BuRHEtWDhaN3ZVbWlQUEIxbVFmV1pucmZwR2FqZDV3bFEzZm5sbUZNTXA2ekpyeVlLNDJWVWZpNFJHWUpHX1R4SngydkhoX1RueVZNMmdUcEM2blU2MU5hVzNYYkpKdGdNWjJOY2JGRUdxV2RjUWhtUmxrT2tFUTJaSnlYOWpQbC1STVc0V3ZWdEtXcldtdi1NQzhnZHdJM1pKbGZrQQ?oc=5",
         "title": "South Africa Declares Force Majeure After Cyberattack Disrupts Five Container Terminals",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-06T17:21:06.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Saudi Arabia confirms Houthi drone strike on Riyadh tower",
         "official": false,
         "forYou": ""
       },
@@ -422,38 +452,8 @@
         "title": "Saudi-led coalition downed missile headed for Riyadh",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-04T22:02:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-        "title": "Iran war live: Iran ready for dialogue with US as Pakistan calls for renewed peace talks",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T19:11:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Military Watch Magazine",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOV9uU01hbG0xOW56MXhMSGp6U0V0aHZBTUFIbkU3WmNrV2dJTXVPZzVSZ3RySWpuRkJKX3lENTJ0TlFBSUtUT0FZMHJDT1kxLW1KZTl4MDUyN25fZDJEWEowbkdHV0U4SExGU0lfbXBoTE02QzZMeXY4R3E4bnZqRENELW5xaW9JMkp6clo1YlZETUNJWFdzUkw2cw?oc=5",
-        "title": "Yemeni Ansuruallah Coalition Precision Strike Eliminates Top Syrian Commanders",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T18:02:18.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Sun",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54OUctd1E4SXhSaUxEeVlEZ1QycVB4dkh2czVJeHl5U1NwTk11RmJOdGszOHN1azVoZXBxXzNqMk5PRTRkZ1prTlVTSHN5TXRtZlVWcHJHSWZvZGVnYzhUMmJsaDY1Y1NxTWtFM01MdkNuTldm?oc=5",
-        "title": "Millions on SSI warned they will face a January 2027 payment blackout",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-06T18:21:18.036Z"
+    "updatedAt": "2026-12-07T00:44:27.253Z"
   }
 }
