@@ -4,6 +4,44 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-07T08:48:46.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWm1ZWV9BV3Y0SlBRbFozR1l2d3J6SmZQRlczWTVOMjVFd0FndF9ZZWFURnV1cUVGNVlPSEdmU3IxZGVoU0dScDAzYzc0TzE5NkZidktsSXZ6dFNva2xKRWpLcnh0RDM1SFBELWZUbHNlY19LdTFWaTlibDd6elBnTzVzSHR1bW1yazlTbWd5eGZhZ1dWbXJfdEJQaHpYR0JhU2VUN2x0eW9hWl9vTW1vWDdkOHIyM0U?oc=5",
+        "title": "Uczeń chciał wysadzić szkołę i zaatakować kolegę. Akcja policji w Jaworze",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-07T08:35:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkI5aDRNQUJidmY3ZUtxd2p0LXRHVDhBdGJuaTE5T01kdkNhdEVranZ1UWhrWTFDcWhxTUNpc3htTTdRUW9GQW1SaWllOWFjUFRGNHF1ekJYcXI4NDFvQVRsUkVHNHlMY0xhS3diZW9aZm1meUpJZFNsUEU1b3pKNlNZb0NJS0tRbndMdUNfclR0TDBkeTNXd0VpMXNwNjVtaGhzWXpZNE5YYUViaVphREVxUnE?oc=5",
+        "title": "18-latek groził wysadzeniem szkoły. Niedoszły zamachowiec w rękach policji",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-06T20:37:26.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeXg5SFJpcksyemFjVXFxYzFnNngxZVFvc1laWldwdUtoZlkyaDlXRmpLY21XUTdweDkxaUgxdHExLURLMWVqV0piMldob0xpYnVWS1RJcE54UXYzNV9WNy0yaUxIR3RnSXlUdzlPSjNodlkyUDR1VWxzcWFmaFFveGQyUF94M1g3VTdJR0s3cHkyem01SVZCcUIyQWNrdw?oc=5",
+        "title": "Tankowiec chciał złamać blokadę. Został ostrzelany przez wojsko USA",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-06T12:14:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -12,6 +50,16 @@
         "title": "Incydent z rosyjskim samolotem nad Bałtykiem. W akcji polskie wojsko",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-06T09:52:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-06T09:52:00.000Z",
@@ -194,65 +242,63 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-05T07:48:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzVyZjROeU1iQnNDQllCak1vYjYwQW55RGs1MEZBWUtRVFZFeGlKZmkxVVE3SlVCUmk3MXd6RUp3YmdQR1g0WnZWdUlKRWRrZWNZUE11aVVIM3M5Y2pfd1NXaWh5c0NRd0dBNE51VVRvMGxPQjR3Zl83Y2xuMjNRdUNkakVMOW96cGJaQWc2U3A4VmcxN2YwM25Ia3h1NlJzWjJVSFo4MVFmQ2NYTkpQYlJ0QzFNX1ppcXFLOWM0YnFpWllzZzh4R19kNXc1VW8?oc=5",
-        "title": "Alert RCB na Podkarpaciu, pożar w Meksyku i las Johna Wayne'a.",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-05T06:15:56.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFFXb3FzX0FvYWZTTVR2enk5QXNFS2JjdlRXLXNEN2RSQTVuWndTdWM2d1VUNHBMb012OEY3b2ZsTEhWblJwUW9qbXFVampYZl9xMXh3UDFzRmNCQnpucFNnNEpyLWNMaGFXblEycFJVazZuNHNZa3BacnpxdW1wNlJZaW1DVkNKNzJMMzF0UnVTQ1JnWDBpX3R6QmlUd21zWjN3?oc=5",
-        "title": "Fentanyl wspominają jako \"stare czasy\". Europejski kraj w obliczu nowej epidemii",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-04T21:31:28.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Lublin.Wyborcza.pl",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzNSZXpqSl9pMmxuajdKeUtqTVdvb2JfRUFweHIyYzdGOXRpYVFmNGFtRU5JOExwM056bzhjRFNFaWpjenRKWldLRjBGQ1E1N1ZrdzJjTlBMYzNIclJrX0VNT3VtSjRITktGcTk0cUJUUE51N0otOUJIUXlLaC1ERC1oOVFfcS1WeWVkWmlGVWVGODFQVFhUTHdXeEk5UGJTdlpDZm5xZGV4ZGw5dE1WOEk2R2c?oc=5",
-        "title": "Alert RCB odwołany. Rosyjski dron uderzył 7 km od granicy z Polską",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-04T21:29:43.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlB1TElQUmpIZHFmMFBWZzlzS20wb3FnVEFadm5ycS0tbmlhaVNzWG1SY0hlV1cwNzhsNzEtZVEtcjZUUWRoUlp5eVBITUhubk9tSEhIa0U5Mmw0QU1VZDBpWHQtak12Zll1bHBNb2x0NDZISktoUW45cjB3Mk5xOXJ1MVZuc1VYM2FjRTZ1cGplclY2bG9OTkJDYWhaa2pBWG93bVExc0RRVHRpU0E?oc=5",
-        "title": "Wojna w Ukrainie. Rosjanie zaatakowali Kijów rakietami balistycznymi, są ranni",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-07T00:43:28.039Z"
+    "updatedAt": "2026-12-07T09:04:06.259Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-07T09:00:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "IT Brief UK",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSFJTXy03NnhScmVYZEs1d1JlbmhxM1FsWldRbi15SW5mWFFNODk2US1Mbk5pLWd4S1dvUVhMR0hPWkdMbEoxNGVoUTVwbUdGQ2ZzMG5wcGRWT1B6SmpaZ3FwbEMwOUlKVlBwT095NUdQbUNYeTJ1YjAyZXdEMXVvRUFqQjA4dw?oc=5",
+        "title": "Infoblox links six cyberattack campaigns to one kit",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T08:09:43.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMDJtZkJRN1RTajY2X1VYTXlaMWZ6YnBZY2QzeHZFNUh3OS1yM1A0VGN3Y1VHVnlRNUU5TTNBMGsyVWtaUjVhT1JadlN0R3BpUmtZOXhHcWM4YlBMZjVORGpnWjFNQ3ZUTFlmYTBNWHBSSVRMbldzcW83WmlJVkxQUWt3UmRqSXhzbnZvRGJmSzdmUjhTdkFmLTVmcU9sdUFrNHJadmRUTi1uT1U4cEdrSFJDOHRidw?oc=5",
+        "title": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T08:04:34.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
+        "title": "Middle East latest: US says F-16 fighter jet hit 'by friendly fire' in Strait of Hormuz",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T06:00:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The i Paper",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWt1bXF4dXROX1llcHM1RkVXNjkxQVNKVXNCYjFTRXFhU3F0TjgtdlVVV1ZXSkVEZEF5RUNkWHJwSENlQ2xkeEFsa1Z1dk14V1VoaWRMcnlheDdYSHpuLVFRVzBXeVRqQThkUnEyWldFTzFhel9KM2o0ZDFzUlFrTloxcEk?oc=5",
+        "title": "Why the risk of winter blackouts is rising – 11 ways to prepare",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T02:04:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUNSaXpGLUw5RnNoWmhUWmZQQmNIRDlzR0M2ZHVnQTB2cUJZb2NHLVlBcHd3MGlMcEJLZS1rV1N0RVJ3XzRXUHdicXBqTFp1QVdyQl9XY3gxV1JDTnkwbzdvVWlIQTNEdmoyQmMxZEpqTjVJcFlEWl9zOGdqcHBwZ00yN3ZXekN3S2NEY1JrME1EclhWNFc5djQtTW5FeUs0NEVONlRtOXJNMXJqb0FCa2U2YXVfaEhINFU5LWVEOTZKSGxHV1lTMjVKMmI?oc=5",
+        "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-06T21:40:00.000Z",
         "cat": "security",
@@ -274,32 +320,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-06T18:23:05.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRklsTVpDNFNBWDZ3bDFqeVZBVXV2M1NkRi1vcWRKRUQ5VFlyOEgyekxyeWdWLTN3TDdmZDJ1ZktqZC1RYzQ1RDhqUUJzNHJNRGdXRXp5aWY5TWlFWDRSejJKQkhWUHVMb0xsc0NkYlNscUFxMkpVeTE1NlkxTTVrdzBMNzdjeW14dEk0UWIwMjg?oc=5",
-        "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-06T17:30:42.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "The 420.in",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa09tU1BuRHEtWDhaN3ZVbWlQUEIxbVFmV1pucmZwR2FqZDV3bFEzZm5sbUZNTXA2ekpyeVlLNDJWVWZpNFJHWUpHX1R4SngydkhoX1RueVZNMmdUcEM2blU2MU5hVzNYYkpKdGdNWjJOY2JGRUdxV2RjUWhtUmxrT2tFUTJaSnlYOWpQbC1STVc0V3ZWdEtXcldtdi1NQzhnZHdJM1pKbGZrQQ?oc=5",
         "title": "South Africa Declares Force Majeure After Cyberattack Disrupts Five Container Terminals",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-06T17:21:06.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-        "title": "Iran war live: Saudi Arabia confirms Houthi drone strike on Riyadh tower",
         "official": false,
         "forYou": ""
       },
@@ -422,38 +448,8 @@
         "title": "'Stretched to the limit': Heat wave prompts US electrical grid emergency - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-05T07:03:17.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFZRV0RZN0E1VGY2VXZmWTV5aG9WV1M1NTMzb3dPNTdod3M5Z2R5RXJIemlvN2JEQ2dMR19HM1U5cGNkZGgyd095WFJIemVFdkVDZU56Vks3TVh1TWxfLVJYakVhcjViX3VjMVJwT3NUdS1TZ29hd0JyT0RPMVd4NF9fWnd5YURQSTFwRGFMZ3BWUQ?oc=5",
-        "title": "Middle East latest: Ballistic missile targeting Riyadh intercepted",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T06:46:51.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "SOCRadar",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
-        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T02:07:51.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ1o0WW5MeGpUdE9PVmlhelkyZWhiTTEyUlliUGd6RHQwNHFEUV8xTTkwd3hJQkMzZkJwOHV5VGQ1SXNDeHdDTFE0bUE2YUt0UGlTMWVYNTBuVF9KSUVXX1l1RXNFekdtR19xakQ2VnhKYVNTa3MxZnpqS2R3dEM4U1NvQXU5bjdPNHBtRzFnckdhTjVHREVIaDdxdzA3NTVfVTd3YdIBugFBVV95cUxOdGVLODMxdWQ5OWNGVlN1amVfUjFCQWh6b01PMUIwUEt6VnZKWlhZelhDTW44T3NFcElRSmRWd1hCcmFjcXo3RlN1VFBfa2dmTkhXTVg4R2NRdk93SG9zNTlLUEZIdWVqS0UybmsxWmZ0UU0xSEoxNG5kLWpfV2Ywd3pUSWtkSDNhYjMyRHNBOC15akR6dUQ4UDFQblNCcS04cU9jSVhRNWc3ZGtqNGVDMWJVaVc1RFN1TkE?oc=5",
-        "title": "Saudi-led coalition downed missile headed for Riyadh",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-07T00:44:27.253Z"
+    "updatedAt": "2026-12-07T09:06:12.754Z"
   }
 }

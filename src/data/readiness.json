@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-07T00:43:28.035Z",
-    "score": 43,
-    "delta7": 5,
+    "updatedAt": "2026-12-07T09:04:06.256Z",
+    "score": 36,
+    "delta7": -2,
     "ago30": 31,
     "history": [
       31,
@@ -36,14 +36,14 @@
       49,
       45,
       39,
-      43
+      36
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 61,
+        "value": 57,
         "sources": "GDELT · Google News",
         "trend": [
           56,
@@ -53,7 +53,7 @@
           63,
           44,
           62,
-          61
+          57
         ],
         "mode": "auto",
         "raw": [
@@ -86,7 +86,7 @@
           79,
           82,
           45,
-          83
+          78
         ],
         "stale": false
       },
@@ -152,7 +152,7 @@
         "id": "health",
         "name": "Zdrowie publiczne",
         "weight": 10,
-        "value": 27,
+        "value": 12,
         "sources": "ECDC",
         "trend": [
           27,
@@ -162,7 +162,7 @@
           27,
           27,
           27,
-          27
+          12
         ],
         "mode": "auto",
         "raw": [],
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 56,
+        "value": 27,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           33,
@@ -182,7 +182,7 @@
           89,
           73,
           24,
-          56
+          27
         ],
         "mode": "auto",
         "raw": [
@@ -215,7 +215,7 @@
           46,
           33,
           27,
-          23
+          25
         ],
         "stale": false
       }
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-07T00:44:27.252Z",
-    "score": 38,
-    "delta7": 8,
+    "updatedAt": "2026-12-07T09:06:12.753Z",
+    "score": 44,
+    "delta7": 14,
     "ago30": 33,
     "history": [
       33,
@@ -289,14 +289,14 @@
       24,
       37,
       45,
-      38
+      44
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 62,
+        "value": 63,
         "sources": "GDELT · Google News",
         "trend": [
           56,
@@ -306,7 +306,7 @@
           25,
           42,
           62,
-          62
+          63
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           22,
           25,
           51,
-          39
+          42
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 42,
+        "value": 39,
         "sources": "Google News",
         "trend": [
           23,
@@ -375,7 +375,7 @@
           31,
           31,
           44,
-          42
+          39
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           29,
           30,
           42,
-          40
+          37
         ],
         "stale": false
       },
@@ -436,7 +436,7 @@
         "id": "health",
         "name": "Public health",
         "weight": 10,
-        "value": 28,
+        "value": 20,
         "sources": "ECDC",
         "trend": [
           20,
@@ -446,7 +446,7 @@
           28,
           28,
           28,
-          28
+          20
         ],
         "mode": "auto",
         "raw": [],
@@ -456,7 +456,7 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 21,
+        "value": 67,
         "sources": "GDELT · Google News",
         "trend": [
           5,
@@ -466,7 +466,7 @@
           14,
           63,
           64,
-          21
+          67
         ],
         "mode": "auto",
         "raw": [
@@ -499,7 +499,7 @@
           52,
           52,
           56,
-          57
+          61
         ],
         "stale": false
       }
