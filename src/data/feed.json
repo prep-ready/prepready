@@ -4,6 +4,60 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-07T15:25:07.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjdXUllacFZCQjBLUW1YejJPd2ROcldhS3FtNHlmUlkxZXFsSUVIc1J5TXlfOG9OcEJTVlNjei1oWnItTmlYeHBmMHFoOXROMGVpVElwaHZHYW9VS2l1TVJ4QjdDaV90WUpiYTlFVlhTQVc0TFk2dF9fY0pRWG4xcC1jQV9BczVvRmxTS3FQMGk2UVFRRWJiaFVCR3c?oc=5",
+        "title": "Słoiki z kwasem w szpitalu, ewakuowano 50 osób",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T14:46:59.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTlObVQ3STMxN2JMQ1AxVmNKdzM4MXB2UWxpNnFHRkREakVkNlMxVzFXdkxJVnFSUGpfMURJRndjdXNfdXk4Ym5Kell3NlVubk5DUTNXQlc4R0hDWWhKVjFxV3V0eEpPUnpjcmYtclgwajJoemxRSWQtNFQ1STVZdHdMRjltazk0V1hNSy02bC1jX0hHY1NTb1d4R0FIQXNsdHBJ?oc=5",
+        "title": "Alerty RCB trafią do mObywatela. Sprawdzisz zagrożenia w całej Polsce",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T13:07:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXo4OC1CUlA0R1h0X2dZN2tNS3I4c3VoOFFwX2lTWHNESjZZUTF6dlZMN3NaYjZyR2hwTGEwR01EZkV6dmNBeVBMQkZqREVoV0YwVTVhMWtLMGxnRTJsMmVEWEg3ckpVOGVaUlhWVmdDeU1Vc1pjSUhyZzdhMmgwdUs4aHBDaGhVRjJLck96SGVOc2daWkxwcDJTQXpSMzhHMDJoWHNXY3dRMFRySjdN?oc=5",
+        "title": "Groził zamachem w szkole i zabójstwem innego ucznia. 18-latek aresztowany",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-07T12:52:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-07T11:51:53.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0lTWWlDc050Q0dIZi1LaENDTzJtUFpQUHRua2k2YlVNVENYdjBjcVMzRThYa09hYUl4TDhNZmtrT2ZtazlWV0JRbEtuS2xkQjh4blJYTEZIRXBmLUViZVllZkhZVDFvNTVFdXlsN21DOUZZV01rM0FkZUJsR0xuQTFGaWtkU2VOOVNRX1FaenJRNFZuaXJmZExMclU5dTNRdXVsdFVScldWd18xaDJhT1FaR25ITTRJWU9YdGE1dklJbTBQ?oc=5",
+        "title": "Coraz więcej zakażeń WZW typu A w Polsce. Ekspert ostrzega przed \"chorobą brudnych rąk\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-07T08:48:46.000Z",
         "cat": "safety",
         "sev": 3,
@@ -18,17 +72,17 @@
         }
       },
       {
-        "at": "2026-12-07T08:35:00.000Z",
-        "cat": "safety",
+        "at": "2026-12-07T07:13:12.000Z",
+        "cat": "security",
         "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkI5aDRNQUJidmY3ZUtxd2p0LXRHVDhBdGJuaTE5T01kdkNhdEVranZ1UWhrWTFDcWhxTUNpc3htTTdRUW9GQW1SaWllOWFjUFRGNHF1ekJYcXI4NDFvQVRsUkVHNHlMY0xhS3diZW9aZm1meUpJZFNsUEU1b3pKNlNZb0NJS0tRbndMdUNfclR0TDBkeTNXd0VpMXNwNjVtaGhzWXpZNE5YYUViaVphREVxUnE?oc=5",
-        "title": "18-latek groził wysadzeniem szkoły. Niedoszły zamachowiec w rękach policji",
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmJORzA2Q3JmZzQ2MWNDZE5kaXhjYnh3NW5Zemlab3VHRkoydVpuNFBzQTNKa1hEYzRSLUl5T1dmRnJwdU1qd1MzQ0hjT1VrMERBbnA3dFoxMFBnUkxUZWs4czJobzlGRVpPckFhcXN3NWhnWV83UEl3dTc5eC1HMmtJd2M4YkZUUksyQzZVMVZOU2RjN0VwZ29qZE9OeXZzSUpud0JmVFhHSVZtSElCYmJwSm9hQi1maWc?oc=5",
+        "title": "Zestrzeliwanie rakiet nad Ukrainą \"nie jest w interesie Polski\"",
         "official": false,
         "forYou": "",
         "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
         }
       },
       {
@@ -180,75 +234,63 @@
         "title": "\"Fronty Wojny\". Wojsko kupuje kontrowersyjny system. \"Oddajemy potężne decyzje w prywatne ręce\"",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-05T15:22:52.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOW5URXJTaG4xVUtUeThjN2JWMl83WVJQcy1DUDZDQ2NKWE1ULXlVUng0SUQ0eTVEWnphS0hXY3l6NVJ3WkxEY1NaM0laUVlVaDcwdHh2MFo2bW1oaS1WQkJPMUM1NGFMNVg5bFF2cXpKVjZTVWc4TVNfeU1BelpBekxHWHVzdXNIcEFHMFRDcENmVXRidC1NTFZSaXd2ay11ZGFOVEhJX3Bua2ZmaXBIb3luQTVDdw?oc=5",
-        "title": "\"Oni celują swoją bronią w dzieci\". Rosyjski dron spadł na rodzinę przy choince",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-05T12:52:56.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOExTQk9FZFN0Vk5hY1JiZXlqUUVsNHJJUjZ2dTlMOXUzRzlnX25RRDhZc3F1RU9HdVRHU2ZCMi1VX0RPY0MtWkV1TDE4U0JOcXdOSVJGZTlmVzl6NHNOd1Y5Q2ZRRTFjUFE4M2tqNHhlQmpLd3gyRzk1N3loSGp6OVZ4OF91SV93MmRDVXlra010Q0R2dHVxcHNCNldRSG82ZXd3dlRaU0F0Y1Q0MjRTRVVKak5EeGhp?oc=5",
-        "title": "Palił się materac na oddziale chirurgii. Ewakuacja w kołobrzeskim szpitalu",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-05T11:39:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-05T11:39:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-05T08:53:41.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZzUtNEFZNXllekt2U3NoMkNDdGhldUQwUXM4UFlPT0hUcjlwTXR3aU1wZnN4Vl9UNmNsS2xRck9qUFZiNGJLQnM3c3Q1NVFwYnlMRmJqQjdtQXIwSTFnNEZNTi1xcWZYdXBTM0U3cWVVWGo1UlBySDZqN1ltWkNjazEyMDV3VXI4NV96TllGXzRVSHBvTEpFVFI0RmZrenFVZDdldXc3N3V5dVhqdi1jTW1uZmxYaXJZRnRGQm9jX3VrNENJYzEyOEcxMzVQeFRrbURWNzRtcTZ4LUtRSFNQQXBQM0JUVFU4WDlmTGlmT2dTcVFuaXVEV0NR?oc=5",
-        "title": "Odwołano alert RCB dla części Podkarpacia; sytuacja była monitorowana, a wojsko w gotowości (aktl.2)",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-07T09:04:06.259Z"
+    "updatedAt": "2026-12-07T23:22:57.490Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-07T22:22:07.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM0tLRm16dmd3NFUyYnVQdFdnQl9kS3FTbFAyZHFvLThMMXF0UGRaWC1PQTBvemNQM29keDlUNnl0X3l5TzdycXRWMG9seVBOdUxfek9oMnNmaTY5ZXFSRVRSTGtzd2ZmREVBMXFsWm5naDZhSVMtT1FjQ2lKYmJRY2ZjQTZQZXFHd3h2emJjeW1kcjVGalI0T1Y1bFJ1dHpmQUowcjlKMEVJNnZUT0QyRGlKUTBIRkkz?oc=5",
+        "title": "AGCO discloses cyberattack on PTx precision ag unit, warning of material Q4 and 2026 earnings hit",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T21:45:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "We Got This Covered",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONlhsQ3QzQmRoQWRhT0NqNmI2NHNOVXctQy1xaDhqdmZCVmoxaWN4WFZSdzhjYkJlMENKYXJndEgtT0xHNTJTcENzd2F6bEFmbDA3SEUxbUxGYnFNNDRwdklVMGU4VkozbDhpakZ0Si1hRGktWjR3ZC1GOTNIRXliWU02N2F2MWFHbmRqT2VUeXMxM2ZVYU9reUlmbTJIOFJzem9mQTZsRThVWUU2Z09idENYbVFDd2RLaUJvb1pWRGdfSFJMangxRkIyLWlPWHpsUzBTMlBwNGxvb01nSEFCU2FoTmR5czVMT0stdGVRdVlVeDVhd2JmRHFVNTlQV1Zzc2xrUGNDSUpBb2JR?oc=5",
+        "title": "Is there a rolling blackout in US Virgin Islands?",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T19:04:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5",
+        "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T15:50:57.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
+        "title": "Middle East latest: Iran's Foreign Minister to visit Iraq this week",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-07T13:58:46.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Defense Post",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUmgtTmU2OW5rMzN4dktWM19XQ001NW1OeVdpZ3RROUtueVlCWTNkdi1kcVlUZzZWUnh5ckRuZGJieFpQd1RUdktWb1R6LTlKWE56UlhTNkFEdXVBeHEtRUVNYWFxUExhc1loY3N5bjNvSkNudEE2eGh30gF_QVVfeXFMUGZyODBzWXlCT25LYzdjdVRtQmhBcmdVRF93NTkzYVRCMGw3eTVLUEw0S0JvWkd5V2RjNW1TTXNHZmhkeWRlT0RPbFBfSGpmTDMzYzczUkthX1RmRHNzWENlcnB5SlphaVlTclQ3MW9fN1ZoOWpPdjNkNnlTWm5QNA?oc=5",
+        "title": "Drone Strike Kills 23 Civilians in Sudan’s West Kordofan: Rights Group",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-07T09:00:00.000Z",
         "cat": "cyber",
@@ -398,58 +440,8 @@
         "title": "Iranian missile or friendly fire? Mystery deepens over downed US F-16",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-06T00:25:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "KSLA",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZRFl2UElkdTRRelVROG04UnpCMDd3MVBlTHBYbVU3NjBNRUZkQUNhREQtUWJ0dkJEMEZoN3VEV1VtSDFjcjZxTWFfRF9ldThjOUMwNjdRSzZJbW9hUF94cEFxSmFhSC0ySE5tOUVRc2w?oc=5",
-        "title": "How to report a power outage to SWEPCO",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T21:17:43.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVRHcVhLWFJNQ1hHendDMW5uTzBzMm9lbllMQmhfWnhVdGZNTkNFUlVyMlNhZkhQTzFkTU9WeHJqdXNhRllBaUx3VjBPUDk2Q20wSExFM0xGLVRiMV81Y3RZdWlxUE5rTmVoVDI4TEdNRnVIV3lieFBxcUpRa3l5Q2w2SDY4QUJxNXFqbjk4T3VaRGF2bF95RWFaV0toaWtIRzREUWJSaXdIOGhKWVc1Z9IBtgFBVV95cUxQbHFHeTRkTjY3cXRMSUE3Q1ExT1RJR3lJV09wR19jaDJ3dngza2NSb1VEQ19xVE1FLWNpdVJnanRjMHFIQUY3RldMLVVhTDc5UHFObEdGQlpnc0VfOWJOb29XdzVvNU44Mk9mNEdCMVh5MFZucDlWM3k3Z1BmVERYbUJBT3NWdlM1V3AwYWg2WklTX1pTSGQ2SEoyZC1KRU8xb3JydUFud3NpaGNFMkNKUWNLSnhiZw?oc=5",
-        "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says - ABC News",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T19:15:44.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Technext24.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SRkhiTEhhc3UxUUJBR3YwaWZxYVNVLUl6SmIzN2JwVXhxekcxX0Q3b0hyZDZfZ19QdTYyTnM2djUyRzUwWHhmMmU3aExWR2VtdUJ1WmtDYkh2eEpBUjRSYk04M1d2Y1JsSEtfTEpWRVVGU293SVQ1SFR1TkQ?oc=5",
-        "title": "MTN restores voice and data services after hours-long fibre cut blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T15:52:39.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Homeland Security Today",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5",
-        "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T08:38:13.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWR6SWxnZk5VYWhkc0t2X0RmV1VIS3RPS1ZuTHN5c0tGcmoxcXBJR2t1N0tDS0dhQUNzcFZ3c1NmVVdqN0hFUmdHdGZmMGNlSFFMVG44WnBLbjl4RXlEbDlORGZQQ3Q0TjNkbVF2V3dSOGRHZ09XQ2dRWWNDMWpDd081Q0g2cUZjMFIzV0xTZF93bGhUN19zSFJB0gGfAUFVX3lxTE81RGtaZ1dyZ2t6U1dKc1NKZzg5dm5qNTI1S1h5cmNzNkpCaWVYbGFuZlRWNzM5UmZCSDhaSEhmZlc2Z1luRU4wd3NaRkNJNC1qalpuYXJrWlVCR2tYY3F5WUgxUHZBYjhWc1VvV3hWNjc3QXNfaHdPcVFBVnM4d05vUTJiNUV2SW1xRlA5SWoyRHJPQVltOUdnTlVodWVJYw?oc=5",
-        "title": "'Stretched to the limit': Heat wave prompts US electrical grid emergency - ABC News",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-07T09:06:12.754Z"
+    "updatedAt": "2026-12-07T23:25:16.893Z"
   }
 }
