@@ -4,6 +4,36 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-08T06:00:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-08T03:29:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CyberDefence24",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObW11Rm9PUGh2RW5SR0haNWp6ZV9tbkZoMjhtcUQzdG5ucll0WnN1NG9QQXR6NlZla1JvU0pYeXMtLVQySWo4bHNiOHBSTkFRY3FwZk1wc0FvMFh2dUx1RHNWVm1nMlNTOVp5Sjl4QTFPVElSaXRNVXI0OVhlOHo4TUpvUjEwdnFWYWZsajk5QnlHbWVlNzZJNHlTSG5LbjJ2ZklFeGdMWjN4djk5cDVLX2pGa2wtZ0piLWJhYmJRYVZUcGd5cWRMN0hTYk5TcFg0TDRaSTZoWHVvTFlVY3A3VXNidG8xdkJvbEdIa0pJMGp1QnBPd0tvbA?oc=5",
+        "title": "Robot paradował w bazie polskiej Marynarki Wojennej. Producent jego hardware’u jest na „czarnej liście” Pentagonu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-08T01:26:23.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQME4wYzRpQmhtMlRDdTd6U1BnRURsLTNhWUJ6d19LUFhOa2lmZEJoSTlCaHhZUnlCdGNtZmxSVWFSSnZfQV9SNF9nLXlaTmZ6LWJ0NU5pRGtlRmh5QTlVaDh2SEE1NjNFcERxVERGak9sTGpTZ1FyU3hTX21GVnFHOFFGenhxbkRfVThMNGN4OHhSZmlqaUFMN0x6aWd6Qng3cjBwNl9XbUZ5aTZkUGFuOXJqdTIwVkpzendpY2pnU0Zkdw?oc=5",
+        "title": "Stara Kornica. Nożownik, który zaatakował wójt przejdzie badania psychiatryczne | TVN Warszawa",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-07T15:25:07.000Z",
         "cat": "safety",
         "sev": 2,
@@ -38,14 +68,18 @@
         }
       },
       {
-        "at": "2026-12-07T12:52:00.000Z",
-        "cat": "weather",
+        "at": "2026-12-07T13:03:23.000Z",
+        "cat": "security",
         "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmpCdVo1TXluZ2NQSXp5a2lnYW5qelJBS2J2dnVtRlBuc0hCVlVzYWtud2d5eThEMXppdFROVzVGc283TnlLRnoycUtmbmZCZzFCMWVzMXR0WUFrSVFOY1pucHRFUENreGpmZ08wcUFYcHQ0RnNVT2g3UHNEcEloWXM0N19aSmU2akZOV3BFckhZTVk?oc=5",
+        "title": "Środowy przegląd mediów: Dron z Lipska i polski ślad",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
       },
       {
         "at": "2026-12-07T11:51:53.000Z",
@@ -200,47 +234,53 @@
         "title": "RCB alarmuje. \"Zagrożenie atakiem z powietrza\"",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-05T22:13:14.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1otSVRCbWtRc01TZHlPbVdBT2pJOXVfZUxraHNaUUtyWlhRZUlfcXdaVHc4MnIxdkZKQVUxdEJQMF9JZC1sSm5XWWFQYnVmRVpwNTlORDRYQVh2SjA2dGxHa1Y1R2NUZjBNdFFxX2xETUdGUkhSeVJFU2NBVWFya1kzdmtJVDFGWHppWjZBZHBPUzRHNjNvaHRBV2dyZ0l0aGEzUzdBdlIzZw?oc=5",
-        "title": "Kolejne alerty RCB. Rosja uderzyła tuż przy granicy",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-05T20:29:30.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUlMc0t2TEVPSWNMZ2RNT2h2U3BLdGFFQXBpM0x4WlM4WFpXcHJYY2E1Z1FBdUJQa3dOM2RMaEhad3ZwOE5IQmV1Sm9fU09aSGh4WU9BNDVxTmVFOUN4WmY3aENrbVBMUUpNdzFnMzQzSVAxdmN2QUdOT3VvQ205RWlfZ2duQW8?oc=5",
-        "title": "Alert RCB odwołany. Komunikat dowództwa",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-05T16:50:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQckdGTmZ3Mm5zODd1X3J2eG9TYzlIM3ZSOExFTXR0TlBNRFR0UlQxamdwcTl3QXBvVktPNlNpRTJpNVhJRm13WC1Tdi1TenpSS3hUVjJjMmRodC0waDNVcjkwQ1hlTmVZczU1emlYdER4YlpfcloyTm1HTEFaa2lyV0dVWFpjSzFDWXE2MjBGVWlPM0dSaVk0N1lFd3QwZXZDYy1QTEh6OEpqQmhoRVFGa09EU0dYeWVocDNzc2dpNDl1dzFFbmJOb2k5STh2RHM?oc=5",
-        "title": "\"Fronty Wojny\". Wojsko kupuje kontrowersyjny system. \"Oddajemy potężne decyzje w prywatne ręce\"",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-07T23:22:57.490Z"
+    "updatedAt": "2026-12-08T08:40:47.190Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-08T08:04:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVW1OdmpJaEUwV01pUW1EbXdZaU9PMFhRcUN6V3Nza3NMQnBxeC11dmZKWUNwM0RSR0VPdmNVcjNCT2ZHdjVXQ0JCcG5fd1R6aHBGcXFpUTV2cnNoRGVfTXRrUl9YQzQ5c3FHUmdlXzhmT2tYa0h6S3gyU3FmZFBNONIBlAFBVV95cUxNbnB1TDZxbkpQR3dSeVFmTWVNZjNGUHJSNGJYTFZtMnR1RVFkSXJ3M3QtMlh2N05IcmFNbFZUV216ZjdpUFg1MmZiNXZCd21SZHVXaVB6SlJNaFgxY3puVmtSZ3JiWmZoUmdMYkRCUkJsWUdGLXdMNXE1SHE2cDNkYUF5UmN3MEZ4dElucElyUFdPeEU2?oc=5",
+        "title": "Cyberattack on Korea Securities Depository exposes shareholder addresses",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-08T07:42:46.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY3A2REw3bDd5TkpfQ1ZzNzVaWlprQm5ScDc0UFZfQjlqalNkQm1Tc2Y3UHYzbGg1R0F1dTVNQTlJYndaeXllRFBRNlMxMXVENEZSZS1MTGI2NThRVGx2VUUzS2dqVFZPeGV6bkRLVTQ2TTEzTmlHbVoyWld2Mk1aTENid2JyZU5kOHVNdktjT250a0tyc0g2bFB1VDNDVm0xLWNGTC1WclEyVEZFMTJuZzl0azVSR1BuYUw5a0lmelJ4UWczRHhYQVJTMnBMQlptaXhjQXZn?oc=5",
+        "title": "Missile War Monitor: Russian glide bomb kills two in Izium and a gas worker dies in a strike on a Naftogaz site",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-08T07:13:38.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWEwRGlKTjJ6WF9yZkc2bkxYVldnSmN3UlZlZVBUYVBqUDZKN0ZNTWEtbGhYMEVfWmgwLXVQTHZ3cFYzQjVhRDJnRGNic3Npbl9pdXFVVGxDSW1ubDhaMmNYOGdPTE9hSkhMUEZiLWRkZVBfdGoyYnQwaTYtMkc3ODF3cjhEdUVzdG1OdTRkMlpMdUR6a0ZpNU16T0RCbk83TlNCUlh3Q21MR2RZelVxT2M2WVZZTzN6RVhiNFB2cHRDUQ?oc=5",
+        "title": "Russia attacked an energy facility in the Chernihiv region: 285,000 customers were left without power",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-08T02:28:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
+        "title": "Middle East latest: Iran's Foreign Minister to visit Iraq this week",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-07T22:22:07.000Z",
         "cat": "cyber",
@@ -268,16 +308,6 @@
         "source": "The Kyiv Independent",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5",
         "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-07T15:50:57.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
-        "title": "Middle East latest: Iran's Foreign Minister to visit Iraq this week",
         "official": false,
         "forYou": ""
       },
@@ -402,16 +432,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-06T07:30:18.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Kyiv Post",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vU1pJWXVfeF9vckdJVkxEdmpTcDkwLWNaMnB1Y0U1azhqQmVFeXNUZkxoOEhTR3lscERQdmpSSXhZbXpfQzVNUHE2TQ?oc=5",
-        "title": "Drones Strike Redkino Missile Fuel Chemical Plant in Russia’s Tver Region",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-06T05:13:05.000Z",
         "cat": "security",
         "sev": 2,
@@ -420,28 +440,8 @@
         "title": "Middle East latest: Iran's Araghchi hints at possible shift in nuclear doctrine",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-06T01:41:46.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "FBC News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnlwdkp3dFpUbjdlM1R0U3RXZ2JWUFVtSEl2eExiamxSRlNUbEZOYktyeWU3czZrYkJoMDRSbWRDQXBERnRZOGI2Z2FLclh1eGs5X09OazZVRVlDNy04aEZSZEo1b3FoRm5ka3pnTEdja0hUcEJKZWttWUVoeGZzeWFFdlJoNEdSa2g0WQ?oc=5",
-        "title": "Wailoa fault causes widespread Western power outage",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-06T00:41:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWFgtZXhFU0t6RldtNW5JT2JnZFl4c2J5WF9uVWhkeFVaOVVwQlZLT0JaN1BRN18tLWhvV2pOb2h3R3RxdC1PVk03QWFKTUlmcFRsaHRETlBYeGc0SHJSYVZFZGxVVlpPWjd3UGJleDFpY1pWTWVvcWtyQnZvQW9DSjdFTmRKeUZtQlNpR1hQMW4zMk1PekFGN00yU0ExZExpOXFQeG9RTk1VYmR4dFRmSjR30gHEAUFVX3lxTE5PZV8wYlUtMl9LM2xEYUYtcHROVUVRQTZyVE5RR091a2I2U2FiS21rZVRCaGZJeEhMY3d1QXdjcnZwc1cxTU1Ca3JyRUV6Y2xjM2NlQlFGbWxwaG5fTkc5d0NZR2VWMzVKbXJtbXE4U1VoTEp5QklLVUVCMEp6REo4RW5tVEFyQkpZcVEtbXBlMEE0OFVxUzliZVVyS0J1RDV2ZXM1YjEzLWRKNk1lTkJPUUtvV3lpZGdPME5oaTVDbTg1N3o?oc=5",
-        "title": "Iranian missile or friendly fire? Mystery deepens over downed US F-16",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-07T23:25:16.893Z"
+    "updatedAt": "2026-12-08T08:42:58.505Z"
   }
 }
