@@ -4,6 +4,72 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-09T20:43:09.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXJhQWZHZW5FaXlhbDVGNmhIUEt4eGNhZmh1MDllc3VFMWhpU2xLVy1Cbkh6ZDdsdUh6bjVKaXVnWm1aN1RQMWJyRm5tamtZTGZfUGhRMUc5X0hnQlUtOFpfMEZJbk0yLUJ4d0lFbjhSWVg1aVEtSTYtTG5OaVgxT1BLeUFGdXhKVExrcEhGVWRtOElVUTNJNHZ0VQ?oc=5",
+        "title": "Dron uderzył w centrum handlowe. Zełenski: to zbrodnia",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-09T20:34:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzNfakFzNDJ5dUlPWG9fQkpNVTlQYVR3SnlJM0x3VWo4MHI0cXJ2MEEyaHBtVktaTGFHZEhWd05mYzZJUjNRd1JLZ25hcEVMWWl0MzNqUWlFbm9iOGw4RjRnck5IRzBMSVRVZTVXMG9QODZpWk1pSXlLck5BNUFMc0dMcjBBdlhjdlNhSDhNNmFQZUlCLTBHLUt2SHZtQ0hHTG53eGlNU1lIYmJUUVNjT0VFang?oc=5",
+        "title": "Szczątki drona w Krynicy Morskiej. Wiceszef MON przekazał nowe ustalenia",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-09T20:10:57.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1ZDV1NMWDNVRWxzYVp5cFNPaFY1T01FQkU0TlNFQmVGSmY1ZWxIeWFTdDQ0X0VOdzMwUUxOUWJVVzNBQjNqNTZjazdHSzBKT2FNRnpRa3doWlBaQUtwRmNhNVRlcnRHNlVJNVJzTUFwdG0tMUJjcmNabWYta2hnbm1IcGdsVi1DYmdqREl4RlJ4LW9kMVo5UC1iSUdyNFM2SjB3YUcwZnJ1dFU?oc=5",
+        "title": "Dron z Krynicy Morskiej mógł być polski. \"Będą się zdarzały takie przypadki\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-09T18:10:08.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2JTS0Z6TFdqbjNIZ2VfbXF0UjQyWUJ6X2pJSEhvWjg1MlN1VkhwNWlYdFRLd0NSR1RBRFdFSnk5dWU5UVJxVWtLNHB5VDg5b245czdMSDZjYlotVFN3NTZKcmJvYnFtM3ZBUUMtNXc5TDB3THRWOEM0eS1meURHMW43dVR5aktZbDFvQkl3Vk5hMXJ1NjBxbHBKX2F5U0QzelJtNlhaaW4?oc=5",
+        "title": "Alert RCB po rosyjskim ataku na Ukrainę. Polska podniosła gotowość obrony",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-09T18:04:50.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdVpXNDRfX2x0RVpHeEthTUM5Vm1zM05nbWxST3hQNElEOEpieVBEeVlUaUZkc3RJQ3AwTm1kMXJ5ZC16dlJrVGFldVJlZHN3eFZoQ2tnaWFDRzZ4TGxsWVlsZ1ZaNkhYcXVwOU9ManZQWGtuYXcwYXNFYU5NYlFyeHVJLTZFNkJwOFVLZmJfb1k0S0xQdkZidkNGaXI5cnAtWVRGSTcwNlVZamwtbzVN?oc=5",
+        "title": "TK opublikował listę 100 najstarszych spraw. Wyznaczono nowe składy orzekające",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-09T04:53:09.000Z",
         "cat": "security",
         "sev": 2,
@@ -12,20 +78,6 @@
         "title": "W nocy zza oceanu napłynęły złe wieści dla Polski. Z ważnej ustawy zniknęły korzystne dla nas zapisy",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-09T00:26:54.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXFHVDZaWHV1NGwxd0NmSHA1RzRVTUxnZENHaEREMWRjMWF0OWtEcTBBX19GaGM5a21hNDJLU2tkOXRWYnJaZk9IR1FJODY0aHFrRHhPTHlFQmstX2V1enBtMTdDSFh3VHB2clVXRGgyV1BUM21adFFWWTV3MEQ5ZUhBeUtaODdZVkpQRVlZQmVhWDd5Mjc5MUNXS0xiZTVzYTNVQ01R?oc=5",
-        "title": "Alert RCB. Gotowość Systemu Obrony Powietrznej RP",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       },
       {
         "at": "2026-12-08T23:45:31.000Z",
@@ -64,6 +116,16 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
+      },
+      {
+        "at": "2026-12-08T17:05:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-08T17:05:00.000Z",
@@ -168,78 +230,40 @@
         "title": "Stara Kornica. Nożownik, który zaatakował wójt przejdzie badania psychiatryczne | TVN Warszawa",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-07T15:25:07.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUjdXUllacFZCQjBLUW1YejJPd2ROcldhS3FtNHlmUlkxZXFsSUVIc1J5TXlfOG9OcEJTVlNjei1oWnItTmlYeHBmMHFoOXROMGVpVElwaHZHYW9VS2l1TVJ4QjdDaV90WUpiYTlFVlhTQVc0TFk2dF9fY0pRWG4xcC1jQV9BczVvRmxTS3FQMGk2UVFRRWJiaFVCR3c?oc=5",
-        "title": "Słoiki z kwasem w szpitalu, ewakuowano 50 osób",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-07T14:46:59.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYTlObVQ3STMxN2JMQ1AxVmNKdzM4MXB2UWxpNnFHRkREakVkNlMxVzFXdkxJVnFSUGpfMURJRndjdXNfdXk4Ym5Kell3NlVubk5DUTNXQlc4R0hDWWhKVjFxV3V0eEpPUnpjcmYtclgwajJoemxRSWQtNFQ1STVZdHdMRjltazk0V1hNSy02bC1jX0hHY1NTb1d4R0FIQXNsdHBJ?oc=5",
-        "title": "Alerty RCB trafią do mObywatela. Sprawdzisz zagrożenia w całej Polsce",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-07T13:07:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXo4OC1CUlA0R1h0X2dZN2tNS3I4c3VoOFFwX2lTWHNESjZZUTF6dlZMN3NaYjZyR2hwTGEwR01EZkV6dmNBeVBMQkZqREVoV0YwVTVhMWtLMGxnRTJsMmVEWEg3ckpVOGVaUlhWVmdDeU1Vc1pjSUhyZzdhMmgwdUs4aHBDaGhVRjJLck96SGVOc2daWkxwcDJTQXpSMzhHMDJoWHNXY3dRMFRySjdN?oc=5",
-        "title": "Groził zamachem w szkole i zabójstwem innego ucznia. 18-latek aresztowany",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-07T13:03:23.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmpCdVo1TXluZ2NQSXp5a2lnYW5qelJBS2J2dnVtRlBuc0hCVlVzYWtud2d5eThEMXppdFROVzVGc283TnlLRnoycUtmbmZCZzFCMWVzMXR0WUFrSVFOY1pucHRFUENreGpmZ08wcUFYcHQ0RnNVT2g3UHNEcEloWXM0N19aSmU2akZOV3BFckhZTVk?oc=5",
-        "title": "Środowy przegląd mediów: Dron z Lipska i polski ślad",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-07T11:51:53.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0lTWWlDc050Q0dIZi1LaENDTzJtUFpQUHRua2k2YlVNVENYdjBjcVMzRThYa09hYUl4TDhNZmtrT2ZtazlWV0JRbEtuS2xkQjh4blJYTEZIRXBmLUViZVllZkhZVDFvNTVFdXlsN21DOUZZV01rM0FkZUJsR0xuQTFGaWtkU2VOOVNRX1FaenJRNFZuaXJmZExMclU5dTNRdXVsdFVScldWd18xaDJhT1FaR25ITTRJWU9YdGE1dklJbTBQ?oc=5",
-        "title": "Coraz więcej zakażeń WZW typu A w Polsce. Ekspert ostrzega przed \"chorobą brudnych rąk\"",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-09T06:14:42.381Z"
+    "updatedAt": "2026-12-09T21:49:59.632Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-09T05:44:16.000Z",
+        "at": "2026-12-09T20:11:33.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "STLPR",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEdIMllHeFFINWhudVREcUZnN1F6Um1sa1JxWVU2QmY2UHRHdUZDSFJnUWRDclFDNjJSTjU5TWVzaW5EYVM0dHpMS3dvZjV3QVpmOGRHcGNxcFd6amF6Y1VEb0txQmZZQWxxWTE5WHlfRWN0OVFnVTFfUnRDOXM0OHd0UFRzN3lfNDh0VjU4Z1V5Z09aTXhQcy0zOEJzUnk5QTB3UVBwQU51cVBfWV9GUmVVUWRobjlpQURsdlZxWWVYQ1VTOEI5TjZzT0Jhb1RkTlE?oc=5",
+        "title": "Missouri regulators grill Ameren officials over Thanksgiving power outage ‘failure’",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-09T20:09:55.000Z",
         "cat": "security",
         "sev": 2,
         "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
-        "title": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
+        "title": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-09T17:34:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WRDW",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGxnN1FqelpvdDV3c29UZzI1Vjl6c2NmbXVKUkNfUjhUZS1KWFBmdXBET1VtUTh2ZXN3TWNqd0dKc2FlRTVHMlM5bWFEZFFBa1B1a1JjQ0VuLUdUVTR3ZHZDYWlGdkVEN2Q5LWhLeUh4VkxuZFVoZ1ZGWkxWbklxWVNGOUwtaVNNU1cwaWJVaTdnWFNGNUlBUTFB?oc=5",
+        "title": "Delta hit with 2nd lawsuit in days, this one focusing on cyberattack",
         "official": false,
         "forYou": ""
       },
@@ -412,28 +436,8 @@
         "title": "Drapatyi reveals two asymmetric operations against Russia’s missile and drone threat",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-06T18:33:16.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Informat.ro",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXNqT19JS0laRmNHcmp1OXBVeV9JQ3d5UWJrTnppQUhKRlM3MnRqdTY3QkJ6RVlRNzRJbU1ISmdKNDFsVG5HaU9ncVBval9nTzVXLXE4VGMySnJITE1CdTkzeS15M0VQUERTTnlGcGNYZTJGbjM0cGtNRF9aWXNCNThuSnA4UmQ2U09OMjZLNzRjcGg0cENMa2haX19zcldOOTRxbFNmemZDQQ?oc=5",
-        "title": "Zelensky warns that Russia could cause a nationwide blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-06T17:30:42.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The 420.in",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa09tU1BuRHEtWDhaN3ZVbWlQUEIxbVFmV1pucmZwR2FqZDV3bFEzZm5sbUZNTXA2ekpyeVlLNDJWVWZpNFJHWUpHX1R4SngydkhoX1RueVZNMmdUcEM2blU2MU5hVzNYYkpKdGdNWjJOY2JGRUdxV2RjUWhtUmxrT2tFUTJaSnlYOWpQbC1STVc0V3ZWdEtXcldtdi1NQzhnZHdJM1pKbGZrQQ?oc=5",
-        "title": "South Africa Declares Force Majeure After Cyberattack Disrupts Five Container Terminals",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-09T06:16:06.238Z"
+    "updatedAt": "2026-12-09T21:52:12.770Z"
   }
 }
