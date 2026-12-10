@@ -4,6 +4,78 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-10T08:38:10.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3VnTkNWb3dtVTllOEZaTkRhdWxtLWFKeEhuMlhhY2prd3NIWUVWTXBoU1k4emx4OWQyenE5RTJsT0hlaGZzb3c2ZDV5d3U4VlJfN1pNUUpWYU84VnhqZEhLTzJiZ1JXZm93eVZuT1NwWmo1UndLMS1xOHNfc2xlTUJ5a3VhSG1VSHdhckNsUTctT3lYbG1yVmF0a3JUUWxMS2lKZy1TdHZHV2xpLTItUmxPWGdZQlk?oc=5",
+        "title": "Analityków zaskoczył alert RCB. Wojsko tłumaczy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-10T08:20:49.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjA5T2tBdTU4REFGNEk5aURuMHVodlkxZlV5YndwcVllcEE0Qk1Ba0lFQThPTV9aNHZoNDZLMTdqV1BWekZ0Ul80dDNJVVRXaXVYdG1HUlU0TlVEU1F5d0ZxdTV1NUVtN1Z4ODZ0NTZGMHlwREdnZTd5N0FKOUoyUFhpMkFmak9xN3dmTWV0UkJBVllWTS1najNNUkl5WDlyenRFVUNmaEVMMFZI?oc=5",
+        "title": "Syreny zawyją dziś w całym województwie. Mieszkańcy otrzymali alert RCB",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-10T06:54:28.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdmc4VENjc3dqbFlfekFaUWk1SWpRNjNNNjN4MzFsY1BENWVZREtDRTdGVHpPcmdPZ0JXdkU3d0xEYWZPV1B1Y1E0dENrRU5oWTNHUHdqLTZ2RnVjUEE3a0dsMzNNWjdrbU1BTVRIa1JBci0ySUs0SHpXaGlDYVZKMGRCcVBKRktLRzVjc2RBbkxhVUoyZkdoNDN5RXAxQjB4cUNISDFWT016b0JBTVo4LTRkV0pEdktZTjVFWXJLZ1M4dmZHbTdwV053RW8zcjJBamdLNUpn?oc=5",
+        "title": "Warszawa. Zaatakował nożem mężczyznę siedzącego z rodziną w samochodzie. Znał jego żonę | TVN Warszawa",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T05:57:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUll1VXdjMkFVSl9hN2c5SklFYWVGT2FndGFCTU01NXNmNlNNQVYxU1M4MXRWQkUzQ2NoMXdSMXpXa0dWZ21NdDdRTUdINVI5enFqb25CTU9TMk9yZE9rTmYtYXprbF9pcVVmMzhyYnVGUHBUbVliZjVja3JYaEFlYTNWN0VEb0ZuLUVZenVTcTJvdWloUmQtY1dNYlNrXzh2V2E4UHhMQi1UeU81UnJpU1Atd1VJUQ?oc=5",
+        "title": "To nie był niezidentyfikowany obiekt. Żandarmeria wyjaśnia sprawę znaleziska w Krynicy Morskiej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T05:26:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-10T05:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHVpZ3BLNW9wMlhhM3ZEb1RacTRENDhPUFpDc3BST1FRU2I4NlcxWVBuNjdLS25EeDhVUmFIdlNRUzg5WkVSd1pINWFOR0gzRl9mWnZZQW9VRkNqWTVLeE5rTWpMNG9YYmxORzVWdklTeVg0ODNpTTk0dUgySU9RaHFFQkRfSmJyaURfeG5RVE80QlRxTDZEbW04bmUtdTFzWExr?oc=5",
+        "title": "Astronauci. Własny statek, własna rakieta, własna stacja kosmiczna, własna załoga. Wielki plan Europy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-09T20:43:09.000Z",
         "cat": "security",
         "sev": 2,
@@ -166,77 +238,63 @@
         "title": "Zaatakowali na ulicy mężczyznę. Mieli przy sobie dwa noże. Wcześniej okradli sklep",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-08T13:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-71412/",
-        "title": "Podatność w oprogramowaniu Natec Octopus 2",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-08T12:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-141248/",
-        "title": "Podatności w oprogramowaniu routera SDMC NME5410_MESH",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-08T11:23:43.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm9aTEo2UnhsemVjMnNTYnJRYkhhOWE2NHotWTdhRGkzOFdCUVByeTBjWmI1V2EtbGRrZjE3R1ZpY1VzRzZzb25nTnFaUmQxOUdRWmhQb3dkckh2Q0RPVkhTUXBndzhUNkI1SlZSdDVEc2tFMmhqRnJZUk9LQU4zMklyeWdLVk4xZGpvN3NIYjNaU2ZMTmR6ekJhVlpiTFYzemtGMHNRSjdLOXBB?oc=5",
-        "title": "14 mln Polaków z nową funkcją. Alert RCB w mObywatelu już dostępny",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-08T09:30:27.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1RvVEliVWM5blBQb1BXUkM1cUZfV0ItSHBkVEJZUzVuTC1kdjJtZmx0bXRwM0N4clg2VVBmQ3cxY3hlUERpNmtNOXFISTYwMVRSbklaRGZCd04yY0lWWXdCRl9YN2RWR3pEX2NBTWczaFZIOGFDY0FHRU40QlJHeTBFV0d6VWpHWGhFSnE4Z1NMdEpoenJkVHNjSmI4YTR1ajNFazJzSjUxLTVLWXZVcHhnSQ?oc=5",
-        "title": "26-latek zmarł po zjedzeniu pestek moreli. GIS: zatrucie następuje błyskawicznie",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-08T06:00:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-08T01:26:23.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQME4wYzRpQmhtMlRDdTd6U1BnRURsLTNhWUJ6d19LUFhOa2lmZEJoSTlCaHhZUnlCdGNtZmxSVWFSSnZfQV9SNF9nLXlaTmZ6LWJ0NU5pRGtlRmh5QTlVaDh2SEE1NjNFcERxVERGak9sTGpTZ1FyU3hTX21GVnFHOFFGenhxbkRfVThMNGN4OHhSZmlqaUFMN0x6aWd6Qng3cjBwNl9XbUZ5aTZkUGFuOXJqdTIwVkpzendpY2pnU0Zkdw?oc=5",
-        "title": "Stara Kornica. Nożownik, który zaatakował wójt przejdzie badania psychiatryczne | TVN Warszawa",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-09T21:49:59.632Z"
+    "updatedAt": "2026-12-10T10:02:33.057Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-10T09:44:14.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
+        "title": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T09:22:29.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Defense Post",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXYyamlqaFJ4blFWdDh5YXF6VlozRFFZUmJoOGdXdjA2NVZ0MEdkQXBfMDRQVXg1cWhZYklfNzlTWmR0blB2TkJlOUN4TXAtU05XcGNlM0lSdEhRNVEyQnE0WlVsY3R4SV9ra3ZtbDdHTjRPSWdobmswVlhSWXJFUTBsS2pnQQ?oc=5",
+        "title": "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T09:22:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The Straits Times",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlcxY0M1YXgtMHVWOVRvclUyRGxxeXJocnBPSGNiUFV6b1lTWG9oVjhOM2VFVEliTDh2OEJLWDJQVC1wT1ZYNW5HaHEySzB6X2VDMUNtVU1DQ3pUQXNrZDdwcE5ieGk1SUZCZlJRZXNPemdOMmxBMTdwd2ZSMTk2T3NfTkI5ZXpuOHJuS2RBUVpNQWQwM2FwRUUwUXB4eG9jU3VacFdrVUIybW5ZdFhWVmQxQmNnS1E5VUNONw?oc=5",
+        "title": "Changi Airport Group probing cyberattack; passport info of 1.7m passengers exposed",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T08:55:47.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Defense Post",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zWWpUdlNiX19EYVZaczJscEFFQk1uc2lBc0YzY25sdlNLLURiZnhPcDNRcndzUXNERTBLX3c5MG9ObzJGQ1VvS185YWt5bXBScjZwX0ZIeG1oU0RYc1NPeEJiUzNWMW5oTERoZlNfalZ6cTd0U2JMSHVB?oc=5",
+        "title": "Colombian Airstrike Kills Up to 12 Clan del Golfo Members, Governor Says",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-10T04:54:37.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "جريدة القدس",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3pUMUVmbmxoTU9YWWVOTmhSb09DWTBCc2RoV2VoblhmQ1prc0o2Q2hud21URDhxZU9wM1RDb3I0eDc2R2RxYUFvZDh3aU5ib0ZKUW8zX2p0WnRENFlieE5OWmxTYU12b29jN1BZV1Z0U29ROWJZaVNfNHNGTDgtS3d4ZDRHVDBwTVQ5UTU3T0dXRS13U1VqR2dMa1lVVVZHbHc?oc=5",
+        "title": "Escalation of military clashes in Taiz and a complete blackout of telecommunications and internet services",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-09T20:11:33.000Z",
         "cat": "energy",
@@ -248,32 +306,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-09T20:09:55.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
-        "title": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-09T17:34:00.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "WRDW",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGxnN1FqelpvdDV3c29UZzI1Vjl6c2NmbXVKUkNfUjhUZS1KWFBmdXBET1VtUTh2ZXN3TWNqd0dKc2FlRTVHMlM5bWFEZFFBa1B1a1JjQ0VuLUdUVTR3ZHZDYWlGdkVEN2Q5LWhLeUh4VkxuZFVoZ1ZGWkxWbklxWVNGOUwtaVNNU1cwaWJVaTdnWFNGNUlBUTFB?oc=5",
         "title": "Delta hit with 2nd lawsuit in days, this one focusing on cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-09T05:40:05.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UA.NEWS",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUp3andfNXktWkpDdExXM0YwSmZRd1lLbEtETWsyOHVqUHJQSGhvazM5X2R0b3Bqck9yajM5X0ZWUF84ajVMdW9peWs0Yk9BVTdZUmZtWEVNaTFDOXA5ZjhTWi0taV92b2c5Mm9rTVQtOG05STE1al85X21NbHVYUHB2NENJMWhxdW5PYUJZWlBJUzRVZFE?oc=5",
-        "title": "Russia launched a missile strike on Zaporizhzhia, injuring seven people",
         "official": false,
         "forYou": ""
       },
@@ -406,38 +444,8 @@
         "title": "France expects Russia to intensify attacks on Ukraine's civilians, hybrid warfare",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-07T08:04:34.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakF5SDJhMkpCQ3MyUlA0TU9lRnVPYzlneEwtYm1IX001ZE14ellDd0pOcW50UEtXNFNMak9ObERNUHpvU3BJaVI4eDh0bjlyRWZoZDBQdTNlQy12WUNCMTZra1hZVmltbDB3eGhxNFNxQ2N5TEdUWFFnUFRqVWRfdjhWSUc1aTlULUFoQ25yWF9fQ08tMVE?oc=5",
-        "title": "Middle East latest: US says F-16 fighter jet hit 'by friendly fire' in Strait of Hormuz",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-07T06:00:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The i Paper",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWt1bXF4dXROX1llcHM1RkVXNjkxQVNKVXNCYjFTRXFhU3F0TjgtdlVVV1ZXSkVEZEF5RUNkWHJwSENlQ2xkeEFsa1Z1dk14V1VoaWRMcnlheDdYSHpuLVFRVzBXeVRqQThkUnEyWldFTzFhel9KM2o0ZDFzUlFrTloxcEk?oc=5",
-        "title": "Why the risk of winter blackouts is rising – 11 ways to prepare",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-06T21:40:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT2VMVzFRUlk5a19ZbXRxbTlsc0R6T2JBTFhJemhEZ1IyQ3lyX2VJQVFQY09YNlc4YVpmNGlWanhGNlQtd3dWMjY4ZkhNVnEyWEF6bEdXbmVzMWg4NlRTVlRYYU54ZGxHcEdSNVV6TXZ5dW1KaTlyNTBwZDdhOHZlWXo1SkFsNFRjMC1hMG9iSEJEcFQ3UDBrT3N3VjdzWGhNT2lBMUlnU2MzcUFYNE1GV3pOLUZSXzVCTTdIMWhRb2VDR3o2RHB6S3l5clRMUVBuTy1NTllJNNIB0wFBVV95cUxNRndMUUJydVRBV3ZhelB4X0dxOWtpaGY1YzJPa0lXV29NaUZYdlZjYXR0ZXZCc29ZUnZTUVptQnZPWVhWNjIzX2JkdzdSZUNQR1BmQm1vcVhQRGdtXy1WeFJPdmp5cVRjRzNucXQzRDRoZjU3cVBxUkRrNXdSVXlRcWhBZmtQZUlidXVYWXp0TVRUY2hvd2ZtVEVFd1FFYU9qYXdWN2pTMXJyazlrYThza1RvZ2VwYW04R2w4QUlSWk5pQ21UdUVQazFpbWZ3Vy1YMkNV?oc=5",
-        "title": "Drapatyi reveals two asymmetric operations against Russia’s missile and drone threat",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-09T21:52:12.770Z"
+    "updatedAt": "2026-12-10T10:04:38.918Z"
   }
 }
