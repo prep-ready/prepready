@@ -1,16 +1,16 @@
 {
   "fx": {
     "eur": {
-      "value": 4.4513,
-      "date": "2026-12-09",
-      "prev": 4.4382,
-      "week": 4.4732
+      "value": 4.4515,
+      "date": "2026-12-10",
+      "prev": 4.4513,
+      "week": 4.4522
     },
     "usd": {
-      "value": 4.0958,
-      "date": "2026-12-09",
-      "prev": 4.0913,
-      "week": 4.1031
+      "value": 4.0965,
+      "date": "2026-12-10",
+      "prev": 4.0958,
+      "week": 4.0779
     },
     "source": "NBP"
   },
@@ -73,5 +73,5 @@
     ],
     "source": "Komisja Europejska, Weekly Oil Bulletin (ceny z podatkami, przeliczone kursem NBP)"
   },
-  "updatedAt": "2026-12-10T10:04:40.871Z"
+  "updatedAt": "2026-12-11T03:59:33.676Z"
 }
