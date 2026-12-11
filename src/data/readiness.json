@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-11T03:57:35.073Z",
-    "score": 44,
-    "delta7": -5,
+    "updatedAt": "2026-12-11T21:32:18.059Z",
+    "score": 45,
+    "delta7": -4,
     "ago30": 21,
     "history": [
       21,
@@ -36,14 +36,14 @@
       38,
       39,
       38,
-      44
+      45
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 57,
+        "value": 56,
         "sources": "GDELT · Google News",
         "trend": [
           63,
@@ -53,7 +53,7 @@
           28,
           47,
           45,
-          57
+          56
         ],
         "mode": "auto",
         "raw": [
@@ -86,7 +86,7 @@
           78,
           63,
           61,
-          80
+          79
         ],
         "stale": false
       },
@@ -132,7 +132,7 @@
         "id": "weather",
         "name": "Pogoda i żywioły",
         "weight": 15,
-        "value": 35,
+        "value": 34,
         "sources": "IMGW · GDACS",
         "trend": [
           34,
@@ -142,7 +142,7 @@
           34,
           34,
           30,
-          35
+          34
         ],
         "mode": "auto",
         "raw": [],
@@ -152,7 +152,7 @@
         "id": "health",
         "name": "Zdrowie publiczne",
         "weight": 10,
-        "value": 27,
+        "value": 42,
         "sources": "ECDC",
         "trend": [
           27,
@@ -162,7 +162,7 @@
           12,
           12,
           12,
-          27
+          42
         ],
         "mode": "auto",
         "raw": [],
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 68,
+        "value": 67,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           89,
@@ -182,7 +182,7 @@
           95,
           65,
           67,
-          68
+          67
         ],
         "mode": "auto",
         "raw": [
@@ -215,7 +215,7 @@
           51,
           60,
           63,
-          64
+          63
         ],
         "stale": false
       }
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-11T03:59:32.661Z",
-    "score": 36,
-    "delta7": 12,
+    "updatedAt": "2026-12-11T21:33:51.775Z",
+    "score": 38,
+    "delta7": 14,
     "ago30": 23,
     "history": [
       23,
@@ -289,7 +289,7 @@
       33,
       44,
       41,
-      36
+      38
     ],
     "components": [
       {
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 46,
+        "value": 37,
         "sources": "Google News",
         "trend": [
           31,
@@ -375,7 +375,7 @@
           43,
           49,
           48,
-          46
+          37
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           44,
           52,
           53,
-          52
+          42
         ],
         "stale": false
       },
@@ -456,7 +456,7 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 53,
+        "value": 74,
         "sources": "GDELT · Google News",
         "trend": [
           14,
@@ -466,7 +466,7 @@
           5,
           55,
           63,
-          53
+          74
         ],
         "mode": "auto",
         "raw": [
@@ -499,7 +499,7 @@
           60,
           62,
           55,
-          44
+          72
         ],
         "stale": false
       }
