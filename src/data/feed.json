@@ -18,6 +18,64 @@
         }
       },
       {
+        "at": "2026-12-12T11:09:54.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDJnRjlfdFJ6ZTlWWHdmaTF0d0kyUHVGSE44WHhqZVQyZHdhbmtWMXIwTVhINjllRkRCb3NldUN5V3JXR3A0dlFGNHlyZm1uX0Z1UzZwRnNIOGRrd3RBZW0zQl9Qdm4yVjhmbkZQT3E5UExraG9sWlh1aDJJUjZSdllzYWw3Sy1lUTVQY2IwbzNRV2trbVJjSmN3OGpxYW41?oc=5",
+        "title": "Bielsko-Biała. Tragiczny pożar o poranku i ewakuacja z kamienicy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-12T09:49:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU01JMGhkUEttVi1JMnZXOURXNGdHZ1BPckRnOTAxbTdQMzl2QlNnNzJLbHZma21Vck8yQm9wbnR6cHQ3bW9HWi12NXBxVUVMS01Ncm9EaG1OeUhqZE85Tk1Cc0MwbmF5aXdrV1d5ZVkta0JwNGZYczcydm40c1BveXJPaHpHM291SGc?oc=5",
+        "title": "Rosyjskie ataki w Ukrainie. Komunikat polskiego wojska",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T09:40:26.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd0oxNlBnWTRfQ0c2WElmd3R0WW9kaDhuOU9US2NlcDVuVGFyY0xTbFhQTWR6dm9Ma2UwS2RjbmZNbWZUWVBiOHlUNmhvMjk0ZWNyUEdXT3hpVHlnMHItaTR6QVVERUxNelZYZGNNQkppbU14SElMcC0wRkJUd29Qc2ctT2ZUbjJmc1h1a0lRdFhNRVVkT1dQWjRWTVpEMVU?oc=5",
+        "title": "Polska poderwała myśliwce. Wojsko reaguje na działania Rosjan",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-12T06:54:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZGlCMGJvSEstcVJzOTRFeEFELXYzSk9jaGdRVXBESE04WC12bGdEWmM0VXY2N1VUWHJZZ2xTUUQ1b1N3QWRHeVlWbGhyZUNnQ00yRW5wb0hxTGw4S3Fla1E5NE0zNG5YOXlHQVpBZEFvdUY1eTdwNUR6dS1XdDFBWnNQcGJtS1FLSkxoNHJUR1lydkdUbkpBWGxWZm92V0RNNkhmTnhmdy1ZZ1dFM1hYdGo4bjE?oc=5",
+        "title": "Stan wyjątkowy pod Belgradem. Eksplozje w zakładach zbrojeniowych",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T06:24:04.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXFCSG13Ull4WHBFRWUxcE95VzJrVjhzRHpGSHlqSXZ2Z3VTeVZ4bkw2MjlSLXNEN0gxQ1RHZHZFOHN0b2IyUFRLYzRYaG5wemRVV0VGa0MtcXV1X3JSM2sxME9lTUFwLTZzLXR1WlRrd2tIN0xZeEtTeEMzUVdMMWZlcTFEU2htTWNTUkhnMmdzNThUdXpvS1BEaUI3MzRkYWg0eVVud3JQYkJTWnEtbWE4NA?oc=5",
+        "title": "Strzały w Krakowie. Policja obezwładniła mężczyznę",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-11T18:23:02.000Z",
         "cat": "security",
         "sev": 2,
@@ -32,16 +90,6 @@
         }
       },
       {
-        "at": "2026-12-11T14:51:25.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXFCSG13Ull4WHBFRWUxcE95VzJrVjhzRHpGSHlqSXZ2Z3VTeVZ4bkw2MjlSLXNEN0gxQ1RHZHZFOHN0b2IyUFRLYzRYaG5wemRVV0VGa0MtcXV1X3JSM2sxME9lTUFwLTZzLXR1WlRrd2tIN0xZeEtTeEMzUVdMMWZlcTFEU2htTWNTUkhnMmdzNThUdXpvS1BEaUI3MzRkYWg0eVVud3JQYkJTWnEtbWE4NA?oc=5",
-        "title": "Strzały w Krakowie. Policja obezwładniła mężczyznę",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-11T13:34:25.000Z",
         "cat": "safety",
         "sev": 3,
@@ -50,6 +98,16 @@
         "title": "Warszawa. Zaatakował nożem mężczyznę siedzącego z rodziną w samochodzie. Znał jego żonę | TVN Warszawa",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-11T13:19:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-11T12:11:56.000Z",
@@ -80,16 +138,6 @@
         "title": "Podatności w oprogramowaniu CAPEv2",
         "official": true,
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-11T09:56:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-11T01:16:29.000Z",
@@ -200,61 +248,63 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-10T08:20:49.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjA5T2tBdTU4REFGNEk5aURuMHVodlkxZlV5YndwcVllcEE0Qk1Ba0lFQThPTV9aNHZoNDZLMTdqV1BWekZ0Ul80dDNJVVRXaXVYdG1HUlU0TlVEU1F5d0ZxdTV1NUVtN1Z4ODZ0NTZGMHlwREdnZTd5N0FKOUoyUFhpMkFmak9xN3dmTWV0UkJBVllWTS1najNNUkl5WDlyenRFVUNmaEVMMFZI?oc=5",
-        "title": "Syreny zawyją dziś w całym województwie. Mieszkańcy otrzymali alert RCB",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-10T05:57:13.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUll1VXdjMkFVSl9hN2c5SklFYWVGT2FndGFCTU01NXNmNlNNQVYxU1M4MXRWQkUzQ2NoMXdSMXpXa0dWZ21NdDdRTUdINVI5enFqb25CTU9TMk9yZE9rTmYtYXprbF9pcVVmMzhyYnVGUHBUbVliZjVja3JYaEFlYTNWN0VEb0ZuLUVZenVTcTJvdWloUmQtY1dNYlNrXzh2V2E4UHhMQi1UeU81UnJpU1Atd1VJUQ?oc=5",
-        "title": "To nie był niezidentyfikowany obiekt. Żandarmeria wyjaśnia sprawę znaleziska w Krynicy Morskiej",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T05:26:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-10T05:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wyborcza.pl",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHVpZ3BLNW9wMlhhM3ZEb1RacTRENDhPUFpDc3BST1FRU2I4NlcxWVBuNjdLS25EeDhVUmFIdlNRUzg5WkVSd1pINWFOR0gzRl9mWnZZQW9VRkNqWTVLeE5rTWpMNG9YYmxORzVWdklTeVg0ODNpTTk0dUgySU9RaHFFQkRfSmJyaURfeG5RVE80QlRxTDZEbW04bmUtdTFzWExr?oc=5",
-        "title": "Astronauci. Własny statek, własna rakieta, własna stacja kosmiczna, własna załoga. Wielki plan Europy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-11T21:32:18.062Z"
+    "updatedAt": "2026-12-12T11:34:19.031Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-12T10:19:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmJ2S0hHM2FwSnBvb3RCOFpPWi1uTjFIdWh3MEZfVEhBaVpnTVhFYVBYakt0ejJ3Y2VESE1aT2c1QTNvcV9FN245emFzN1g3dkUxb1BCSm5rVGdUc2dUemROTGhnY1duWXdOMWZaaFpoNEVmWDM2SllaTmZ0RnpnLTJpSGw2OXB5eGd2VC13?oc=5",
+        "title": "Former Neso Adviser Puts UK Winter Blackout Risk at Up to 10%",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T07:43:09.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Oil prices plunge more than 6% to lowest levels since August",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T04:00:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZXloMUVUdzl4dDJadF9Pd0w3LVJoVE1XSXpLVG4tM2N4eThzV1V1Q1RDclQ0Q0VpSXNteDBOMHh6U3BoeGoyTzN4aFV1SU8wTzZHbmJxeF91YmVRVXdj0gFcQVVfeXFMTkFJU251ZUhRZzhLSXFPZmM4d2p1NHFLM3BSZ2VqeEdrWVlQZWhtaDZhRHcwS2k0WnpDWkNNSUR1d2NjdlNSTXZHV2xvMnY1UjFrRDA2RlIzc1RCSDk?oc=5",
+        "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-11T22:38:06.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXk2YUdlZ0E5eUhac2RQNzhyMFZCNXJVaU9hRHNZQkJ3b3ZrVXlGdlJnME50YmtXTUhwbDVTOFkzS0FTV3M5c0YwbFpfX3BnY0VqWF9yS09kSi05SnlMalFZZEs5anMwaVBsLVVJZjcxbzN4VTRnSUpVYWRwTHllNXdNd01kZG1hdUZONFJpRUlxZTBSMlNrQnRzSDNQSGRvczd5X2FHNFZ5aDFBTkxqMHpOLVFiTVZMU2d6YnJmcWQ1SHJJ?oc=5",
+        "title": "Strike on Bolkhov plant: electronics for Iskander missiles",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-11T22:21:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-11T20:58:56.000Z",
         "cat": "cyber",
@@ -272,16 +322,6 @@
         "source": "WSMV",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQTltQ2xBVXB2dFltOTVHMDdSbUdxcWVEUGMwa3hPc1NTbnp1YWFhNTlVdmVvTEFkeEMtRkxzaUJSV0lUMGZoMVJwV3hrcWRKYXRBVks1M1hoOG1RNFNVa1JlWVM3Qll0UFBUby1WUUs5TDcwcFJPNXItbzlXYUxaQkdPRmlMbVNMR2JhY1lCamFySGhYVjM2U3E3NVo5TEhGajh3VTZWUWR6dERWZHUwektLdkZtWXN6UUx5NTVzOFU4bDhibVpNTkVIdEs5NkXSAc8BQVVfeXFMUEE5bUNsQVVwdnRZbTk1RzA3Um1HcXFlRFBjMGt4T3NTU256dWFhYTU5VXZlb0xBZHhDLUZMc2lCUldJVDBmaDFScFd4a3FkSmF0QVZLNTNYaDhtUTRTVWtSZVlTN0JZdFBQVG8tVlFLOUw3MHBSTzVyLW85V2FMWkJHT0ZpTG1TTEdiYWNZQmphckhoWFYzNlNxNzVaOUxIRmo4d1U2VlFkenREVmR1MHpLS3ZGbVlzelFMeTU1czhVOGw4Ym1aTU5FSHRLOTZF?oc=5",
         "title": "What to know about the Principal Financial Group outage barring customers from their 401(k) accounts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-11T18:35:30.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ABC7 Bay Area",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2t3dHF2dXUzc2xMbGM3QjYxbG1EQXdxN3NaRW5pYUppSHhYU0I4RjY1eGtZM3lQRGJTaDQ1MkVlQ1ZIRE1TajJOVi1qRmtSdld5VmZOcjNsNGxuOEtUSWU2RUtibzVfYVVpeUJmQi1XQ21HeXBXVWprN1JiLVNfeWdPTHZUNU1NQTV4OHRxYXB2SHh1UTQyVjRUUnZmSVg4Nmo5OUdOSDdtdnBQOEZnNUVLTlRhY3VEQWRQRENnM1BNMnNrak1MXzRhdG91OE1N0gHQAUFVX3lxTE9La3d0cXZ1dTNzbExsYzdCNjFsbURBd3E3c1pFbmlhSmlIeFhTQjhGNjV4a1kzeVBEYlNoNDUyRWVDVkhETVNqMk5WLWpGa1J2V3lWZk5yM2w0bG44S1RJZTZFS2JvNV9hVWl5QmZCLVdDbUd5cFdVams3UmItU195Z09MdlQ1TU1BNXg4dHFhcHZIeHVRNDJWNFRSdmZJWDg2ajk5R05IN212cFA4Rmc1RUtOVGFjdURBZFBEQ2czUE0yc2tqTUxfNGF0b3U4TU0?oc=5",
-        "title": "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus",
         "official": false,
         "forYou": ""
       },
@@ -414,48 +454,8 @@
         "title": "Guadeloupe hospital resumes chemotherapy but radiotherapy remains suspended",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-09T05:13:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Geelong Advertiser",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORy1MVjdOVDA1YzdIYXpMTk04NUdXU1BLNkI2WktkdzFNR0RqNmE4Q1pWZFJjLXFnRG5rdEtmZnFTWFN5NV9raklXS2YxLTluTlZ4cVJFeDNBR1E4OVFIdXByYkZlQmFlYTI5NE9YazNETXVqOXV3bjRCVExqaTRxM0pBMThWMHh4N2ZsUGlibnl3ZnlwNmRoY05DemhIeWlEenhyeU5peld6aWU4Z25adktzdENHRTROYnZLLVMtUEhCeGd3emxJVE11YzBidlV4RUxHNDlBTG5zMUZLMGN1UTJNQzJZYW5HLUEzN3BELTA2SGI1VmpMLTZyNDQ1eW85djdibFdFZWM2ZVk?oc=5",
-        "title": "Power restored after truck crash sparks major power blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-08T20:49:41.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Seattle Times",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGVza0Q2MVJBQVhnYVpMcnZEVHhDT0c1NTRsN2RPZzhBT1NEcHN5WWNxQ043akpNbVY4VW84NUtXMTJJNFU2UWtTQzRpVWJRUEJBRUx5Z3JaQk9WYm5RUVdwS1lwWTFxS2VpdUhaRGJIVTZvOGJSa25VTnNvdjc5NjNPc1lTM0NPdDA3Ylh2c2RLd3YxY3VlRGExV0JqNlN4RjZGdkhaUVMtQQ?oc=5",
-        "title": "Why WA residents are already prepared for power outages, emergencies",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-08T19:15:41.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "World Socialist Web Site",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHQ3B6bW0xV3B6TEhRT0w5ZkdXaGtaREp6X01vZFFidW15WUE1aUFPNGFwY3Q0bDdtbWFCMkVPRGxRa1NpUGliRUVEeU1WaG5YcXhOd1BOTHZvaDNNR3AwQl9EQmx4TEFk?oc=5",
-        "title": "Burnham sends more Storm Shadow missiles to bomb Russia as Zelensky’s London visit stokes war hysteria",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-08T18:15:19.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The 420.in",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGpWbE9Fak1ocFBQRnRBX2JlZ2xPeFpVZjN0ZUM3VmRNVGpQTW1rUy1JcWY1eTVvZ1pnYmxxMUVsT0ZiVW4wMno0ekpYVnI3RGVzbVJYVFc0UzZIREE1MUQxNzVyYTZYSUl3M1NTbnZidEgwampLRHNIT2x3SzByZG9JS05WdkJYSDJNUjN3T1ZRYmQ4WDQtMno0ZTczdmM0V2sydDdsX3A4Y3o2ajAtNkRiMA?oc=5",
-        "title": "HashiCorp Restricts Software Releases After Cyberattack Threatens Trusted Cloud Security Tools",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-11T21:33:51.775Z"
+    "updatedAt": "2026-12-12T11:36:05.224Z"
   }
 }
