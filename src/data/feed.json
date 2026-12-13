@@ -18,6 +18,70 @@
         }
       },
       {
+        "at": "2026-12-13T17:27:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-13T13:26:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdk9oLW1EU3pkRVdPT3N3My0yRHJvN3drZXRpNXlhWjhpazV0cWx6OF9BQ1d0ajNMZEhiQTE2d285S0pyekg0dUVXU0tNSmNfYndHaXZQUDN6dVY3UjN2cmV0M0N2UG9OcGc5QnZqa1dzN0xxelVBWVNudzdodmxoTEZIdlhtM1kyLURHS0lJZjluNE56eUtDLXdJc25BenE0SUIzSDFFb01zbl9PQm9JZUVLczQ0cGc?oc=5",
+        "title": "„Największa katastrofa europejskiej zbrojeniówki od początku wojny”. Polska zostaje sama z trotylem",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T10:48:01.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSGNZRjdfdVFpQ1J3TWRJQWRlWFVWSzlESUFRdkIyM0JTd0FZSTAwZlVuSmdNMl9uZ0tPdGRXSnNnblFMUXJJdHpfRGszdmZ2NXRQdWxDM2RrMlFLZW1sWWp5clk5N2FlVXU4ZWEyX3JDWlhyWTdCZUE4bmoxM1RLVGxtQ2RVRFVNdmdPUlZoNXpqQjEwRGhVMEEweGFvUW5OUDZlMnMzbzNtcEJ4Wnhv?oc=5",
+        "title": "Strzelanina w popularnej dzielnicy Berlina. Nowe informacje od policji",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T10:42:38.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRnpRUDlDS1ZVckt2ZXBpV3Rmc0F0TDJEV0lYTWQ5MkNWc2VCVHAwVUE5TVpmcHgwNUJVNzFDRVRONmRMSnZJcmVZeTZlR0F5X0UxLWUwZzNDc0MtamU3ODRtSURZYzM4cWlyZGFpYnQxVVhPcThLbllwNGRfMy00RUhsUzI2VDJCeG0xTkxTclMtOUgwMzdicGFUbVNKWU9QT2V4WjFaS3MxNlkxY0UzRlFxUm41VFZVbDVlOTd5cjNOUjBaX1B2VUFyZlN4WXpYbG05Tjk4bTY?oc=5",
+        "title": "Rosyjski dron uderzył 15 km od polskiej granicy. Wojsko zakończyło działania",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-13T10:25:51.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2F2RmV1LU9LMEFzdmR6a05PUTQ1bXlwTWFtRTFMekJIZmhqYjh6TURLdG82NnpjQWo4Mk82aVF2dXdTaGJSMmlzaFppdUJBQzB2VlY2RmtMLVhWWHBHZi1GWndyWTZTU1h6RUVvT2VWRVBWcGdSZFQwUzhpYVZKUzh1M1JxNEpSQzlNRTJscWlCV2JiV0kxWUtjNzRtVmg3YmZjdDFzUTR5RXJ2U2ZacnFYQUhXVTM5c2c?oc=5",
+        "title": "Na ulicach wojsko, na skarpie dzieci na sankach. Warszawa 45 lat temu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T09:24:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TOK FM",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRVFjaWljdnFuZkQ2SkJJNFdUbDJsaE5QeGowZjJRc2swWHYtUktodHQ4ZTM3R1ZtWjlEVVA0cWoteS1SZnVjbXpzWTFIalZiU1MyUmlfc2k3aUMxUWdnUnllZVlISzRHdFY0UHdCS1JmV1d1c1Q1Tk1odnRZOTlVYXhqNUFpb1VlejFHZkM2MjJ2Wlk?oc=5",
+        "title": "Strzelanina w Berlinie. Jedna osoba nie żyje, druga ciężko ranna",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-12T22:48:50.000Z",
         "cat": "security",
         "sev": 2,
@@ -168,85 +232,33 @@
         "title": "11 osób zatrzymanych w związku z wpisami po zamachu w Krakowie",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-11T11:23:09.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbjNUTXdUTG9sTnRvSW94cHljN3NQYkt2aV9zU2FzRWRIaTNBdGtEVnU1aUtVYXhCdF80bGFDQzVVM0dCVER1MDIyMU5yUjFtTFFRRDlPSGN4dl9jNV9MeVZUcnhheUlxWjJsVzNwYXZGRkNrNEtSS29ZbWU3aXhNLXY4MVZ4RWVGQ2xFNVhiVUxKTG1Cd2lXZXNDdFRoLWUzZnRsdElLOFI5N2VDd0E?oc=5",
-        "title": "Alert w Polsce, a w Ukrainie spokój. Wojsko odpowiada na wątpliwości",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-11T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-132225/",
-        "title": "Podatności w oprogramowaniu CAPEv2",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-11T01:16:29.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWlOS2xoR1RVakZWSUpMUzBjWXVvSHN2VGpfVEk2ejFfV0tFaFl4MVdvOTBzTnlwamROaWxfSnZCSEd2VU5KTVVXVVNuSXlFWUEySy1mOEU0cjJaSTlCUFdGX3VUV2g5YzhOdVRselVMQW5CVjU2WFczWWtwOTdhdWdCMHNVSldFMjhIVEUzeWtkTF8ta0JvdFZxLXlCRnpmOHhVdjRicDhRazk5bHFZRHlHdw?oc=5",
-        "title": "Dron naruszył polską przestrzeń powietrzną? Sprzeczne głosy z Polski i Litwy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-10T23:06:59.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWlkQm9nUmFSZnp6a0RRTFpCc0NQSGwzZUJBVUFVMkItTmY4Rk9jX21Hb0lwaVNGY3BYN1k0bGJSNi00QzJQdkw1XzBLV2F1NWVyekxxaFUyRndaQjVPMkVBNmpXR21fcXRDNzU4X1RmUkt0UUJDemN0RkdVUjhFQTVTMk5TVGJLcTQtR3N0TktkdmpPdWxMSWpUS3pjdmI2Y19zUjRYMk41VEhzTEl0cUx3UU1YcmFKTHVraUhpUzZJZw?oc=5",
-        "title": "Pożar hali fabryki łodzi w Olecku. Zawaliła się hala",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T20:35:16.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3dhMmRKZDMwc3FwVXkxMVRuSHNlQy1ISTRQUXhfSXpobTltSHk4YThkSDlaNjFzc1JnOWo0SFpsQ2dVQUlJTDR1RGdmNGZ1TjlOUnQzUVQ2ejJVOGU3ZlllSDZwTmRXTGtWek04NjFDMzFSVFhNMjBjOHZEdVl4M191OFRoRnVvWURiWEJOdVpzS1UtY3paSGliYVZpZDBqMVYwLW9pc2doRHVIQ3c?oc=5",
-        "title": "Ogromny pożar i alert RCB w Olecku. Mamy wideo",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-10T20:11:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMzRrMUxmZUVPTG96WERPbHRSMVdFbG51bW5BbG8wZDZlbkpDcGNaejNZSDRQOF9uSXlFRzl2ekthU0l6aWkzYkRtWEtYNTBicWlzdHBwR25zeFJoR2JGM3FZVnRBZ0RQb1FsQnV6cEpXQmpWYWVhV2RQUTBST1l6ZktLdzNuNGpxa3RxbklpYl9FdS05OWVYZ3pFc0dXQnNFMTZFNEthQ2RCOTZJMVBiaUhmcUpVSkxiMWwwTzU3UjA4bzN6SnFUakxzYUxrS3BDUjVPaDIwUHpMX3B4?oc=5",
-        "title": "System antydronowy sprawdził się w praktyce. Wojsko przeprowadziło pierwsze testy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-13T03:22:53.583Z"
+    "updatedAt": "2026-12-13T18:34:07.291Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-13T15:14:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQVdFQTdvR1p3THFOUFo1ZDRNYUxXTFJlTzhHRlpXRzdmdkZaU3NkZGptaGRNajl2Z2JYVkR6dlBGWGtvYVpqMU1MYU5ndjA1MzJFWV9IeGhnXzdJNzJZTTkwNFhRTkFXRVJoQkc0RlU4aEp5QWJlMkVocUtqWnZ4d0dITDRXZ3ZOUi13WnIwWEszX0dIbDRLNTRSeWp1MUxGV1diMTgxZEJkSFhucXpsOGVxQkIwZEpCMmpfeUZDeW5lSGpxcmFjNnlhb3ZXamxSbHR0NVFJZ2JQSHJKOTJMUmxmSTBYN0hxOExZ0gHwAUFVX3lxTE1SdzMwRXA0UFNZNFBaVVA5Sk1BZmQzcE9UVDN5a2I5V3JkREdvc3pqUzFrbGpZUmdTeU52MWNOSXRkREQ2dkJSdWVUN0JRYk1WVXN4VUMxVTd4dV9GNVBBOFRNb0hfaEFzR1ZwZXhJdGcyVHBqcmxpUmlKZVZ3bVF4UnFiYS0yRmItQ1VyZTRFcERvcGJiZlUyYTlTY0d5Nzd3Sk54QnVOeVItN0Ytb3BNV1VUZTlQMFFCM2hTaTZOeVVIUkM0WHZacWlRcENROXJ4UHdRZW45QkNscGN0OU80dmd5c3JZLTJoU3JyS2pGMw?oc=5",
+        "title": "Zelenskyy tells allies not to welcome Russia back as Trump pushes for peace deal",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T10:18:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHR5RlN5ZEVWZXJoSHlLRFhfTVUtQkc5VDZYc2FQdXFtbkd4NTg5Uzg3T0lqU25VNktJcWRvYXRiMGgxZmJkRlotd3RVRG52MThPVHBwa21hSlRSZjAxZzlZbVA5MWdaWXF6bTdPOHdpb3VoZXZVb1prX1F4bEgyREloZmZ5TUE3QzFmTkxJamw?oc=5",
+        "title": "Top Bank Executives Meet at White House Over Cyberattack Fears to Critical Infrastructure",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-13T01:18:45.000Z",
         "cat": "energy",
@@ -264,6 +276,16 @@
         "source": "NewsBreak: Local News & Alerts",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGZwRVNNSUVXWWNyVld0bHZEcXhQb2hhcmlERUZZMzlNOFFORk9pQkhhZjZ1Zk54MThlQTkwWDFjOUdnWnNYYVZHV1VEU2hqTzJQaFNGRzhmREIwTTV0QThhWXo0SWJuMnBfWHBYUFBWQkRncW56aTVzZXFNeFlMZWE1eVdCTkgxNDVHektaNjZJczdYenJaMzdQbXRWbFduSjMtWXZPa1g?oc=5",
         "title": "Microsoft Pres/Infrastructure Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T23:48:58.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Pakistan PM says Iran war shows importance of global sea lanes",
         "official": false,
         "forYou": ""
       },
@@ -416,38 +438,8 @@
         "title": "Colombian Airstrike Kills Up to 12 Clan del Golfo Members, Governor Says",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-10T04:54:37.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "جريدة القدس",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN3pUMUVmbmxoTU9YWWVOTmhSb09DWTBCc2RoV2VoblhmQ1prc0o2Q2hud21URDhxZU9wM1RDb3I0eDc2R2RxYUFvZDh3aU5ib0ZKUW8zX2p0WnRENFlieE5OWmxTYU12b29jN1BZV1Z0U29ROWJZaVNfNHNGTDgtS3d4ZDRHVDBwTVQ5UTU3T0dXRS13U1VqR2dMa1lVVVZHbHc?oc=5",
-        "title": "Escalation of military clashes in Taiz and a complete blackout of telecommunications and internet services",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-09T20:11:33.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "STLPR",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEdIMllHeFFINWhudVREcUZnN1F6Um1sa1JxWVU2QmY2UHRHdUZDSFJnUWRDclFDNjJSTjU5TWVzaW5EYVM0dHpMS3dvZjV3QVpmOGRHcGNxcFd6amF6Y1VEb0txQmZZQWxxWTE5WHlfRWN0OVFnVTFfUnRDOXM0OHd0UFRzN3lfNDh0VjU4Z1V5Z09aTXhQcy0zOEJzUnk5QTB3UVBwQU51cVBfWV9GUmVVUWRobjlpQURsdlZxWWVYQ1VTOEI5TjZzT0Jhb1RkTlE?oc=5",
-        "title": "Missouri regulators grill Ameren officials over Thanksgiving power outage ‘failure’",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-09T17:34:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WRDW",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGxnN1FqelpvdDV3c29UZzI1Vjl6c2NmbXVKUkNfUjhUZS1KWFBmdXBET1VtUTh2ZXN3TWNqd0dKc2FlRTVHMlM5bWFEZFFBa1B1a1JjQ0VuLUdUVTR3ZHZDYWlGdkVEN2Q5LWhLeUh4VkxuZFVoZ1ZGWkxWbklxWVNGOUwtaVNNU1cwaWJVaTdnWFNGNUlBUTFB?oc=5",
-        "title": "Delta hit with 2nd lawsuit in days, this one focusing on cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-13T03:24:35.085Z"
+    "updatedAt": "2026-12-13T18:35:48.199Z"
   }
 }
