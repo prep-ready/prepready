@@ -18,6 +18,56 @@
         }
       },
       {
+        "at": "2026-12-12T22:48:50.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlhnOWd6Z0FnYVFwdFhKbFpXN05aOXRQcW9VcDZUX1gyYTRPa0RnRlFqeVlSb2NJeUFKMVR0SVFMVTZzb2t3ejlDZFlWU3dZelB6RjJ4NkdQWDR5Q1R1Y28wU3hZZlZRSUxzMTdXSEdLdDZqNk92VXBYX1BDOW8wZ0xxeEMycHdQeEhnOXF3NmdIVW42anJuVklnRUhWZw?oc=5",
+        "title": "Wojsko: najbliższe uderzenie Rosji 15 km od naszej granicy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T20:18:07.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbnlSbmJXbWl0MXhna2V5VVlWUDVkMFdKdnBfRGJiZ3plX2JZUTJ4SUFnRXlDX1V0YUN5clRLOU9UVGpNUUxFa3h0Y0xOWE55NGVybDdENjZKOFhOTHlkSmRXR3U5cmtudUx2anY1WjF5UXhONXVtSHNBYnFTMk5aVUxqMXB5TU91NFRnQ3l6NmlPYlBC?oc=5",
+        "title": "Rosyjski atak powietrzny na Ukrainę. RCB reaguje",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T17:41:51.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUko4bmt3Q1VKVFpKNUx1THpqWVdwMS1kUTFjclo0VUpuU19UMTBTcUF2aXNPQ0l2WlVzQkFNZmVPYTBBTUdjV3dDdFJUbWpVbHl3OTdXR3ViVXY0bmxYejJnTWlqV2RHTy1nZk44eXdHeXFkV0Q4dG40YjRFdDFEM25aai0tWEZBb3Y0UUZxbzZYRkZBSHZNN29LWHZGbTc0SlJ0VmNQUkp4Vjh4MllMdi12TQ?oc=5",
+        "title": "Groźny atak na przechodniów w Wiedniu. Policja zastrzeliła napastnika",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T11:37:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 7 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-12T11:22:52.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS0tOWTFtcEU0ckxRU0Rkdk9yUHBLSDF2bGdub3lTeGJRT3VOVW5jSmwwWXlnN05lQ2RDU3U5RmdieGQxMkZtZU1Wd2dKTk5mZkNJT3U1Tnd3U21kSEZ1MUJGNmpyTERhdXhmbHlxT1FPZGducWlOQ2ZLdncyZkRCX19kQWxYNXJfT1pmNkRKY1pjdHF3eFlR?oc=5",
+        "title": "Sabotaż w fabryce w Serbii? Ekspert wskazuje trzy scenariusze",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-12T11:09:54.000Z",
         "cat": "safety",
         "sev": 2,
@@ -190,71 +240,43 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-10T18:32:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbzE4NVE0czBPQ1ZqSGpkUGEtcnhCODJxS1g5Mi1KeUxRanRpc05FekcyVi1rR2psdWt3R19ablQtSHNhXzNuYlppZUlNOTRXbFNYandPSDZXbUltVEVnMk42bElGaVBEQ1RLdXZ3MjFmLUEzYVozWm94cUYydWVnTXEwX0h6TTRoSnVqZWJSWTJDaTlJemc?oc=5",
-        "title": "Putin zapowiada broń w Królewcu. Jest reakcja MON",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T18:31:30.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMzN3UWgzRk1ObS1kMHczWl9Ueng1YWVPYzRSbXV5TjhHSEN6T2t5NG54OHBWdVpRZThsLUtyU25rYXdlb2F5TFdicEtXQkpuYUtXdmxiQnY2dWRLX1JibHk3aWQ4NGFaSUh5U1BJU3JCSkx6cG5neDhfSVE3WmlTNVJMMGZpb1A4eDRQRFM3Nm5VQndZX0E?oc=5",
-        "title": "Pożar hal stoczniowych w Olecku. Trwa akcja strażaków",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T15:55:05.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYndfNVFXVWlMQnhVLTRWamRSbDYwVDZxSUQ3TEJfcTZsQ0EweGN1WTkxRGFJcy0xWjRsYzdDWEVvR3ljNTBxMEVsaWhWVUFGR1NhbGhCWkl6ZDVKVENCVzBmSC1STDFoTXdiQXd1QkVYTVJsUFhOOFhMZTlIOWRrMThIY0k1UmNYSVJrU1N6am5RUmx0NGhnRHRpbVdhTkJYMTFMNnR1emY?oc=5",
-        "title": "Zatrucie w kieleckiej szkole. Policja zabezpieczyła waporyzator",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-10T12:25:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 9 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-10T08:38:10.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3VnTkNWb3dtVTllOEZaTkRhdWxtLWFKeEhuMlhhY2prd3NIWUVWTXBoU1k4emx4OWQyenE5RTJsT0hlaGZzb3c2ZDV5d3U4VlJfN1pNUUpWYU84VnhqZEhLTzJiZ1JXZm93eVZuT1NwWmo1UndLMS1xOHNfc2xlTUJ5a3VhSG1VSHdhckNsUTctT3lYbG1yVmF0a3JUUWxMS2lKZy1TdHZHV2xpLTItUmxPWGdZQlk?oc=5",
-        "title": "Analityków zaskoczył alert RCB. Wojsko tłumaczy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-12T11:34:19.031Z"
+    "updatedAt": "2026-12-13T03:22:53.583Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-13T01:18:45.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Hoodline",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHFRTzAyOTZ1emhVWV9sZGh5YkthQUlja015OVlYenJQNXVsb29BM1AtdlBIMEtxUkxVY2tCWlhOUE9NRkFMNmZLZUh1ZXdOT0dSVHV1b0J5ZVVZS3Y2bENtNnJvWENHSjFwY1NHWmlDRTd1bERxY2Q2UmxyZG1ubi0zc2RhR0xXWVRZU0pjZmJPdkx3LU1sWHROd2M?oc=5",
+        "title": "Bird Causes NOVEC Power Outage in Northern Virginia",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T00:27:26.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGZwRVNNSUVXWWNyVld0bHZEcXhQb2hhcmlERUZZMzlNOFFORk9pQkhhZjZ1Zk54MThlQTkwWDFjOUdnWnNYYVZHV1VEU2hqTzJQaFNGRzhmREIwTTV0QThhWXo0SWJuMnBfWHBYUFBWQkRncW56aTVzZXFNeFlMZWE1eVdCTkgxNDVHektaNjZJczdYenJaMzdQbXRWbFduSjMtWXZPa1g?oc=5",
+        "title": "Microsoft Pres/Infrastructure Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-12T15:05:34.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU1WcFRNQlAyMUpyRTU5S1NoOVJRVkFmV2VaYmdBVWhsMjRUNU5VUWttTXR4UEo4Nmd2Wk82UEhPdUhfd2I2cTRBdTIxQU41OS1CNEdKaVVISFM3UEVmZzk3RG1QZm1KVTNBam9wYjVpZmVXeFNJaEJQNE4wQnhpQkJfbHp4dWQwN01WTjRFQXAyMFdaeDJfSGFJTUZZZzdnV0lLWm9PZ2kwUVJsUEhmWmZnQ1ROMkNyMjFwRzVBUHI?oc=5",
+        "title": "UAE residents' update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-12T10:19:00.000Z",
         "cat": "energy",
@@ -276,32 +298,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-12T04:00:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZXloMUVUdzl4dDJadF9Pd0w3LVJoVE1XSXpLVG4tM2N4eThzV1V1Q1RDclQ0Q0VpSXNteDBOMHh6U3BoeGoyTzN4aFV1SU8wTzZHbmJxeF91YmVRVXdj0gFcQVVfeXFMTkFJU251ZUhRZzhLSXFPZmM4d2p1NHFLM3BSZ2VqeEdrWVlQZWhtaDZhRHcwS2k0WnpDWkNNSUR1d2NjdlNSTXZHV2xvMnY1UjFrRDA2RlIzc1RCSDk?oc=5",
-        "title": "Microsoft president warns large-scale cyberattack on infrastructure may be coming",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-11T22:38:06.000Z",
+        "at": "2026-12-12T00:51:28.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Around Prague",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXk2YUdlZ0E5eUhac2RQNzhyMFZCNXJVaU9hRHNZQkJ3b3ZrVXlGdlJnME50YmtXTUhwbDVTOFkzS0FTV3M5c0YwbFpfX3BnY0VqWF9yS09kSi05SnlMalFZZEs5anMwaVBsLVVJZjcxbzN4VTRnSUpVYWRwTHllNXdNd01kZG1hdUZONFJpRUlxZTBSMlNrQnRzSDNQSGRvczd5X2FHNFZ5aDFBTkxqMHpOLVFiTVZMU2d6YnJmcWQ1SHJJ?oc=5",
-        "title": "Strike on Bolkhov plant: electronics for Iskander missiles",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-11T22:21:56.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5",
-        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "source": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaS1CWjdJYVVrQnNXMzI3cU5EcTJqdjhFZUI5M1dqNmxmX1lqVjJwajBuT0ttSXM2aTZOQ3c1YWlwaGUxdFNZLUQ2aEFXUkR3RUJDZlBJc1dObVh4S0RSbThFa3h6VXE2SlhNMmRSS3YzNUsyTnRPTGFxbGtfZzI5V19ZTy1DLW53SUxKeDNwbmZNdFFseVNGRXlZTVlzTVg2MGdmcnVtQlMweERORlJkUklsRmJjWkhjRHZIN05ZZw?oc=5",
+        "title": "Ukraine strikes Russian plant producing Iskander, Kinzhal missile components, General Staff says",
         "official": false,
         "forYou": ""
       },
@@ -444,18 +446,8 @@
         "title": "Delta hit with 2nd lawsuit in days, this one focusing on cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-09T05:25:12.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Antigua News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzdpcG81T1BtaWVXb1RxejRlLWtjNTI0djVKVDZqWUp1Tk9wc0FkM00wUi1DQWZFNmxUWVFvYlBHRjM4Vy1tTUxYY1RjLXhrQ011VEZWU0J2bmJicloyRTlRbEdpbUJ1SUZsdE1ZZ0FfUjNnWVhGWlFCRl9CWkZ4M1U1RkFGX3AzNlJiTzgwOF9GUWY5Yjh6Q2VVZzNsVlBjUXJVQm9BNGJRWHdsb1E?oc=5",
-        "title": "Guadeloupe hospital resumes chemotherapy but radiotherapy remains suspended",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-12T11:36:05.224Z"
+    "updatedAt": "2026-12-13T03:24:35.085Z"
   }
 }
