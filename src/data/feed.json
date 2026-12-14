@@ -18,6 +18,40 @@
         }
       },
       {
+        "at": "2026-12-14T07:34:15.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVBabm4zVGVjak5SdU12MjFyWnY3eWx4YUpTZXZDWmNKTjU0am9rcjJlTmFrSVluVW11MkUxRmxCQUs2NDVRNnNwbUtZMl90aXVrU1Q1M1VNYmp0LUpwX3BVd05oa25HdnJaN3Y1b3I2N09Mc3RpT01OMzNNTmNDZ1ZEQVZVamtzX2RNVlpFcnA2OTJDSHdSUXZISGlRdjg?oc=5",
+        "title": "RCB wysłało alert, w Małopolsce zawyją syreny. Jest ważny komunikat",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/syreny-alarmowe/",
+          "label": "Sygnały syren alarmowych"
+        }
+      },
+      {
+        "at": "2026-12-14T06:45:12.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjZSeENHdWNPUUZlX3MybXQ4YlM2ZGRFTm5FU1hVbVNFenlEcklhVWxKcG1iNHM4QlFFSGZiWGk4QVE3azFyWG1PaC1keG5IT0tZQ2RoRWxFb004T253ajFwVEEzdW1aX09jZnJKOEc3cHh4NDlmV0JCTl83LW5yMTFCMnRGV3lzUVhKeE5sUER0ZHZ1VFV3cU13?oc=5",
+        "title": "Strzelanina w centrum handlowym w USA. Zginął 19-latek",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-13T17:30:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2026-12-13T17:27:00.000Z",
         "cat": "weather",
         "sev": 2,
@@ -202,43 +236,63 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-11T13:34:25.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdmc4VENjc3dqbFlfekFaUWk1SWpRNjNNNjN4MzFsY1BENWVZREtDRTdGVHpPcmdPZ0JXdkU3d0xEYWZPV1B1Y1E0dENrRU5oWTNHUHdqLTZ2RnVjUEE3a0dsMzNNWjdrbU1BTVRIa1JBci0ySUs0SHpXaGlDYVZKMGRCcVBKRktLRzVjc2RBbkxhVUoyZkdoNDN5RXAxQjB4cUNISDFWT016b0JBTVo4LTRkV0pEdktZTjVFWXJLZ1M4dmZHbTdwV053RW8zcjJBamdLNUpn?oc=5",
-        "title": "Warszawa. Zaatakował nożem mężczyznę siedzącego z rodziną w samochodzie. Znał jego żonę | TVN Warszawa",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-11T13:19:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady śniegu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-11T12:11:56.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXo1Y2tUa2FPQXRoc2QyaWp3NnFLTnBRZHBuQWlleGhnRWl3SFJwVjdnZHAyT0ZEdEZ2UWVmeHBnTG54a2wtYWI4UlpTcXZObGxkTWlXeElpWVVQWmYxeUdkV09jTVNHQncya2lmYkFyZGVobTBKRnh0QTY0SmppSlg3SFhSaDV6c193cm1tUTNQYTVjTlMzYzAwYmNjcmt4M0R3?oc=5",
-        "title": "11 osób zatrzymanych w związku z wpisami po zamachu w Krakowie",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-13T18:34:07.291Z"
+    "updatedAt": "2026-12-14T08:21:26.438Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-14T08:11:53.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "StratNews Global",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREEtMGswcHo2anowWTRqd3ZaRFg3RVdxdDlZOERtN1NPSmYyWXBULXlSWER3VVZvMlNzXzhrWldSbmhGaW82eUFkNXB4SGJXWHJITkR6U0RUckZKWnJ3bHRkMTNYY1MxRy1yOS1kVU9oRXppeU0wcGU4RWxnSzhabWtvelc4MVlwaEFTYzhMWGdMR1cxcFlr?oc=5",
+        "title": "UK Russia Cyberattack on Energy Sector: Britain Sanctions FSB Unit",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-14T05:35:51.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "samaa tv",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTjJTWjhCZUFwQnNqeWdQUEFCSUt2ZHBqdE9KWGhBek15OUZRYnNqT2tKNzczWlRNOV9ic3pMck1DekhJQTJKSXEwQ3N4R3pMbUJpVnlhRHFacl9HcU9sRzVrcmJnUGI2TnoyRGV3bjM5NGVCS1VjVnkyMXZ4MVJlV1ZNLUJZVkp5OG1VRlZ2Y3BUb3VLeV9KMQ?oc=5",
+        "title": "Pakistan records over 3.2m hours of power outages in 120 days",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-14T05:19:50.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "thekabultribune.com",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MREF6YUNHeUFnX0NGWWFvRTBIZ2dScEZYWEVZNzNBWkZDQmUydXJKUHZxZXljX01GTnBROGd1ckE4TU5ybldHcUw1NW9TY1U?oc=5",
+        "title": "Iran Launches Retaliatory Drone, Missile Strike on U.S.Base in Kuwait",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-14T05:11:19.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+        "title": "Iran war live: Kuwait intercepts ‘hostile drone threats’ as Tehran attacks air base",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-14T02:24:58.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The National",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
+        "title": "Middle East latest: Iran's IRGC claims five tankers hit by naval mines in Strait of Hormuz",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-13T15:14:00.000Z",
         "cat": "energy",
@@ -388,58 +442,8 @@
         "title": "More than 27,000 remain without power across WA after strong winds swept the region",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-11T00:03:53.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WKMG",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVVJxWTJTMllGejAxQjZLNXBzdVl2eWY2MWFaeGtQaFg1SFJ2Z2p4eU1qbWl3SGtRYXZRVzA1RzRsYUpBeVZhOHhQTTQ2cko2SjhSaHZVcmhyZEYyejZ1eHNNNFc4dVYxcDBrREJFME96UGRuZHVzU0ZYTXoxSFRnak1NOEFJbVRZVUhGOVEtWkZPTE5ac1pBZDhnNEt2ME13QkVUb01FRUREb0FVZG1MY09Rbm5YeFNQc2VSODZTV0ZxSTRkMXBaNFkwM3phWk9VWVE4QzhjRU1nRi16Qy1leVNWMXh6OVk?oc=5",
-        "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T09:58:32.000Z",
-        "cat": "health",
-        "sev": 2,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/salmonella-eggs-remains-leading-cause-foodborne-outbreaks-eu",
-        "title": "Salmonella in eggs remains a leading cause of foodborne outbreaks in the EU",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-10T09:44:14.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlRQRk1fSi11LWMwdzZpZ2p3SXlHYnJla3ZjMkM5cC13TXJwdmdaSnNlU2dGZWoxYkJzU1oySlVMcUo0VldZTU15U21mOEV0czUwZWtmZ0ZyLUtITTN4SUdiOEl4MnFpa2Y2WlhqbTExTklrUDBnb1VZSUdaVnk1ZDhraGhpbTlmbnRlMS1UMGN0VlFTWnpablZzenJuRTBHTDNmcDhHcVNycUxwX3BIUm9VaEpJYlVMNG5yWg?oc=5",
-        "title": "Middle East latest: Saudi Arabia releases images of damaged Kingdom Tower after Houthi strikes",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T09:22:29.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXYyamlqaFJ4blFWdDh5YXF6VlozRFFZUmJoOGdXdjA2NVZ0MEdkQXBfMDRQVXg1cWhZYklfNzlTWmR0blB2TkJlOUN4TXAtU05XcGNlM0lSdEhRNVEyQnE0WlVsY3R4SV9ra3ZtbDdHTjRPSWdobmswVlhSWXJFUTBsS2pnQQ?oc=5",
-        "title": "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-10T08:55:47.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zWWpUdlNiX19EYVZaczJscEFFQk1uc2lBc0YzY25sdlNLLURiZnhPcDNRcndzUXNERTBLX3c5MG9ObzJGQ1VvS185YWt5bXBScjZwX0ZIeG1oU0RYc1NPeEJiUzNWMW5oTERoZlNfalZ6cTd0U2JMSHVB?oc=5",
-        "title": "Colombian Airstrike Kills Up to 12 Clan del Golfo Members, Governor Says",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-13T18:35:48.199Z"
+    "updatedAt": "2026-12-14T08:23:38.283Z"
   }
 }
