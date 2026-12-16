@@ -4,6 +4,50 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-16T11:15:10.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjVEU3NHY0M3dUdsTTRaOTdFaEtRU2JOTnRCLWR1WGFOeUIycC1mcVQyZWdiUl9Fa1pENWp6bHY5RzJ5NGg4aFJZaThJZXp2UUFZQnhzazQ2eXNuTWwxV1BLZEg2TXJBSXF1SFdSSG5yZlJaMUVnWGkzQlozRXI4NW5BOFpHN004bkN5UEh2VVZaTGdfNmRwNGktcHNhLTg?oc=5",
+        "title": "Jest oskarżony o sabotaż i dywersję. \"Robiłem to, by dostać pieniądze\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T07:28:38.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnpyZWV2SWtOa2dvNFRTVGZiLXNJMTVLLTZoSmhXUk1zbk9uVGVFaUgyQS00elhJbk50MERMUVp5TW0tbWRfZEVkN0M4R1dheW1HVUh2QjFwQkJ4UDVUWEJ5YVNtcXM2S1NZSzVVcWl4UHhXYXJKMmZEaW1wbms1cVdteEpfUmFvaGFhRHc4SHUtNkFsUzRyT2J3?oc=5",
+        "title": "Alert RCB dla Katowic, w mieście zawyją syreny. \"Zachowaj spokój\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-16T07:02:24.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUpNYVJ1WlpXSzZmWFJfVEpWUGgzZGtzb3RGWTFVSWtXS3djSzJmdXhHS1R3R3RPV1hrcXQ2WnliVVBUT1pCenVjWkVNazVveTNkdE9tZkJpOUdwU1VPY3ZfNWV4bWJkeE5xcUhEOWRRclo4R29ZcUtlSmlCWDVXbUt0elF1b3BTdDZNZDFEbzdUY0VGODh5amRyZG1Ddw?oc=5",
+        "title": "Polska armia kupuje GOBLINY. Mają ważną przewagę na polu walki",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T05:00:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWV2VXhtUV9xNmJxWWZTNkFnWjdqRllMblhQT2NOZ1VNdUN6VlQ1dVplSHJpaHFGUVo3aEhfUnB1YzB1SkJSRVo1SWJrdFlmZ19NVlgwczhEa2dLWFRIM3RJcmdpNzNVbFFPdkthQjdnLUpfSWVTT3hMNmJPVHRvdmRn?oc=5",
+        "title": "Nie ma czegoś takiego jak dyskryminacja mężczyzn. Epidemia męskiej samotności to mit",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-16T01:39:35.438Z",
         "cat": "energy",
         "sev": 3,
@@ -29,6 +73,20 @@
         "guide": {
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-15T23:05:25.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREdlSU9RaWxsV2JfNzZIUnJHT3BKMVVHdzVpOUlDUGgxQllWQXNWdnlnbVZMZzhiMWhGamVuVDRxbVd1Ri1HR0h3U1U3cG4xQnFvd1NZcjdpOVFPcGYzaUpJeXBmeFJCcW1CdHIyV2RnMDA1VlJCN1NUd21MelE1aWZmRk5xbjlZTExBLUQwc21ZTDFXcXF6TlEzRWxYUQ?oc=5",
+        "title": "Próbna ewakuacja szpitala przy ul. Przybyszewskiego w Poznaniu",
+        "official": true,
+        "forYou": "Słuchaj poleceń służb, weź plecak ewakuacyjny, dokumenty i leki. Nie wracaj, dopóki służby nie odwołają ewakuacji.",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
         }
       },
       {
@@ -106,6 +164,20 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-15T12:17:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEZhd1JOLXBKOTBtRWhSUkw1c2NGa25naUhoQ01GdXJONnhRQVBnODlYLVlFNzg0Z3JRS3pxWnQwZnV5REJDTzJ1S3NjMHRISWw3M1pfeF9VMWZFaEpJdzVRNk02THFjOXR0WTVRVTU4V2ZKOTdBSHR3WnRhTG9rWDUzMEYwOGtBdFpIQ2x2NGpHTU5MYlFqeTZBdE9SMlJzd2hwdXlHbk9uNFFvY3NTd0dOZw?oc=5",
+        "title": "Kontrowersyjne praktyki w słowackich szkołach. TSUE wydał wyrok ws. romskich dzieci",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
         "at": "2026-12-15T11:55:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -114,6 +186,16 @@
         "title": "Podatności w oprogramowaniu LMS",
         "official": true,
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-15T10:43:00.000Z",
+        "cat": "weather",
+        "sev": 3,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Opady marznące",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-15T10:43:00.000Z",
@@ -152,87 +234,43 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-15T03:55:49.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFp2Ymk3RGZHcGlZSEhTbF9pM1NZWS1ZSUl4TnhJMXJlMmN5VW8tbGszT2dDanNaLUttcWpMRnJjRWF6YV9DcWt1c3FRMmhmLXNzTHFXSE5GSTRINUFlLTNMcmQzWTFNdW0zS09uYmlpbVFiX1dhMEtPVmRnODVxRUd2d3VaU3hzSTVfRzZiS3gyem1SazdhNW85OG15d3pq?oc=5",
-        "title": "Alert RCB dla województwa lubelskiego. \"Brak zagrożenia z powietrza\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-15T03:28:39.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Onet",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU2pIcE9kZlFvQlF1LTBmZTVod0pxeWdLWVVvdHNqSFdjUG8zQm1SWDFZUEVjdkhzeE8zaENXN2pIb1VQT2N4bEROMzZhLWFidHd4dlVKa1Izb2RVaUJNN01YdGNjRnFEVVh3azVGb3RhOUUzU3BmejZBYW1XTVhzMFA1dVp3TzFiZWwxeFh2TWl3NTZYanFTTGFfbk55cDlyMS1PeDRJYnpmT2pfM1ZYcTF1M2FMRnB2SUVYY2ZEZnRJb3BOc0o3OXU3M2I?oc=5",
-        "title": "Rosja atakuje Ukrainę. Mieszkańcy jednego województwa otrzymali alerty",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-14T13:50:34.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polska Zbrojna",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVUJfdlpSNWZ2R2ZLY1duMXNkMGNDUTItbkl3TUpVaVdBUUhjWXJOOGw2SGlKM01xaVBXbmJlSU1jOG1uYVBTNnFSc29CYjd0UFYtRzlYbmtJZlFEdXJVOW1oTk42em9hU2VwTm5jZTJrRml3SkNJSVRFRmNaNHlJU2laY3Z6Vktv?oc=5",
-        "title": "Polska Zbrojna",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-14T13:36:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1J6am1EQmZKTkZQUTJhUlUyeElBb2hLb0dHR2xONVloQVVmUjN6Ukk5ZWR6dGlEVGFJTkZiTml5bF9NQnBmNDdJTWU0ak5oRVI5ZDQ5ZlppT0ktTXBWTkk4NlF2alVEV0pzS2JoWV9WbUxDdGlEZ21VYUxJY0VSRnV2dTF1Z1lXRFRwTFpTWk9KV2tLa3pDNjRYTGl0SzJBcmdKU2JqWlRfUQ?oc=5",
-        "title": "Polska reaguje po eksplozjach w Serbii. Minister obrony mówi wprost",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-14T12:05:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Opady marznące",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-14T11:50:54.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Policja Małopolska",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQT0RtY0tvalJBQ0RtN1o1TnlseEtCdmFaRkdOeU9IajBhZnRzSnNSUE9GQ1Z0VFhTalJFc1ZNVHRkQ2ZPeWFFUDdSdWZobElmRzhGUFZrVUlBaU9odzNGbWhfN3lOOU1MRmE1TmxUTjl6WVR6ejlNVmV5XzNYaWV0bUhxclBmdXd6RnZGR1FsV2FVMXY4ZzBQanQtV2M0WXJfNjNtUUtPalprcHNfUjNXX01ONGk4LXZoNkdvZ1BxNFlSZ3RaQ3hMM1plcFBBZHR4eC1uUw?oc=5",
-        "title": "Zatrucie tlenkiem węgla. Nieprzytomny mężczyzna trafił do szpitala.",
-        "official": true,
-        "forYou": "Zwykle bez działań. Sprawdź apteczkę i daty ważności leków."
-      },
-      {
-        "at": "2026-12-14T11:00:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/poradnik-ransomware/",
-        "title": "„U nas to się nie wydarzy”. Najdroższe założenie w cyberbezpieczeństwie",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
       }
     ],
-    "updatedAt": "2026-12-16T01:40:16.094Z"
+    "updatedAt": "2026-12-16T12:56:50.222Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-16T11:49:31.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "DW.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYm9zdTFzXzZudWNHc2loQnVWbk05enVWOUtCRWpmcmVzUDZUYjNGcUlRMncwUFFJdktHWkFNemJlZ1FZc0VVR3o1U0J2U0tjMWpkaVplVFdvT1NTRWF5WVNLQ1lhUVJ5YnVMR1I1LWNQZk1QNWg4SVg2b0dMTEN5SzJBMXh3LW9vMjFON1c2OFVuWW1yeVBqZHYyNW9GcXZvZzgw?oc=5",
+        "title": "Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T11:30:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Fortune",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR0p0M2NscVp1NWZiTElWdUNEZV9oWndJUzdRaml0cXNGSURmQ2ZmOFNIcVZuc2x4eHNpd2ExamxBd21YeFA3MFJpNXVqeXJlUVcyVHRTdVFZZUF0LWxwb2VySjM0YUE1aWp3TXJ5bFlQNGhuOW1jWTM5bHVCejNCSmhBeW90Z2JXdVdqY05ycmJ1MkFxRmRrbw?oc=5",
+        "title": "AI attacks are now inevitable. Blackouts don’t have to be",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T11:05:58.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Royal United Services Institute (RUSI)",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME5sLWhFRkh4YVVDVm13SDJDb3FLQklWUTF3dTFMR3NnOFZ1VldCNm41cXh1YmtwbUowM25ZNHk0NWk0MmNQeDhvR2NjNVVEc3lJa194MlAta2FvRW5GQUQzSGFlWG4zUS1SMDJOV3BaY19hR0dyX3ZtSlUyMlJfVnpEcHY4Qkp6Um12XzIyNEotVVU?oc=5",
+        "title": "Countering Ransomware: Government Interventions, 1989–2026",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-16T01:28:32.000Z",
         "cat": "energy",
@@ -240,16 +278,6 @@
         "source": "KOMO",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaHpLLWN5eFhoamM1akg2QlNBbENDMmUwUzlxanc3dnY1T1VfbnZaMnBUOVh6MFB0QURQMHhQYWlYNzFIMjIwS3Q3dWhfSzRENkRVOFFJWDZnM3ZfYjUtU09KTTRWa3F6cDBHMHBxc0U0Qk56YWdscXdvMFZMUk5yV2NtNzlYRjZYYVRlQTljQWd3Nkl1V0VHZlhKV2VKNkRGTkdNek4ybnJBS2xYLVFGUXdpNENXcXV6U2F6OWJTaUI0MjBRM29RUm5NLUpqZGI0Tll5cTd4U3poeFRKSTFFZXZvcFd0Y29uTmd5aW1CMzEwZ0tOa1JEUGFBemZCVFI5WkRtbGpQS0E5SndncDBlejFBRnNEdw?oc=5",
         "title": "20 years later: Remembering the deadly 2006 windstorm that hit Western Washington",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T00:49:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWVFYZFhJNjd0N2RMdWxOanVlZmQ1NGQzWDRFREdsS0R6OUlZOVNkNS12Rk5VUzFzRVQ3Z2tkY0EtTUVDYUlGZ3V3RGZYRzlnZ2wySlV2REF3bUYwRHNUeWdnY0lwb1VpajU2VnJJWWt2TkItQk5aa1FXOWlUYmFOcUl0Z0kzVHd0RkJsRWhmbTBid19lWUdmMjFkUE9fUk5oaDNveGdqaG1FM3BvcmlTMDd1RlNNYkhUb1IwRWNzNFVxT1p2ZG9N?oc=5",
-        "title": "What happened in Kyiv tonight? Russian ballistic missiles kill at least 7 as the prisoner swap began",
         "official": false,
         "forYou": ""
       },
@@ -412,28 +440,8 @@
         "title": "Bird Causes NOVEC Power Outage in Northern Virginia",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-13T00:27:26.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGZwRVNNSUVXWWNyVld0bHZEcXhQb2hhcmlERUZZMzlNOFFORk9pQkhhZjZ1Zk54MThlQTkwWDFjOUdnWnNYYVZHV1VEU2hqTzJQaFNGRzhmREIwTTV0QThhWXo0SWJuMnBfWHBYUFBWQkRncW56aTVzZXFNeFlMZWE1eVdCTkgxNDVHektaNjZJczdYenJaMzdQbXRWbFduSjMtWXZPa1g?oc=5",
-        "title": "Microsoft Pres/Infrastructure Cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-12T23:48:58.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-        "title": "Iran war live: Pakistan PM says Iran war shows importance of global sea lanes",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-16T01:41:40.784Z"
+    "updatedAt": "2026-12-16T12:58:37.468Z"
   }
 }
