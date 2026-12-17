@@ -4,6 +4,56 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-17T13:07:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnZXS201UjV1SU9iMjNQUWxZMnp1YUxmbFE4UkVVYmJ6dHA4NE4wRkU4OEJjOHZNTnZDQ0lQVmV3QzBpOWZNajFhY3N4Nkg1a3RSSkdqVHJ4ai0xcGgwSTQxcEc0Mk1NS2E0emNsS1FwNmRRc243MWJYRGsteVBKOV9wdWdkUEZ1YVVpbnZfalpKWUV4ekQ4X1ZmYU9WbFhqbzZYOFBEN3NsOWZUUzZFMUR1RkU?oc=5",
+        "title": "Brytyjczyk postrzelony w Krakowie szuka swojego wybawcy. „Uratował mi życie”",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T12:46:37.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0NONlNlaFhGZndXTnluR0xCZnV6RmpoS2E3ckY0NW5ibnRtN0Zma3FtS3RqM1BERDRzZERDZnYtaV82QkkwaGJjRmpkcEV3eXRHX1lqT2o0aFBfYndTa1g0cXUzS0d1UWNYRUN3c3RVNmh5cXBuNWVWMVVpUHNUd1lDVGFmamo3ZDNaTUVJM00?oc=5",
+        "title": "PGZ ujawnia dane. Wiadomo ile Homarów-K dostało wojsko",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T12:12:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-17T11:12:32.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Business Insider Polska",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXZscTJUMjBTVzNkQzVPNUtvRGZzSnd2cmxVT09nbm5tcmFSaXhRVzQzQzFHN1pPX3VjQU5FRktTaGZxWHkzSFcxQjBBOHZ0OUZwSzFzclRGX3MtdWJsMzg5S2poNXhIR09BRllubFUyOGM3ak1YbmFsTHNxTnhaSVRLdlFKbTVzd0pUXzAzVDM5cHZXNTlGV20td0RkMUk1bWJtRmJXNHNuTUpTQmJWcTg3dVN5VUwwTHc?oc=5",
+        "title": "Atak hakerski na Orlen. Źródła mówią o wojnie hybrydowej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T10:41:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWENUdXM5Z1R2S0xaQUVSN1FjR3RvSW1mNWtpUkF6cDdJTDB6NTRLeDBkd1htM19NN29la3o0cGpsMWhDLTFib29NR0ZmZ3lRNklNekQzRTJGaWRyWFduSWJfUEFjVnVtU182WW9nd3N5ek9OTUpJa3BxR2M5OE4weW9zVVQ1czFSdzRobmRPUkJhd0kxQ1p3b25kYmxhX3pQSmU1VlZOajB4YlFYaU8xenB3?oc=5",
+        "title": "Huta Stalowa Wola przyspiesza produkcję. Wojsko otrzymało kolejne Borsuki",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-17T09:41:00.000Z",
         "cat": "weather",
         "sev": 2,
@@ -172,75 +222,53 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-16T07:02:24.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUpNYVJ1WlpXSzZmWFJfVEpWUGgzZGtzb3RGWTFVSWtXS3djSzJmdXhHS1R3R3RPV1hrcXQ2WnliVVBUT1pCenVjWkVNazVveTNkdE9tZkJpOUdwU1VPY3ZfNWV4bWJkeE5xcUhEOWRRclo4R29ZcUtlSmlCWDVXbUt0elF1b3BTdDZNZDFEbzdUY0VGODh5amRyZG1Ddw?oc=5",
-        "title": "Polska armia kupuje GOBLINY. Mają ważną przewagę na polu walki",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T05:00:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Wyborcza.pl",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWV2VXhtUV9xNmJxWWZTNkFnWjdqRllMblhQT2NOZ1VNdUN6VlQ1dVplSHJpaHFGUVo3aEhfUnB1YzB1SkJSRVo1SWJrdFlmZ19NVlgwczhEa2dLWFRIM3RJcmdpNzNVbFFPdkthQjdnLUpfSWVTT3hMNmJPVHRvdmRn?oc=5",
-        "title": "Nie ma czegoś takiego jak dyskryminacja mężczyzn. Epidemia męskiej samotności to mit",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T01:39:35.438Z",
-        "cat": "energy",
-        "sev": 3,
-        "source": "PSE",
-        "url": "https://www.pse.pl/",
-        "title": "PSE: dziś zalecane oszczędzanie energii",
-        "official": true,
-        "forYou": "Ogranicz zużycie prądu w godzinach szczytu, naładuj powerbanki i latarki.",
-        "guide": {
-          "href": "/pl/poradniki/blackout-jak-sie-przygotowac/",
-          "label": "Jak przygotować się na blackout"
-        }
-      },
-      {
-        "at": "2026-12-15T23:05:26.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QdGNvc3ZpZEd2NnJwY2ZsN3o4eWZFTTdIaE1PVWVUR2N2TzYtMC0yUTJuMHlJbDdRSVVBWW4wRDQxRHJ2NmRkejV5ZktHVVBGNUNPWWluUm9oLUU3aEhJd3VzaHRHc09TazlpLWZtamVqSW9H?oc=5",
-        "title": "Alert RCB - zagrożenie z powietrza (15.12) - Rządowe Centrum Bezpieczeństwa",
-        "official": true,
-        "forYou": "Przeczytaj całą treść Alertu RCB i zrób to, co zalecają służby. Jeśli dotyczy Twojego województwa, sprawdź najbliższy schron na mapie PrepReady.",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-15T23:05:25.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREdlSU9RaWxsV2JfNzZIUnJHT3BKMVVHdzVpOUlDUGgxQllWQXNWdnlnbVZMZzhiMWhGamVuVDRxbVd1Ri1HR0h3U1U3cG4xQnFvd1NZcjdpOVFPcGYzaUpJeXBmeFJCcW1CdHIyV2RnMDA1VlJCN1NUd21MelE1aWZmRk5xbjlZTExBLUQwc21ZTDFXcXF6TlEzRWxYUQ?oc=5",
-        "title": "Próbna ewakuacja szpitala przy ul. Przybyszewskiego w Poznaniu",
-        "official": true,
-        "forYou": "Słuchaj poleceń służb, weź plecak ewakuacyjny, dokumenty i leki. Nie wracaj, dopóki służby nie odwołają ewakuacji.",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
       }
     ],
-    "updatedAt": "2026-12-17T10:39:59.643Z"
+    "updatedAt": "2026-12-17T17:00:11.334Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-17T16:50:34.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVpfZU9lT1VhT0dsQWxDeHQtSHNPS2FybVlRcmNjZ2tsclFkb0xhN3RoekJ3cDNQTjZ0bDg5OTNvcVREVUF4bW9DY2twUm14T2NaMEpXbGlMVHN1TjVhQ012cHlsSzVSbmFzYi1vaEhNaWZTUG5GcDA2eTFVdXU3b1dPNlNIMjlHQ3MxT0xlZ1JLUDlWa1hiWmhKOWh3dw?oc=5",
+        "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T15:43:35.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "FTN news",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFdfLVlCLUNBMWxQX1Foc1BQc29rOTlPYWhEbHRFRWJfeG9MNE5zNDUwbzJ4NDVzdmtCSUFlS2hqU1A2VTBzYUVyZzVwMVhDX2QxSzBxR2F5SzR3cllKMjVqRWRZc29wR3UweGFMSjIzaHZTVG96MkhoWVlZNTFUT1c1aGtsOU5IOEhJeUJzbTd1d1M2emR3T3lPbmpuSlRlYXg2dXVPUXlZbHREVWFIenlLajFrQQ?oc=5",
+        "title": "Spain’s Airport Operator Aena Suffers Cyberattack, Warns Customers of Fraud",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T14:03:28.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EnergyNow.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T11:11:14.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDk5REVqZldoQlltazA0bVJzNjlWeGdfTEpqNVRlaFBYRkFRTk5iWElFYmMxYWtaTkJ5V0MxNjZONzhtWjI1Vk1kOW55UDllWDAyaENPck56eG1CMXRWcFdaWE9ZZG13Zll4MTZtRzRweGJYckkwakRRZExJRmZlVGpkVFV1UVJXSThDLTZWcFREVGtrRnItQ3JBM0swVDdNZVAzQmhiUGk4MndaX0lFYkhyY19qODVDc3ZZ?oc=5",
+        "title": "The SBU has released the names of three more Russian officers implicated in the missile strike on Uman",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-17T10:27:51.000Z",
         "cat": "security",
@@ -248,26 +276,6 @@
         "source": "Dagens.com",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenVBUUpxR09EdGdDUVFieHVWa0x6MkotdThPamhWRjJ3bmVEMnNhSXg0SUlhS3liZVBPYUU5U1VpZGdIb29KUGJhM1E3SFFXaGNXSFVDdnFtUzk5R01uTGQtMG5CM3p2R2d6VWtIemFxc2w1dkpxa1Z5Sk9wU2laTEUzMzVUalk?oc=5",
         "title": "Russian strike kills entire family in central Ukraine",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T09:45:39.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Sur in English",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGJ4NzFaWDdFa2xmS05sYzhnLTRlMEpxY3NRdlQzd3FHU2FMbDVmTlBhQ1Z5MHFzV0hZczJ6TUdUaU94cjM3a2htR3J3eXFyX2dkWExoQTJJSVNyck96NE5vcWFTLXZreE9HbnVzY2kya1dScHl4eGM4TlhReGZBQVI3V2RKdw?oc=5",
-        "title": "Spanish airport operator Aena suffers cyberattack while airports continue functioning as normal",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T09:43:59.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcHRoWmNxVVBTbFk0SlphNDVkc1JFOWhxTjA3M1lBeUJyVlFtUWluWEF4RTYzdXFPdy1PMzdUM0wxLWk5M056OEtGOWx4eHF1UlV3Z1d3MlhkX2RsN2lQUzNUZGd2VHhNc1lzN0ZHcVZlVjNsaGx5d0k4NFZPczZUOS1vWjlhQzg5UHZNWnFGbHlraVdfQUVCd0VKS1pkOE5vLXZ4b2EwSnpYRGhTZUNtTTFaUVlad0EzSU11QlhjRGVxTldydkdBaHBWYUtxOVVmV25uQ0d0d1NUa3NFV1BSetIB5gFBVV95cUxPZFZhMHNsdmxKVGZoNVJjYndydFY2WjlyYlNxNEpwWFJrVFRUbzZIZGU3cXlKaW5oTWpnOEp1NEJuYlFYM2VUUGRac2FHZ00xbk9pNHUyNzU2X3JsWGxoekFPT2N5RVpPTmY1dEhLNlpjdDB4a3JPSEhyMEsyTXBscTVJLUJaRE5hcXB5RnFiVTdpZ0xqUGlBeVVodTNTa1FkQ2FQOXFBbEl5T0lmWVp5Q1J5cU9ZaTh6Mm0yVzhOZ08xbEZZZ3dmMk5JX0NucUx3MjI1LWdHRFBOa2JFWWRzVnFQSF9Sdw?oc=5",
-        "title": "Nigeria plunged into nationwide blackout after national power grid collapses, over 240 million affected",
         "official": false,
         "forYou": ""
       },
@@ -420,28 +428,8 @@
         "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-15T09:59:35.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
-        "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-15T05:13:01.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CNA",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcnhlTk84b0Y2MnRnNm1IRFl2ZVRZbzNaZVktUWg5MXRqdmhGaDlkZ01IT3gtaW5wUUFxS0FDWFBuMkh2WmNtQVhyVXlsRnlwdDBnY0JDVlRxZGNqakRmUFJKM2liUGVXTnU5SlJrNkdxRl9PcU1SM0Q2Szg4cGJ2ci1IOUM0OXBSR0pURDNicU9vb2tJZ2d4ZnpaZVRYR0VKWWtUZWlzeC1YSU5Gc0E?oc=5",
-        "title": "Singapore police seize infrastructure believed to be linked to Akira ransomware group in international operation",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-17T10:41:23.671Z"
+    "updatedAt": "2026-12-17T17:02:15.124Z"
   }
 }
