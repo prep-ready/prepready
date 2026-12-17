@@ -4,12 +4,12 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-16T20:36:08.000Z",
+        "at": "2026-12-16T20:48:27.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRC1oOWhNbkZ2YXhHWEFjTFRuSmpxZ0tqRlpLZmJfYmJHSWRMZ0pJTXVwcU1XQzhPdVRjWHNadlZRcTJveTQ1WElid2tBQ3l2VzdIdUNSdGV0Nmxnbm5uLXF5VHlhYjNUbmhQbFNFWkFHNWxnWTZfaWt3LUlzZ1ZDRWlGOUdXRldNRER2aEQ0SDFPMndNTGJma053emlIa3pFWG9qbg?oc=5",
-        "title": "Izrael uderzył w posterunek ONZ. Są ofiary śmiertelne, wojsko wydało komunikat",
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1B5Rm5RSDJLZW9KY2VFZXpqaWVjNnV5blJJcnNGcTNTSVJ1Z2dnbVVkVHU3OUtHM2JBVWJpS01tcGxYRjd0S2FJQkdSRHRyTDRDcml6OGp6MU1tZzFrRzJKYnBQT3Z3dTUxaWc4eUowUVlpWVl2NnNiTHdpYzRUUEl1cTFTUHcwLVJLWmJrWnpONDNzOUZheU9EekdoZzNjN21QUDVITGwtVGM?oc=5",
+        "title": "Izraelskie wojsko ostrzelało posterunek ONZ. Są ofiary śmiertelne",
         "official": false,
         "forYou": ""
       },
@@ -228,18 +228,58 @@
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
       }
     ],
-    "updatedAt": "2026-12-16T21:58:20.004Z"
+    "updatedAt": "2026-12-17T02:54:39.218Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-16T21:36:00.000Z",
+        "at": "2026-12-17T01:33:07.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGdseFpWV19WZWI5M3ptSW5PVVQ5dHJraEFiallSSGNjSk1LSGFKdUhVMXhoZ3Y4dnBSSnZKNEFDNzdqc3I2RE91Sk1fZTBQZnVLUWpOZGhxNWppZ1dlTm1hRHhHenlyZmpvYW01YVhJSDhUUUxCcjJta2UwN29oTjFTWmJVTTJXWWJxaHl0dTdFMEdHbFNwMUhHdEVsUEFnVmVQdVRzc3Zjczd6ZDBYLVhtcW4yY2wtOVE?oc=5",
+        "title": "Downed power line sparks fire, causes major power outage in Rehoboth Beach",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T00:15:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13Qnh4YUczWHlqRGJIVTNua25LaWFCSHdtZUF3YWJsNkwtUkFHaDlSWFc0TTVCck83cURXTGNMQi1odXA4eUtoU0xBWkxOWGFwLTZvdWdWeFZkZXVMb3Y1OGNiNnllNXNFTWttV19ma3RBV01tbEdCS3Z0dko?oc=5",
+        "title": "Ukraine-Russia war latest: Kyiv says nuclear material found in Russian missile debris in major possible escalation",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T22:57:33.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Task & Purpose",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03UVdwOGNwZEpOOUpGZTMwRW9qa1hZQkZrNjRtNnVJNG9QanI2ZnpmcW80bm1zdm1oRUJCLXVXUWE3cFpESXVFdERDSGI2TFIta2l3QTB3bmJQR1ZMS25VMlA0WFdRc18wSlVlOF9HbVRjSElaLV9mQkdOd0JkZ2M?oc=5",
+        "title": "Air Force conscientious objector may be the first of the Iran war",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T22:45:45.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Britannica",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95cXN3MkhBSzZVMWhRR0JpdUZmRmxkMDZob0FfRHdQMXRJVEx0eXdEOHdhbzFsMmJ2TlhxRm5VVWV4Uy1veGlQcjd6MW5LMXE4NTZjZjljbUZnLWJtWTczbA?oc=5",
+        "title": "Drone warfare in the 21st century",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-16T21:37:00.000Z",
         "cat": "cyber",
         "sev": 2,
-        "source": "KLTV.com",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHp6bmFNZERlYllYRWhOS2ZaSHFybmUtMHJEaV9BbEpoODVkOTU0UFl2U0t1RXpQbEpYd1l0Ty1yQUQtcUVRcEN5Mi1neXphaWEwWVFodGhJdjNxTzB3UG1CWDZvWl80WTJSenp2YlRENlJmdjctOTh1SGJQY0hnMk45MWxOcnF4czBQRXJQOWwwbnpzS2ZEanh6Yk5ISFF0?oc=5",
-        "title": "Nacogdoches hospital district nears end of cyberattack recovery",
+        "source": "KTRE",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHB2MllyaUh6UDZfam9Ua05NcEZjNDVGWFZZdFlZSXRmb2tUVU5kc2QwMWRad19Pd2Y1aUNnOGxLX2tjT1BfUTNDdEhBUk9WX0xISWpMdHhTZlJhaUltQ3dQVFJBVDIyREZBRVJmN0wycl9Xc1YybUNHejc5QmxSM3B2WHBKdGxEaDltM3dNeDRiVmlSWEJQddIBrAFBVV95cUxNVUhLa3luWXBfUUs0ZWJ3N0NYUkJsNjZFZ1gwRmIyT21MYW8ydDFlLXo2bkpqb3Fad3pPMldrUWhJTUFHbmwyRVpsRVRGLVNSRC1henJKZElzUldkMFZ2MkwwWXg3bmdZSXNyMXF3WHpBRE5CTVBGM2ptRXFjT0I5TE05S0xjalE4Y2JKdWJJZ0wwYUpDckpZZnlvVnY5WnBxV2hDMjB0T1paSnYw?oc=5",
+        "title": "‘Really long 11 months’: Nacogdoches hospital district nears end of cyberattack recovery",
         "official": false,
         "forYou": ""
       },
@@ -250,16 +290,6 @@
         "source": "thefact.ng",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CNWdTeXpvRUVZTEFYMlZyZEtWNklUVnMwODNYdkhMMFNoSFNLUHRmcmxhVEF6UFJ2X3pmeVB1TnprdkQ4SXNBMnJIZzd5TUxsNVlhejRaaXo0ZFVCem9sYTlodjFad0tn?oc=5",
         "title": "NISO Explains Nationwide Power Outage",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T19:47:53.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQjQ3VHloTTBwcjFfTVBITHFsdE00RXVDa3VueDVMbi1adkRJalpHazJ2TmJyb2E3MEdweE9tVUc3LVF1RmZ5WG1sc2hGY3h5cmVRS1NRY1pNaWhsOGxmbVJZRTFxeHdsdlMyVTlJdzVoWDRaQi1jNThZaFA2V1k3bEVIY3o1TmZsWF8zcmczalk5WlVvdUdhUkh1WGU0SFhnS1k0Y1ZRYkZNczJ0WVFQVmozSnRFbndmenVpOGFqOHBEM0JRYUE?oc=5",
-        "title": "Ukraine Finds Radioactive Material in Russian R-60 Missile Debris in Sumy Region",
         "official": false,
         "forYou": ""
       },
@@ -394,16 +424,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-15T00:22:44.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95cXN3MkhBSzZVMWhRR0JpdUZmRmxkMDZob0FfRHdQMXRJVEx0eXdEOHdhbzFsMmJ2TlhxRm5VVWV4Uy1veGlQcjd6MW5LMXE4NTZjZjljbUZnLWJtWTczbA?oc=5",
-        "title": "Drone Warfare in the 21st Century",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-14T11:21:10.000Z",
         "cat": "health",
         "sev": 1,
@@ -412,28 +432,8 @@
         "title": "ECDC urges preventive measures as flu and other respiratory viruses spread across Europe",
         "official": true,
         "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-14T08:11:53.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "StratNews Global",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREEtMGswcHo2anowWTRqd3ZaRFg3RVdxdDlZOERtN1NPSmYyWXBULXlSWER3VVZvMlNzXzhrWldSbmhGaW82eUFkNXB4SGJXWHJITkR6U0RUckZKWnJ3bHRkMTNYY1MxRy1yOS1kVU9oRXppeU0wcGU4RWxnSzhabWtvelc4MVlwaEFTYzhMWGdMR1cxcFlr?oc=5",
-        "title": "UK Russia Cyberattack on Energy Sector: Britain Sanctions FSB Unit",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-14T05:35:51.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "samaa tv",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTjJTWjhCZUFwQnNqeWdQUEFCSUt2ZHBqdE9KWGhBek15OUZRYnNqT2tKNzczWlRNOV9ic3pMck1DekhJQTJKSXEwQ3N4R3pMbUJpVnlhRHFacl9HcU9sRzVrcmJnUGI2TnoyRGV3bjM5NGVCS1VjVnkyMXZ4MVJlV1ZNLUJZVkp5OG1VRlZ2Y3BUb3VLeV9KMQ?oc=5",
-        "title": "Pakistan records over 3.2m hours of power outages in 120 days",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-16T22:00:19.976Z"
+    "updatedAt": "2026-12-17T02:56:08.692Z"
   }
 }
