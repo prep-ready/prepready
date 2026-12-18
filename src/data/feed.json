@@ -4,12 +4,42 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-17T13:07:00.000Z",
-        "cat": "safety",
+        "at": "2026-12-18T00:24:41.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXdGNWFDek9NX0ZneEUzNURZMG1nS1J3VnIwRFpyY2pvQmp6OHN1SkM4a0h2NUlhSkFCUzV1ZHZla3JXNmR0TW9jWEY5U3dpcHExQWVSYUJtaTg0V2x6VGsxaVBfYXhQNXZudjNvMUFBMjQxM3A3T0hZcE9kOHBZcTU4c1NFWEtTaWlJMGVXVUZqSmg1dnFKNHVNVVUzbzRxV2c?oc=5",
+        "title": "Śledczy weszli do fabryki po wybuchach w Serbii. Zabezpieczyli serwery",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T22:30:00.000Z",
+        "cat": "weather",
         "sev": 3,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnZXS201UjV1SU9iMjNQUWxZMnp1YUxmbFE4UkVVYmJ6dHA4NE4wRkU4OEJjOHZNTnZDQ0lQVmV3QzBpOWZNajFhY3N4Nkg1a3RSSkdqVHJ4ai0xcGgwSTQxcEc0Mk1NS2E0emNsS1FwNmRRc243MWJYRGsteVBKOV9wdWdkUEZ1YVVpbnZfalpKWUV4ekQ4X1ZmYU9WbFhqbzZYOFBEN3NsOWZUUzZFMUR1RkU?oc=5",
-        "title": "Brytyjczyk postrzelony w Krakowie szuka swojego wybawcy. „Uratował mi życie”",
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-17T16:30:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnJyZXhjSjBkSE5MQ2Z5ZHFqR0M1UmdaMjdBMFYtbnpQc1ZVblhxV3JOOTdpTlFHRkowLXJQUHBQS09ZQzBSckRpczh6N3Y3UHlNVTlOdlFXYkptR3RCZGlUVzI2MnlON0FKZnNTME1PQXZOX1BfUWhUX1NTUnNYZDRHR0c0OE5ERUZONV91RXB3VTQ0WnUyYkVtUkpFTVpkd01rcnR3N203ODNrSk92VGx2WFVpRUViNVBYb3NSVXh4WHpsTm5rcjM4ekxyUQ?oc=5",
+        "title": "Czarny czwartek w Gdyni. 17 grudnia 1970 r. wojsko otworzyło ogień do stoczniowców",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T13:17:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLWgxVlNSU243OUNkZGN5MUZhSHhwQm1sSHlNbWdvRlYxSWYwcmxFQVF6UmR3Z3cyRzdBTTdYLURoYXNVUnd3Z2VweUwxTThmMWJUdUdSY04zaVJZcW5YZnVIM2VrNVlaRVlBNFhnM2RrVjlnNnU3aEUza3hyUnE5ODN4T3l0OUExb0VjbTJGb1dGc2JQUlUtM25KTEN0d1hCWU5yRVo2dUU3TGY5WWFYQkNQMVhkaXNUcDdkZnRSM2lYNHdFeEszX3NRM3Q4VTJJN1hzaVkweTBxYVRzNHEwbWNFdmF3d1VFR0VQckJ3?oc=5",
+        "title": "Przeżył zamach w Krakowie. Teraz szuka Polaka, który uratował mu życie",
         "official": false,
         "forYou": ""
       },
@@ -188,54 +218,50 @@
         "title": "Jest oskarżony o sabotaż i dywersję. \"Robiłem to, by dostać pieniądze\"",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T11:00:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/csirt-bughunting/",
-        "title": "Podatności w narzędziach zespołów CSIRT – badania z użyciem wtyczki kosa",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-16T10:15:47.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWVdaYV8zOWp3Ui16MHFmWXRxSkF5RlRPR3IzRGJtcW1rVFl5Q0FxZjExNDJraXBjekNEZzZZeVh1TlN5VUptOHpmbTJ6QnFBalNPVi0yTWlGMllFckVSMXBLTFFBeFdfdzlZRjd1UTlsTHNXYXYyV0hheWw5LUoyUkxLUDROTHp3Y19WYWtZY2wxMWRISFRPUGN1X2ZUeFdFbHZBN1NqRzlRV3pHSkZlMw?oc=5",
-        "title": "Kenia. Zjedli zakażone mięso hipopotama. Nie żyje pięć osób",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T07:28:38.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnpyZWV2SWtOa2dvNFRTVGZiLXNJMTVLLTZoSmhXUk1zbk9uVGVFaUgyQS00elhJbk50MERMUVp5TW0tbWRfZEVkN0M4R1dheW1HVUh2QjFwQkJ4UDVUWEJ5YVNtcXM2S1NZSzVVcWl4UHhXYXJKMmZEaW1wbms1cVdteEpfUmFvaGFhRHc4SHUtNkFsUzRyT2J3?oc=5",
-        "title": "Alert RCB dla Katowic, w mieście zawyją syreny. \"Zachowaj spokój\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-17T21:37:19.002Z"
+    "updatedAt": "2026-12-18T01:05:38.642Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-17T16:50:34.000Z",
+        "at": "2026-12-18T00:38:06.000Z",
         "cat": "energy",
         "sev": 2,
-        "source": "Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcVpfZU9lT1VhT0dsQWxDeHQtSHNPS2FybVlRcmNjZ2tsclFkb0xhN3RoekJ3cDNQTjZ0bDg5OTNvcVREVUF4bW9DY2twUm14T2NaMEpXbGlMVHN1TjVhQ012cHlsSzVSbmFzYi1vaEhNaWZTUG5GcDA2eTFVdXU3b1dPNlNIMjlHQ3MxT0xlZ1JLUDlWa1hiWmhKOWh3dw?oc=5",
-        "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+        "source": "Social News XYZ",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFTc2hEUXp1eDBveG0yTmd2X1YzdVFuR0x2TmVsQXNRc0dtNGRsTEFKRDZlWUU4d2FmWGVPVjdvYUZDX3FGdzlaLTlsOTNKNDFOREtwSEdpN28zS0hyNEFlM3E5aEV3dFlVdDRJYTJHUndxWUZzQ2dHN2RmYUlLS29NQlBLWU8tNV9BaWJvXzlIRENfT1dxUGJpNkN1TTViTE1fQURZQ2sySDBXMFMwbUFMRmIxNUZZSUM5NEZQS3ZqZG1TWGFIdnRB0gHKAUFVX3lxTE1uMVNzaERRenV4MG94bTJOZ3ZfVjN1UW5HTHZOZWxBc1FzR200ZGxMQUpENmVZRTh3YWZYZU9WN29hRkNfcUZ3OVotOWw5M0o0MU5ES3BIR2k3bzNLSHI0QWUzcTloRXd0WVV0NElhMkdSd3FZRnNDZ0c3ZGZhSUtLb01CUEtZTy01X0FpYm9fOUhEQ19PV3FQYmk2Q3VNNWJMTV9BRFlDazJIMFcwUzBtQUxGYjE1RllJQzk0RlBLdmpkbVNYYUh2dEE?oc=5",
+        "title": "Nigeria hit by nationwide blackout as national grid collapses, power output falls 97 percent",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T00:02:32.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CNN",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ?oc=5",
+        "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T20:51:39.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WIBC 93.1 FM",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
+        "title": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid?",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-17T20:03:53.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Kyiv Independent",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5?oc=5",
+        "title": "Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says",
         "official": false,
         "forYou": ""
       },
@@ -256,16 +282,6 @@
         "source": "EnergyNow.com",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
         "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T11:11:14.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UA.NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDk5REVqZldoQlltazA0bVJzNjlWeGdfTEpqNVRlaFBYRkFRTk5iWElFYmMxYWtaTkJ5V0MxNjZONzhtWjI1Vk1kOW55UDllWDAyaENPck56eG1CMXRWcFdaWE9ZZG13Zll4MTZtRzRweGJYckkwakRRZExJRmZlVGpkVFV1UVJXSThDLTZWcFREVGtrRnItQ3JBM0swVDdNZVAzQmhiUGk4MndaX0lFYkhyY19qODVDc3ZZ?oc=5",
-        "title": "The SBU has released the names of three more Russian officers implicated in the missile strike on Uman",
         "official": false,
         "forYou": ""
       },
@@ -306,26 +322,6 @@
         "source": "NewsBreak: Local News & Alerts",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGdseFpWV19WZWI5M3ptSW5PVVQ5dHJraEFiallSSGNjSk1LSGFKdUhVMXhoZ3Y4dnBSSnZKNEFDNzdqc3I2RE91Sk1fZTBQZnVLUWpOZGhxNWppZ1dlTm1hRHhHenlyZmpvYW01YVhJSDhUUUxCcjJta2UwN29oTjFTWmJVTTJXWWJxaHl0dTdFMEdHbFNwMUhHdEVsUEFnVmVQdVRzc3Zjczd6ZDBYLVhtcW4yY2wtOVE?oc=5",
         "title": "Downed power line sparks fire, causes major power outage in Rehoboth Beach",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T00:15:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13Qnh4YUczWHlqRGJIVTNua25LaWFCSHdtZUF3YWJsNkwtUkFHaDlSWFc0TTVCck83cURXTGNMQi1odXA4eUtoU0xBWkxOWGFwLTZvdWdWeFZkZXVMb3Y1OGNiNnllNXNFTWttV19ma3RBV01tbEdCS3Z0dko?oc=5",
-        "title": "Ukraine-Russia war latest: Kyiv says nuclear material found in Russian missile debris in major possible escalation",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T22:57:33.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Task & Purpose",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03UVdwOGNwZEpOOUpGZTMwRW9qa1hZQkZrNjRtNnVJNG9QanI2ZnpmcW80bm1zdm1oRUJCLXVXUWE3cFpESXVFdERDSGI2TFIta2l3QTB3bmJQR1ZMS25VMlA0WFdRc18wSlVlOF9HbVRjSElaLV9mQkdOd0JkZ2M?oc=5",
-        "title": "Air Force conscientious objector may be the first of the Iran war",
         "official": false,
         "forYou": ""
       },
@@ -430,6 +426,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-17T21:41:46.953Z"
+    "updatedAt": "2026-12-18T01:07:45.187Z"
   }
 }

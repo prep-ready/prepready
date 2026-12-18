@@ -81,9 +81,15 @@
         "pb95": 5.8,
         "on": 6.75,
         "lpg": 3.78
+      },
+      {
+        "date": "2026-12-18",
+        "pb95": 5.8,
+        "on": 6.75,
+        "lpg": 3.78
       }
     ],
     "source": "Komisja Europejska, Weekly Oil Bulletin (ceny z podatkami, przeliczone kursem NBP)"
   },
-  "updatedAt": "2026-12-17T21:41:48.189Z"
+  "updatedAt": "2026-12-18T01:07:46.487Z"
 }
