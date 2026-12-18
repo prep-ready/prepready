@@ -4,6 +4,26 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-18T18:16:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-18T17:52:35.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2ExeWtQS2VjQkRyYl9pNUJ6bW1yY2VtMUllY2FwRWstdVc2TExDOXh1NV9teHplazNGeEVFaUlnbjNUSDBfNDQ4N3VsWFdZdUtSODE0TDMxYnBPQWtaYWdtWjhsbEh2YjF4QktpYUhJV1pmNld4WmJaMGNETnFNLV83TEpxRlFUTk91OTlfTTVucTFmZTNDYkc0Rk02MjNDZW83ZU1uUkRveWcwUVByTjZDQ2hyYjRlN2c?oc=5",
+        "title": "Nowy premier Izraela: wojsko nie opuści Strefy Gazy w najbliższym czasie",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-18T13:59:57.000Z",
         "cat": "security",
         "sev": 2,
@@ -186,33 +206,53 @@
         "title": "PGZ ujawnia dane. Wiadomo ile Homarów-K dostało wojsko",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-17T12:12:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-17T11:12:32.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Business Insider Polska",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXZscTJUMjBTVzNkQzVPNUtvRGZzSnd2cmxVT09nbm5tcmFSaXhRVzQzQzFHN1pPX3VjQU5FRktTaGZxWHkzSFcxQjBBOHZ0OUZwSzFzclRGX3MtdWJsMzg5S2poNXhIR09BRllubFUyOGM3ak1YbmFsTHNxTnhaSVRLdlFKbTVzd0pUXzAzVDM5cHZXNTlGV20td0RkMUk1bWJtRmJXNHNuTUpTQmJWcTg3dVN5VUwwTHc?oc=5",
-        "title": "Atak hakerski na Orlen. Źródła mówią o wojnie hybrydowej",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T14:28:30.596Z"
+    "updatedAt": "2026-12-18T19:20:56.609Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-18T18:06:49.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTHRpSngxVElsYUpoS3hkVjBhZXlSY2dXR2lielhYU0RpeVhwS0NwdGJySjlDb05yRlZoOGxyeHN6dTNRVG1QMktUVTlTQ09DOWMzSWZWVVdBQjNuZGFsREFlcTIxQjkwS3RwRVhQR2RBNUJGZVJ4UXUtSDhiUlg2d1NZb3NpQkF4MUNFMV80U0NkcUpabHhSZzBBR2lqeEtmdzAzTFpBZjgyc0VERi0tbGdaMHFNX2ZQYzlPMjZocHlwdXV5NTRsd1lMMTZoMG9RUGxSYzhoeUVPdmtrVmJhMlE2T1htQmZDanM5dFZwQVlrSHJZSU11WjNDZy1PQk9SeGd4NlZldjVuQXZWb0MxbGwwV29tUGg4aGVPb3dRQV96VkN0OXRLaE1oUWhvTTdxMUk4WtIBugJBVV95cUxOY1phMl82d1FXR25DaWwzQWlEb0JTNHJubkdwUHY5Y19KelhFemlDR2YtTVRsdWJyZHF3X2UxNGZZLThSU0ZaYWlRTXVXYlVEdzZMTjdRNDIzZjBHdklfbXdiaDl3ZlV6Qjlva2tvUEw2ZGxYU2NHakRPN1VEd1Y2cDZpbU1yZjJSWHRqZ1VSYmJQNzFoR1M2WVJ1Ry13VDh4emRlSmpUaTY2RThKbHBIWjUzU0k2dEhmSzh3RUZjWVlOZGs5WVNfZ2pvb2Y3SS1zMXU4dHp3RUpJTVF1VWZWSlkxY1R0bU5nLVBBUUltczJvN191cWVDUkZzV0ktajVoRVEzdkNSMDdoLXE4YkR2Nk9acWFsRTVvT254cjR6Z3BuUEJHeE9RRktrWmhWMFBhNGhLaDhCbGhZZw?oc=5",
+        "title": "US power outage alert: 60mph winds threaten widespread blackouts this weekend - which states could be affe",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T16:32:50.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "SC Media",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVDVnNXczOEF4WE4xTldxd29yTjhYNmxoTTVRVmFwb0Z0bU9pd1Q4a1F5OXNIVDA2dTdRNE9VR09NazNOdUFJNTZVRGxwQXRWVWlFdU4waXQwdjhfRXFzbGY2QVo5TWNudDdnM21sZEV4MTZOc1hXNkdwR0U2dVk?oc=5",
+        "title": "Polish energy giant Orlen hit by cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T14:57:12.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "London Business News",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGRKSG9nUjhPb2Q4VnpsRGRDTk14YTRfXzNLVEtNbk1OX19kbXN6SlNuWkxDYXVBZzhYcEdRUFI2TTZBMDJMc3lQS3JZUXBmcG83WFd5bEZ5Rl9aZ1VMMTRzX1FEM3ZnS1l5d3dYMXNBMVJxZ1Q3am1PZUhWaDNzdzl0U0t1bjhFaGg5QjZRcG4zZl91QTBEQ0p3VXpqTTBEaWREUnRNU3BBZnk2akhuWDVhWkg1bkNiRy15TFdsWExOaEZnRFRWV3RnQ0FpWmdURUE?oc=5",
+        "title": "‘I will press the button’: Putin’s ally threatens missile strike on NATO as Kremlin vows military expansion",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T11:23:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EnergyNow.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-18T10:59:04.000Z",
         "cat": "security",
@@ -220,16 +260,6 @@
         "source": "UNITED24 Media",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnNNdkpkYkk5bGhOeUxBZkltaVllOGhjc2NpUkFWR3ZNbm5CLVVxRUo2NUxLeUdtVEs4b1RLS2tkalRTUjliby12VFFTT0E2OTdmZUZqcWFzTEExbFkxZ3pjT29yNlk1czNubmZxbW1mRkJhNFY1cmtBY29lUDhFeDNnMlJsRHBYSmdvcXNpTXVxVmpFd2RHTE4wZlpFMGFQYVRDS3JacXpmenV2R3p6TkFJRzVFQnRTZFZOUzY2TVJNRTBsQ3EwcGhUVmFBUmpBLTlJUzh5WDZINEE?oc=5",
         "title": "Ukrainian Drone Strike Halts Plant for Four Months—Disrupting 250 Iskander-M and All Yars Orders",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T09:43:55.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Intelligent CISO",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQTdYbFg2THZWN0JnTjRKY1dSN0dYR3M5U0ljM1JJamE5VWZNWmg2VFBFTE1ueDVwU2h4NWZXOWlHZWF4YkJwa3dvSk1Rd0Vfb2FNODJTcFNCMDNHSzZSbGpDdnNKWDhGSGpYVHhtSjVWdkdGcDUxcWJ3SHNqeVpCQ0xEckJGZVpTSW9MX0liczg1QnQyVGdZakUyQ2xEV1o1S0N2bDNmdnktTG5NT1ZjYW40NllBS09hVl9hYmh3?oc=5",
-        "title": "European energy giant Orlen maintains refinery operations despite cyberattack",
         "official": false,
         "forYou": ""
       },
@@ -290,16 +320,6 @@
         "source": "FTN news",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFdfLVlCLUNBMWxQX1Foc1BQc29rOTlPYWhEbHRFRWJfeG9MNE5zNDUwbzJ4NDVzdmtCSUFlS2hqU1A2VTBzYUVyZzVwMVhDX2QxSzBxR2F5SzR3cllKMjVqRWRZc29wR3UweGFMSjIzaHZTVG96MkhoWVlZNTFUT1c1aGtsOU5IOEhJeUJzbTd1d1M2emR3T3lPbmpuSlRlYXg2dXVPUXlZbHREVWFIenlLajFrQQ?oc=5",
         "title": "Spain’s Airport Operator Aena Suffers Cyberattack, Warns Customers of Fraud",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T14:03:28.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
         "official": false,
         "forYou": ""
       },
@@ -392,28 +412,8 @@
         "title": "Countering Ransomware: Government Interventions, 1989–2026",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T01:28:32.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "KOMO",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaHpLLWN5eFhoamM1akg2QlNBbENDMmUwUzlxanc3dnY1T1VfbnZaMnBUOVh6MFB0QURQMHhQYWlYNzFIMjIwS3Q3dWhfSzRENkRVOFFJWDZnM3ZfYjUtU09KTTRWa3F6cDBHMHBxc0U0Qk56YWdscXdvMFZMUk5yV2NtNzlYRjZYYVRlQTljQWd3Nkl1V0VHZlhKV2VKNkRGTkdNek4ybnJBS2xYLVFGUXdpNENXcXV6U2F6OWJTaUI0MjBRM29RUm5NLUpqZGI0Tll5cTd4U3poeFRKSTFFZXZvcFd0Y29uTmd5aW1CMzEwZ0tOa1JEUGFBemZCVFI5WkRtbGpQS0E5SndncDBlejFBRnNEdw?oc=5",
-        "title": "20 years later: Remembering the deadly 2006 windstorm that hit Western Washington",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T00:04:57.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ИФЗ РАН",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUU44OHZTb2piUng3N3prUnFSSDczczJmMHBIQm53TTF1b2ZVa1lvNVM5SGFQRVpwU2tja3o3WU1Vd09KMHA2eDlsUTRIMVFhZlpiMUZTeE1obHJBbk0wTmlBSTR3dHl2cDdxVTZiM1N4N3dRTDZ5RmYwdW55aEdvLWpGcV91Zw?oc=5",
-        "title": "What The Kyiv Ballistic Missile Strike Really Means For Air Defense",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T14:30:35.092Z"
+    "updatedAt": "2026-12-18T19:22:41.469Z"
   }
 }
