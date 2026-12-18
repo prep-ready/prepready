@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-18T07:20:20.871Z",
-    "score": 42,
-    "delta7": -3,
+    "updatedAt": "2026-12-18T14:28:30.592Z",
+    "score": 45,
+    "delta7": 0,
     "ago30": 24,
     "history": [
       24,
@@ -36,7 +36,7 @@
       40,
       32,
       30,
-      42
+      45
     ],
     "components": [
       {
@@ -86,7 +86,7 @@
           84,
           57,
           61,
-          58
+          59
         ],
         "stale": false
       },
@@ -152,7 +152,7 @@
         "id": "health",
         "name": "Zdrowie publiczne",
         "weight": 10,
-        "value": 27,
+        "value": 12,
         "sources": "ECDC",
         "trend": [
           42,
@@ -162,7 +162,7 @@
           42,
           42,
           27,
-          27
+          12
         ],
         "mode": "auto",
         "raw": [],
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 62,
+        "value": 95,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           67,
@@ -182,7 +182,7 @@
           62,
           62,
           59,
-          62
+          95
         ],
         "mode": "auto",
         "raw": [
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-18T07:22:32.180Z",
-    "score": 37,
-    "delta7": -1,
+    "updatedAt": "2026-12-18T14:30:35.091Z",
+    "score": 42,
+    "delta7": 4,
     "ago30": 29,
     "history": [
       29,
@@ -289,14 +289,14 @@
       48,
       53,
       39,
-      37
+      42
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 50,
+        "value": 69,
         "sources": "GDELT · Google News",
         "trend": [
           38,
@@ -306,7 +306,7 @@
           66,
           79,
           50,
-          50
+          69
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           45,
           59,
           57,
-          50
+          47
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 34,
+        "value": 35,
         "sources": "Google News",
         "trend": [
           37,
@@ -375,7 +375,7 @@
           36,
           40,
           20,
-          34
+          35
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           53,
           60,
           37,
-          50
+          52
         ],
         "stale": false
       },
@@ -436,7 +436,7 @@
         "id": "health",
         "name": "Public health",
         "weight": 10,
-        "value": 20,
+        "value": 12,
         "sources": "ECDC",
         "trend": [
           28,
@@ -446,7 +446,7 @@
           28,
           28,
           20,
-          20
+          12
         ],
         "mode": "auto",
         "raw": [],
@@ -499,7 +499,7 @@
           78,
           42,
           80,
-          55
+          56
         ],
         "stale": false
       }
