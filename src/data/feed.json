@@ -4,6 +4,60 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-18T06:59:30.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON3MtOG5sV0gwenlpeU5YT2hOYnZqeExxakVNc2piaXlRTXhwRWlOdWtQQVltTHVtQ2dWX0U4a29ZMDh0T2F3OV9INmpFTkJsWFF6UDdsekxEZ0RKZHZ1WGhXQnQ0bVRxRjBwRnlHV01PdWM1NUFiWjZpMmphMnljc1FFa2M2SUFOcWk1ckZfaU4yNTNSOHA4S0lZZ1JEam0ydHNVRVM1Ym1HZmJPLVhn?oc=5",
+        "title": "Zatrucie tlenkiem węgla w Krakowie, pięć osób w szpitalu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T06:08:52.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcF9JYnBMR1Z4MVBPOFFtdUhnVmpENXduT2xpRndzbGszbkgxWFMxMGl2WnkwNUo2WGVCdjBRSXQxXzIxZk1aUzY2TjRoSWVNUE1NR1ZVY0NGU1dEaVFMYzkta1BjTmtvLU5qX2dkc2YzYlVUSllEWUpUNXRNMEwwbTdEV09QaWJ3MUd5NFQ4a2FSejc1Q3NEVUNPR08tVjhqUm9uOUJaVnRLcFZNZkhGZTJ5YVJNeW0zeWEyTklhcFB5WmFhQTQ4RFF3?oc=5",
+        "title": "Harry Marchant chciał odnaleźć człowieka, któremu zawdzięcza życie. Udało się",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T04:58:47.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFNNZ09sQ01XYkZnQTU0N1pfVVNCLW9Ob3BnWmVOOXlialdyQlRVRUJYZzUwQnFvTDF2b1pNalJUbmY0YW5jMERGZk5fWFlLbk9ubXMtbFBDTERIOVhNR284LWEtT3FTTl9ISzROajRkbUdjUEhqYUVRM1o0b3o2VFJ4TnZVYjk3UlJ6OGlnMXFwZzhuOEh5dVBVSHhIMU5GR1hSQ3k3LXBwMENWLWRxN211MFNwQQ?oc=5",
+        "title": "Łukaszenko mówi o Polsce. Kellogg krytykuje następców. Podsumowanie nocy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T04:31:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0ZDMnJlNkxhOTJyTXM1TWNGQ1UxaDhlOF9TQzRMRXI5QW10NkFfcm9VSU1qeTBCalB5OEhIZ0hSaGNueEdBRTFIS0RtZnYwcThqa3Y0RzUxYjhibEE2bk9FTExrSDRxd09VZ0xPRFpZMzFjTkdaalp2M3dIN3ljZWU0WXN2Q1Q1bk9iaTAtNWE0UWMwLWZab1RBaU1pZ2JQMnhKNXRadC1SRy03VmptbWZuaVJLUWpMSHFIVG8zREdaTXFj?oc=5",
+        "title": "Miliony strat w Radomiu, miliard zysku w grupie PPL. Wiceprezes ujawnia plany",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T04:04:28.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazBBRGZNTUU2bWY4TVhvQjJDaEY1SWtaTWd2SUFjcmM2T1ZDRmZDTXl1RTdmVzBwcVlvLVM2WTU5emE1b3VyTDJLNEdLcHo2NWNHSC1PaXc2ZjJkRE9fai1UQldNRGNLRjVWd0c2TE05MW9TVnRSYzEtaGtYUVNIal9ma0ZjT3RmcVZ4ZGM1VHg1QkZVYWRYSFdCdGhIU3ZDRFBB?oc=5",
+        "title": "Rakieta uszkodziła ich dom. Rodzina odebrała klucze do nowego",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-18T00:24:41.000Z",
         "cat": "security",
         "sev": 2,
@@ -12,6 +66,16 @@
         "title": "Śledczy weszli do fabryki po wybuchach w Serbii. Zabezpieczyli serwery",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-17T22:30:00.000Z",
+        "cat": "weather",
+        "sev": 3,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-17T22:30:00.000Z",
@@ -154,84 +218,30 @@
         "title": "Kaczyński zapowiada rozprawę z Polską. Własne wojsko, własne elity, dożywocie dla wrogów",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T20:48:27.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1B5Rm5RSDJLZW9KY2VFZXpqaWVjNnV5blJJcnNGcTNTSVJ1Z2dnbVVkVHU3OUtHM2JBVWJpS01tcGxYRjd0S2FJQkdSRHRyTDRDcml6OGp6MU1tZzFrRzJKYnBQT3Z3dTUxaWc4eUowUVlpWVl2NnNiTHdpYzRUUEl1cTFTUHcwLVJLWmJrWnpONDNzOUZheU9EekdoZzNjN21QUDVITGwtVGM?oc=5",
-        "title": "Izraelskie wojsko ostrzelało posterunek ONZ. Są ofiary śmiertelne",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T19:48:22.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGF6S0pwV1Uta0djOTc2WU9WLTdTTlpVcll3SzF2N19EN1JCQ1pJQU9qVnBobGRvNWJndmtoNEpHZHJSZ1pDUmRqOFR2eGJ0VTlSNDhONTBFUFcwZ3BhMlJLMUxObWJEUzh0bnBlYXl6MXlveGVEWWJkOUtrTWRRbWRBczRoSWU1emFnVE5EdFdKT19IR3BMS2tNQ1FmdUFKdll2THktUTdPSGM3NmF4b2EzN0dmNmdlRHc?oc=5",
-        "title": "Artyleria z wyraźnym wzmocnieniem. Wojsko Polskie dostało więcej Krabów, niż zakładano",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T16:03:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZFE2UW92ZFdTLVc1ODQ1TkItdUhsSkdJd3M4Y3ZkTFpHTDJ5MnplN0hnM3FNaXAxeFdaVVMxWER6TGNYQUdEdkswclppRS0ydmhRaFlYbDF6bVY5OU9BVF95QzJYTWlKUHUwSjhQOUhYMlNGV1BxUlNTT05TdjhFanl4WDdGUHR5bHRRdWs5cXJRT3dkdlh3bkpBd3FsWWVfREVHbUxSQXdYNjVYTF96dkM0d0dIQmZQWWVTNHl3Zk5JUTdNRE9hUWZOWEd1emMxUnlWV1BOclZfS3BKa3ROaHhB?oc=5",
-        "title": "Nie tylko Polska ma dylemat. Rumuni strącili balon rakietą za 750 tys. dolarów",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-16T15:47:33.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVBjNVg5NWVLUVVibU9SbFN3THdhVjhfeWNWUV9LbmV6V2FSSjNsU2VoY3dXM3ZqemQ2MEtLVWgweExPWFVaT3E1ZTJ5NURPc1U4LUtvSk93NmljR2xqZkFFUG55RVQzcUN3dW1fbkw0NUJ3LTdEMFdkNUExYTlZeVduVlZ3VmNRQXd0V29ienFhQmRWdXFLNmk5Y0pIcVg4d3RTVjhn?oc=5",
-        "title": "Pożar hali w Żelechowie. Pilny apel do mieszkańców. \"Szkodliwe substancje\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T11:31:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-16T11:15:10.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjVEU3NHY0M3dUdsTTRaOTdFaEtRU2JOTnRCLWR1WGFOeUIycC1mcVQyZWdiUl9Fa1pENWp6bHY5RzJ5NGg4aFJZaThJZXp2UUFZQnhzazQ2eXNuTWwxV1BLZEg2TXJBSXF1SFdSSG5yZlJaMUVnWGkzQlozRXI4NW5BOFpHN004bkN5UEh2VVZaTGdfNmRwNGktcHNhLTg?oc=5",
-        "title": "Jest oskarżony o sabotaż i dywersję. \"Robiłem to, by dostać pieniądze\"",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T01:05:38.642Z"
+    "updatedAt": "2026-12-18T07:20:20.875Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-18T00:38:06.000Z",
+        "at": "2026-12-18T06:38:06.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Social News XYZ",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjFTc2hEUXp1eDBveG0yTmd2X1YzdVFuR0x2TmVsQXNRc0dtNGRsTEFKRDZlWUU4d2FmWGVPVjdvYUZDX3FGdzlaLTlsOTNKNDFOREtwSEdpN28zS0hyNEFlM3E5aEV3dFlVdDRJYTJHUndxWUZzQ2dHN2RmYUlLS29NQlBLWU8tNV9BaWJvXzlIRENfT1dxUGJpNkN1TTViTE1fQURZQ2sySDBXMFMwbUFMRmIxNUZZSUM5NEZQS3ZqZG1TWGFIdnRB0gHKAUFVX3lxTE1uMVNzaERRenV4MG94bTJOZ3ZfVjN1UW5HTHZOZWxBc1FzR200ZGxMQUpENmVZRTh3YWZYZU9WN29hRkNfcUZ3OVotOWw5M0o0MU5ES3BIR2k3bzNLSHI0QWUzcTloRXd0WVV0NElhMkdSd3FZRnNDZ0c3ZGZhSUtLb01CUEtZTy01X0FpYm9fOUhEQ19PV3FQYmk2Q3VNNWJMTV9BRFlDazJIMFcwUzBtQUxGYjE1RllJQzk0RlBLdmpkbVNYYUh2dEE?oc=5",
         "title": "Nigeria hit by nationwide blackout as national grid collapses, power output falls 97 percent",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T06:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defense Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUlExckxzS2lYRmtBZ3ZuRjdoYkpaSU04Z3JzY1hsZjc1QXRuY0E0SUNFTTBmazJESWxPN1NzSUtkTS1tN0tCTi1IUnowRVI0Nmo0N2NPd0QtY3VtTW1rVkVYYUV6ZVk5bFp6VjJxdXRVb1k5ZG1GVXkyM2U3V1cyWDBoMnZuZ0RfN3VMWG05bHQxRWxBQk8xS2VCZ1U0UHdiM3E5XzdCVThSeEhmRjc3ckFqRFBiV0VyLVhwWFRyOHRyMzNrdkN4UW93S3FLRk4x?oc=5",
+        "title": "Ukraine’s Strike on the Morozov Plant Hits More Than a Factory - It Hits Russia’s Missile Timetable",
         "official": false,
         "forYou": ""
       },
@@ -256,16 +266,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-17T20:03:53.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Kyiv Independent",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5?oc=5",
-        "title": "Ukraine disrupts production of 250 Russian Iskander missiles, all planned Yars missiles, General Staff says",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-17T15:43:35.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -282,16 +282,6 @@
         "source": "EnergyNow.com",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
         "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T10:27:51.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Dagens.com",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOenVBUUpxR09EdGdDUVFieHVWa0x6MkotdThPamhWRjJ3bmVEMnNhSXg0SUlhS3liZVBPYUU5U1VpZGdIb29KUGJhM1E3SFFXaGNXSFVDdnFtUzk5R01uTGQtMG5CM3p2R2d6VWtIemFxc2w1dkpxa1Z5Sk9wU2laTEUzMzVUalk?oc=5",
-        "title": "Russian strike kills entire family in central Ukraine",
         "official": false,
         "forYou": ""
       },
@@ -424,8 +414,18 @@
         "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-15T09:59:35.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "ECDC",
+        "url": "https://www.ecdc.europa.eu/en/news-events/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle",
+        "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
+        "official": true,
+        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       }
     ],
-    "updatedAt": "2026-12-18T01:07:45.187Z"
+    "updatedAt": "2026-12-18T07:22:32.181Z"
   }
 }
