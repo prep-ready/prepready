@@ -24,6 +24,16 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-18T16:38:11.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGZTTVlzVEJBSC1mZDlYS0N6dUl0Y1hIYTBYZHFjV0FuMU5TNEg1UFBHUjlqaDh2WEROUm5BZ0VTZjJBLWpjZXNDVy16WFhUQ2pmeTVnMHpBNzlMcHJldjlhRmdQSnh6TXpaZ2M2aG9qdWV1QnJGZzlPd2xzR0xzZEJEcmpwbmU0elJJNFFWX3J0akN2SmlrQm1CU1RjSVdubV82dHRPajNvMWxJQVlUMGgyTldFZW56Wnc1SmZwMFhXNEF1bjZMSUZqNA?oc=5",
+        "title": "Z serwisów zniknęły niektóre treści sprawcy zamachu. Śledczy proszą o pomoc władze Irlandii",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-18T13:59:57.000Z",
         "cat": "security",
         "sev": 2,
@@ -196,19 +206,9 @@
         "title": "Przeżył zamach w Krakowie. Teraz szuka Polaka, który uratował mu życie",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-17T12:46:37.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0NONlNlaFhGZndXTnluR0xCZnV6RmpoS2E3ckY0NW5ibnRtN0Zma3FtS3RqM1BERDRzZERDZnYtaV82QkkwaGJjRmpkcEV3eXRHX1lqT2o0aFBfYndTa1g0cXUzS0d1UWNYRUN3c3RVNmh5cXBuNWVWMVVpUHNUd1lDVGFmamo3ZDNaTUVJM00?oc=5",
-        "title": "PGZ ujawnia dane. Wiadomo ile Homarów-K dostało wojsko",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T19:20:56.609Z"
+    "updatedAt": "2026-12-18T23:11:24.323Z"
   },
   "en": {
     "sample": false,
@@ -238,7 +238,7 @@
         "cat": "security",
         "sev": 2,
         "source": "London Business News",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGRKSG9nUjhPb2Q4VnpsRGRDTk14YTRfXzNLVEtNbk1OX19kbXN6SlNuWkxDYXVBZzhYcEdRUFI2TTZBMDJMc3lQS3JZUXBmcG83WFd5bEZ5Rl9aZ1VMMTRzX1FEM3ZnS1l5d3dYMXNBMVJxZ1Q3am1PZUhWaDNzdzl0U0t1bjhFaGg5QjZRcG4zZl91QTBEQ0p3VXpqTTBEaWREUnRNU3BBZnk2akhuWDVhWkg1bkNiRy15TFdsWExOaEZnRFRWV3RnQ0FpWmdURUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiSHRKMGZwQ1ZnMG8wXzhsVldzV0pMY1V4VXZlMl9qSmZYdlBpZHNYZVhBQ3dCQ1NuMERFMENYMzA2T0gxX0ZyakExZnZzTmFCRGFj?oc=5",
         "title": "‘I will press the button’: Putin’s ally threatens missile strike on NATO as Kremlin vows military expansion",
         "official": false,
         "forYou": ""
@@ -414,6 +414,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T19:22:41.469Z"
+    "updatedAt": "2026-12-18T23:13:36.395Z"
   }
 }

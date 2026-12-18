@@ -2,7 +2,7 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-18T19:20:56.604Z",
+    "updatedAt": "2026-12-18T23:11:24.319Z",
     "score": 31,
     "delta7": -14,
     "ago30": 24,
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 74,
+        "value": 73,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           67,
@@ -182,7 +182,7 @@
           62,
           62,
           59,
-          74
+          73
         ],
         "mode": "auto",
         "raw": [
@@ -215,7 +215,7 @@
           57,
           62,
           58,
-          98
+          97
         ],
         "stale": false
       }
@@ -255,7 +255,7 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-18T19:22:41.469Z",
+    "updatedAt": "2026-12-18T23:13:36.395Z",
     "score": 36,
     "delta7": -2,
     "ago30": 29,
