@@ -4,7 +4,7 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-19T07:51:27.000Z",
+        "at": "2026-12-19T13:56:22.000Z",
         "cat": "safety",
         "sev": 2,
         "source": "Polskie Radio 24",
@@ -15,6 +15,64 @@
         "guide": {
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T12:00:01.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVBOT25CVGdQZGZXdzBuMkJuZDYtQ0JYNlJObUNGRjVqaHFhcDdFU0JUR0ZoazlMaHIwOUZfZFR3S0dOa3RSdmNOOE9IM19ldXp0bUhhZUxmbHRwSG9Pc0FrNG5BNjJJeFFnRERkNUJTT3JuMHEyWUExbjVrRV9KZXRjMmVrV1VRU3BnMzN1aWlfU05lN1BPTHJn?oc=5",
+        "title": "Polski dron dalekiego zasięgu wygrał testy. PGZ liczy na kontrakt",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-19T11:53:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-19T10:42:41.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Business Insider Polska",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzVmMi1ZQ095M1gtd2F3MklqY3YxT1p1VDBJaVRkRFhyZjVDZzlmMFNCT0EyTmY3MjIybU1iVnVYYjFseFluOXZYSlN4VjhKM3g2UDlIZTUxNkoyaENrRFY4cjQyaU5PUlZfU0dfcHdxX0FOQzQ0Z3pxUFFQQjdzY3B3WGo3OFZ5VzZJSUxyVUVUZUJ3akwtdmhWbjVyY1VSeDRWZFZUT2NPOFNzb3JNR1dFZzlHN3BFOFE?oc=5",
+        "title": "Zakład lotniczy Safran w ogniu. Dym nad miejscowością Molsheim",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T09:56:49.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjRkRmdmWF9UWEpQd01CS1N5LUZidlpEbmFoZk44dUR6YXlKVmhkVG85ZWowVnVSUXF0MG5CazBKRkZyc2pkdzZEeXNOSlpwWUhob2pFbG9fZlBYWUhnYlhMT0VUQnlTU2NYZlBlSDhzc2QyMF9GRXJDN214Qm90WHdaQTdkTWc0V0V0N3FUVzVnYXEwZXVwb3FVYlc0WXV2Z1k4cnhnUQ?oc=5",
+        "title": "Pilny komunikat GIS. Wykryto groźną bakterię w filetach śledziowych",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T09:45:29.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOEZMa1YzTGlQdDhQenRPQ3hCejJsazZISWZjM0NBM1N1VTJITmdwNEhCTkxBLWhfN1ljRHlJb2ZWNW1lcmN1OXE0QVpqU0hyWjdGaHozNFBKS05uMU1yMFNrMmhXYlZxRjcwUlpRWlhGYkRBMGNVZGVwQ2w3ekY3WnQ4ZnFTeG13MXpMVUF6N1hER3M?oc=5",
+        "title": "Niewybuch u podnóża Monte Cassino. Ewakuacja tysięcy ludzi",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
         }
       },
       {
@@ -164,74 +222,60 @@
         "title": "\"Już wystarczy jednych świąt poza domem\". Rodzina z Wyryk-Woli odebrała klucze",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T10:55:55.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWVNdDdKRUdiNG0yZV85dmhyLTNsS0Vvb3Q4YUU3U0Myc3d1TElVaFZmVmZVV2dRR0NvMFBlX0x0ZTgwZWlGM29falBxUnZrQTZWQlFtZmxYWHI4aUcxcWxqMnZ5dzhyVHFrRjVQVXRWZzcwM1pNNHhuWVEybVFDWTROWnQ2RnQ4U3RvU2xLSGtSVXh4d25XQWZlTWtCYWFYaGp6S3ZOVTVVNW1zbkFWa0stVUhrNHJwbjZRV3BR?oc=5",
-        "title": "Dziewięć radiowozów, dron i pies tropiący. Niecodzienny pościg za kierowcą w Pile",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-18T09:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-154243/",
-        "title": "Podatności w oprogramowaniu Sinocare iCan i3 CGM",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-18T06:59:30.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON3MtOG5sV0gwenlpeU5YT2hOYnZqeExxakVNc2piaXlRTXhwRWlOdWtQQVltTHVtQ2dWX0U4a29ZMDh0T2F3OV9INmpFTkJsWFF6UDdsekxEZ0RKZHZ1WGhXQnQ0bVRxRjBwRnlHV01PdWM1NUFiWjZpMmphMnljc1FFa2M2SUFOcWk1ckZfaU4yNTNSOHA4S0lZZ1JEam0ydHNVRVM1Ym1HZmJPLVhn?oc=5",
-        "title": "Zatrucie tlenkiem węgla w Krakowie, pięć osób w szpitalu",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T06:08:52.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcF9JYnBMR1Z4MVBPOFFtdUhnVmpENXduT2xpRndzbGszbkgxWFMxMGl2WnkwNUo2WGVCdjBRSXQxXzIxZk1aUzY2TjRoSWVNUE1NR1ZVY0NGU1dEaVFMYzkta1BjTmtvLU5qX2dkc2YzYlVUSllEWUpUNXRNMEwwbTdEV09QaWJ3MUd5NFQ4a2FSejc1Q3NEVUNPR08tVjhqUm9uOUJaVnRLcFZNZkhGZTJ5YVJNeW0zeWEyTklhcFB5WmFhQTQ4RFF3?oc=5",
-        "title": "Harry Marchant chciał odnaleźć człowieka, któremu zawdzięcza życie. Udało się",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T04:58:47.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFNNZ09sQ01XYkZnQTU0N1pfVVNCLW9Ob3BnWmVOOXlialdyQlRVRUJYZzUwQnFvTDF2b1pNalJUbmY0YW5jMERGZk5fWFlLbk9ubXMtbFBDTERIOVhNR284LWEtT3FTTl9ISzROajRkbUdjUEhqYUVRM1o0b3o2VFJ4TnZVYjk3UlJ6OGlnMXFwZzhuOEh5dVBVSHhIMU5GR1hSQ3k3LXBwMENWLWRxN211MFNwQQ?oc=5",
-        "title": "Łukaszenko mówi o Polsce. Kellogg krytykuje następców. Podsumowanie nocy",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T08:43:07.179Z"
+    "updatedAt": "2026-12-19T14:45:54.796Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-19T07:55:50.000Z",
+        "at": "2026-12-19T12:41:07.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Peoples Gazette Nigeria",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
         "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T11:41:23.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "ET Now",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQ1BIcnpCeFlqMHBITDNsWHhpOUZIeDJpY3djdG9yMnFfeVJRVjktWnJzZi1zaWk4QXlQaHA4TjRCUlpRbUZ2ZU1nRTE4U3Q3VHlSODBHRjJ5U3EtVFYweEZQa3dNOHlGaXlYd1VNVGRuT2R6LW9CYWgxdjN2dEdkaV9tR1c4amU1eWF1ZGthX3dxcFJPZ2tySk1EVDFIa2lxenBBbm1FR0QtYnRmUFNPVnNlbGZOb3VmN1p6ZEtzSWtSQ1lwdENXMG9RT05PZWNSV2pUZmdsTWZEVzM2U1V5UzBubGk3OXVHVjZXNE5NTUlIZDFlQUIwWnJ0S0wzeEIteXBwR2JFaV9Oc1plZzdRRHpVTU40Z9IBmwJBVV95cUxQdWFxRDQ5TndxT0lWNDljZkdHdTdLX0lVX2J2Ylk2QlF6enNKdDZScFlLUzJ1Y3JHSGVLZGdoSjJqQzAwQ3VDTlRPYm84Z3dLM010TVVGZzZuWUowYU5nRG81YzlHUU1HZmVCN2dQZFJWbU03MURoaEthZk1YS3Y5QjNkUkE2YUtweVBSVjZuR2JQYUlUc3dTRFlIaHNpTWJrSFFSUmxOeHVBV09oV2RTSzMtZ0FfZlVRVUNqZ0YwS3A0TDc3RE5abWRLU0tSX0Q4WVNGendJT3JOUkNEQ3FSN0RJV1ZKVzZ0MGtMSXJrVnpVUHFfRVhXV19ZMHFTNV8xdnBzYVoyRXppTW45OE9iRmhlM3FWdzgwcXF3?oc=5",
+        "title": "From SBI to Tata Electronics and Kudankulam nuclear plant: India's biggest cybersecurity breaches and attacks in 2026",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T11:32:37.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNzUxYW1DQXFGR3RsYThFQ3UxMmhQZTIwNG44ZHI1VENmWWNLYjN4Rm5QWTVpY1Rpa2JHX0ZrTHgzaEFldnFXeXVqbk9YajVmdk1tZTQ2bkNSZksxNmtGYk0tQ20zeFg1UVVqUGlReVhUMFRnV3RXTVc2TmR1VTZXNmRMTFlqQUZOMlVITTlQaXowUVl2UkHSAZsBQVVfeXFMTTJ5Y050Vm52ZWFjTkhvQzd2eHpxMm9FbXVSVU9KOXp5eXJYQzBDbnFXdVh1MS1iWXVRQ2RUemJqdVNIa2FHakozaW1rTHh5dldHeF9hU1p3SmNYRFVUSW4zTHBpUmoxTWFFS0VTSDdOZVhTWUJ6aTN3UnFWN2d3SndMb3lKRmhUWExBZGQxQzIxdmdERElvd0xJbm8?oc=5",
+        "title": "Trump gives Ukraine OK to produce Patriot missiles as war with Russia drags on - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T09:29:53.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
+        "title": "How much is the war with Iran costing the US? - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T08:56:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Modern Ghana",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMml4c3VlbmtuX2VFMHBreFBCWVd3RjBYOTA0U2JpVHNLMEQyWkpuWGQ1ak52c1VncHlaTHEweEpxWE1EMjhJemZPUFNKaUE5elV5NlRMT2psQmZBdDB3YVFNRkJodEMzbC1iOFlOakNZZU9PaEJxY0ZXUE9IUkpDSEJYZjQ3RVhGR0RNWDBLRExLbXfSAZIBQVVfeXFMTnJ0cHA3MGdrdDhLY25iNG5VckpWWXVVbE1BemNwTkQ1M0FUR29pRzB4ZmNfQWRBQW1Zd2QwVXlXVHh1N0p4dGh5RUtvQm00bTdxWkNzdmo3MXZIOWladnNqVG1HSEFrTjZtMlJhU1JINFVJYWRucXJtZTh0WVB4bW5kSkJhSnlLN3FvSHhfbC1DNlE?oc=5",
+        "title": "Nuclear War Is Closer Than the World Thinks",
         "official": false,
         "forYou": ""
       },
@@ -326,16 +370,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-18T08:48:14.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The National",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-        "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-18T07:58:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -394,38 +428,8 @@
         "title": "Downed power line sparks fire, causes major power outage in Rehoboth Beach",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T22:45:45.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95cXN3MkhBSzZVMWhRR0JpdUZmRmxkMDZob0FfRHdQMXRJVEx0eXdEOHdhbzFsMmJ2TlhxRm5VVWV4Uy1veGlQcjd6MW5LMXE4NTZjZjljbUZnLWJtWTczbA?oc=5",
-        "title": "Drone warfare in the 21st century",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T21:37:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "KTRE",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHB2MllyaUh6UDZfam9Ua05NcEZjNDVGWFZZdFlZSXRmb2tUVU5kc2QwMWRad19Pd2Y1aUNnOGxLX2tjT1BfUTNDdEhBUk9WX0xISWpMdHhTZlJhaUltQ3dQVFJBVDIyREZBRVJmN0wycl9Xc1YybUNHejc5QmxSM3B2WHBKdGxEaDltM3dNeDRiVmlSWEJQddIBrAFBVV95cUxNVUhLa3luWXBfUUs0ZWJ3N0NYUkJsNjZFZ1gwRmIyT21MYW8ydDFlLXo2bkpqb3Fad3pPMldrUWhJTUFHbmwyRVpsRVRGLVNSRC1henJKZElzUldkMFZ2MkwwWXg3bmdZSXNyMXF3WHpBRE5CTVBGM2ptRXFjT0I5TE05S0xjalE4Y2JKdWJJZ0wwYUpDckpZZnlvVnY5WnBxV2hDMjB0T1paSnYw?oc=5",
-        "title": "‘Really long 11 months’: Nacogdoches hospital district nears end of cyberattack recovery",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T20:45:04.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "thefact.ng",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CNWdTeXpvRUVZTEFYMlZyZEtWNklUVnMwODNYdkhMMFNoSFNLUHRmcmxhVEF6UFJ2X3pmeVB1TnprdkQ4SXNBMnJIZzd5TUxsNVlhejRaaXo0ZFVCem9sYTlodjFad0tn?oc=5",
-        "title": "NISO Explains Nationwide Power Outage",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T08:44:27.690Z"
+    "updatedAt": "2026-12-19T14:48:02.797Z"
   }
 }
