@@ -4,14 +4,28 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-18T18:16:00.000Z",
-        "cat": "weather",
+        "at": "2026-12-19T01:22:50.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFZDMnRicGZhVVl3bnJlTndWT256MFlNWTZ3a0drYzJWZ2JWb2JieFUzWkpzV09INzB6Ml9GN3luMmtaa0M4X20ySk1FXzg0eERjak5WMEI1UXZfWmJVN21YYjNoSFpOVWdLQzJvTlM2RVhhYnM1RXNkN3JmOUxqNG9lSW92TW01eTdRb3pmdWI2UEVaQ053N0ZFTVdIRkx3RXNFblZhM1Q?oc=5",
+        "title": "Najpoważniejsza epidemia od 35 lat. USA walczą z groźną chorobą",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T00:13:37.000Z",
+        "cat": "safety",
         "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzBiZlBzTzN3eGhXMDFOakxSa3prZUpNM19DVFMyQ1dKT2ZZbEhtVHJRX0FCRVM3NThodkhCUFU3UXJRT3pIaGdYelpkLWxicWRVRVlGakQzd1JKYjBOMHBBLTYwZDhWdnU1VmJhanNJV3R3M0pVeGs5YkcwdVk5UXNvZjZOOTgxTWJfb1gyckMzeVc2S1Vwd2xsTUJyWnVmaFNjRFA5V3BVTkhweFE?oc=5",
+        "title": "Alert RCB dla Lubelszczyzny. \"Podniesiono gotowość Systemu Obrony Powietrznej\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
       },
       {
         "at": "2026-12-18T17:52:35.000Z",
@@ -108,6 +122,16 @@
         }
       },
       {
+        "at": "2026-12-18T10:14:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2026-12-18T09:55:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -186,29 +210,9 @@
         "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-17T16:30:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnJyZXhjSjBkSE5MQ2Z5ZHFqR0M1UmdaMjdBMFYtbnpQc1ZVblhxV3JOOTdpTlFHRkowLXJQUHBQS09ZQzBSckRpczh6N3Y3UHlNVTlOdlFXYkptR3RCZGlUVzI2MnlON0FKZnNTME1PQXZOX1BfUWhUX1NTUnNYZDRHR0c0OE5ERUZONV91RXB3VTQ0WnUyYkVtUkpFTVpkd01rcnR3N203ODNrSk92VGx2WFVpRUViNVBYb3NSVXh4WHpsTm5rcjM4ekxyUQ?oc=5",
-        "title": "Czarny czwartek w Gdyni. 17 grudnia 1970 r. wojsko otworzyło ogień do stoczniowców",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T13:17:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLWgxVlNSU243OUNkZGN5MUZhSHhwQm1sSHlNbWdvRlYxSWYwcmxFQVF6UmR3Z3cyRzdBTTdYLURoYXNVUnd3Z2VweUwxTThmMWJUdUdSY04zaVJZcW5YZnVIM2VrNVlaRVlBNFhnM2RrVjlnNnU3aEUza3hyUnE5ODN4T3l0OUExb0VjbTJGb1dGc2JQUlUtM25KTEN0d1hCWU5yRVo2dUU3TGY5WWFYQkNQMVhkaXNUcDdkZnRSM2lYNHdFeEszX3NRM3Q4VTJJN1hzaVkweTBxYVRzNHEwbWNFdmF3d1VFR0VQckJ3?oc=5",
-        "title": "Przeżył zamach w Krakowie. Teraz szuka Polaka, który uratował mu życie",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T23:11:24.323Z"
+    "updatedAt": "2026-12-19T02:45:57.430Z"
   },
   "en": {
     "sample": false,
@@ -220,6 +224,16 @@
         "source": "The Economic Times",
         "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTHRpSngxVElsYUpoS3hkVjBhZXlSY2dXR2lielhYU0RpeVhwS0NwdGJySjlDb05yRlZoOGxyeHN6dTNRVG1QMktUVTlTQ09DOWMzSWZWVVdBQjNuZGFsREFlcTIxQjkwS3RwRVhQR2RBNUJGZVJ4UXUtSDhiUlg2d1NZb3NpQkF4MUNFMV80U0NkcUpabHhSZzBBR2lqeEtmdzAzTFpBZjgyc0VERi0tbGdaMHFNX2ZQYzlPMjZocHlwdXV5NTRsd1lMMTZoMG9RUGxSYzhoeUVPdmtrVmJhMlE2T1htQmZDanM5dFZwQVlrSHJZSU11WjNDZy1PQk9SeGd4NlZldjVuQXZWb0MxbGwwV29tUGg4aGVPb3dRQV96VkN0OXRLaE1oUWhvTTdxMUk4WtIBugJBVV95cUxOY1phMl82d1FXR25DaWwzQWlEb0JTNHJubkdwUHY5Y19KelhFemlDR2YtTVRsdWJyZHF3X2UxNGZZLThSU0ZaYWlRTXVXYlVEdzZMTjdRNDIzZjBHdklfbXdiaDl3ZlV6Qjlva2tvUEw2ZGxYU2NHakRPN1VEd1Y2cDZpbU1yZjJSWHRqZ1VSYmJQNzFoR1M2WVJ1Ry13VDh4emRlSmpUaTY2RThKbHBIWjUzU0k2dEhmSzh3RUZjWVlOZGs5WVNfZ2pvb2Y3SS1zMXU4dHp3RUpJTVF1VWZWSlkxY1R0bU5nLVBBUUltczJvN191cWVDUkZzV0ktajVoRVEzdkNSMDdoLXE4YkR2Nk9acWFsRTVvT254cjR6Z3BuUEJHeE9RRktrWmhWMFBhNGhLaDhCbGhZZw?oc=5",
         "title": "US power outage alert: 60mph winds threaten widespread blackouts this weekend - which states could be affe",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T17:51:20.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVhLN2lkQ2ZiMlRwRWI2SlFQUzhXQVdxZFpRVnp1clRqMU5PdzB4ZVNzQXlOZl9uWlNXRjgtRXdXOHRPWDk4U2FqcWx1OHp3cmluZmlFN0VmSzVzRldKMUJrS2hCVHoyeFZaeGx0dURnSWpTZjNQUVFlT24yekFfRmU3enJvaUEyazFGS1VPejhnZFJNbXd1V0IwVXo2eUlNWWRpN3Vfd1JVazA?oc=5",
+        "title": "Ukraine Latest: At Least 18 Dead After Missile Strike on Mall",
         "official": false,
         "forYou": ""
       },
@@ -402,18 +416,8 @@
         "title": "AI attacks are now inevitable. Blackouts don’t have to be",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T11:05:58.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Royal United Services Institute (RUSI)",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNME5sLWhFRkh4YVVDVm13SDJDb3FLQklWUTF3dTFMR3NnOFZ1VldCNm41cXh1YmtwbUowM25ZNHk0NWk0MmNQeDhvR2NjNVVEc3lJa194MlAta2FvRW5GQUQzSGFlWG4zUS1SMDJOV3BaY19hR0dyX3ZtSlUyMlJfVnpEcHY4Qkp6Um12XzIyNEotVVU?oc=5",
-        "title": "Countering Ransomware: Government Interventions, 1989–2026",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-18T23:13:36.395Z"
+    "updatedAt": "2026-12-19T02:48:10.261Z"
   }
 }
