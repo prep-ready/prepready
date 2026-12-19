@@ -4,6 +4,58 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-19T21:20:17.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEhhckd5YXA3UjA5VXZhelRKN3NmRV9tWURxNGxkLWYtZ3JNRGZLYlMyb2FoUEswX1AxZnhfblhhdERVMFdlMllNVl9US2JPTFQtYS1HYmJWVkkzeUE2dGc3eVY0di1aWjlJUWcxQUptQTdHZ3VBdkhEQ1RUanJ5a2ZZR0ZEdmdvME9tRnMxa2pTOUFsNENKWA?oc=5",
+        "title": "Dron tuż przy polskiej granicy? Seria alarmów w rejonie Lwowa",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-19T20:05:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE9GNGJTR3Z3emR4Rm9abTRBQS15ZGd3cUJ0bFJxUWZ2TGxkNXBXOXpDTlpTenpsUlpZZmFtdFY3d3pNSFBhUi0teXNDTGw2MEUwRlZSQ1NiNklBS1BPQWlHMG1jM21KZWdpNUk1OUM2SjB0OG1keFZYWTZfeXNsbDE5NlRpR2stVmZRU3BETVNlS1RZLVkxNzhhRWJtdkd4QXFFSmNGdDFpcDR5dGJqVm1n?oc=5",
+        "title": "Rosyjski atak powietrzny na Ukrainę. Alert RCB w 14 powiatach na wschodzie Polski",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T19:57:30.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGdYOERZZEYtYXZxRENyd3ZEbGNQOTZhd0dnSy1YRjYwdWk5eGQ0OWtPSUt2UnpxMy1iZnRyZkxhdXd6c3BlZURmSmdJbnR5aWY0RFBSV0tsRi1KUWxuOGpEUmg3czhUcURJdDFkdmZFLTZUSVR0Qno4YWVtNDlDN01GUUwwMW1MekhSVTFKeVgwRW9ER0p5XzlXOFYxRXQzclo0aWdn?oc=5",
+        "title": "Alert RCB na Lubelszczyźnie i Podkarpaciu. Jest nowy komunikat, zagrożenie odwołane",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T19:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZXpneGlHdDNWV3lOSzF0dE9pME1iQWJCOE01RTJOVGR0RnN2em5CNEtRODc3aVRfMHJfWXpta3QyVmNTa25ZRmxVTmFlZVlwMEFHMGk0WUdRQU9icHZjbW1jelByajZRUGZJQ3BQZW02VW1MYzRWajJ2eFpnMVVXTmozb3BwNnF6dlUxMXk1MEZyUHVtOVN1aDUyRTdHQ1k?oc=5",
+        "title": "Wojsko Polskie dostało nowy sprzęt przed terminem. Ukraińcy komentują",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-19T16:56:06.000Z",
         "cat": "safety",
         "sev": 2,
@@ -18,32 +70,14 @@
         }
       },
       {
-        "at": "2026-12-19T16:46:21.000Z",
-        "cat": "safety",
+        "at": "2026-12-19T16:05:00.000Z",
+        "cat": "weather",
         "sev": 3,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDA4MHZIcVNtUVg0M3l3MldsMkhVTFVWVmpHTmNxNW1aRXBrSWhCak50QzVuaF9hNmpxdTRhWHdhcUNtTi1ocDk0bDg2bTZsSWdxU0ZibnpIclg0VE9WV3Btb3lKRVlMTFUwRlZ2UFVrVmJLSG40ZjU4amZyOHUzTEFuTXoxNk5tOHBPWFdELW9MeVhxMDV4aWw3eXpSeVRrSVQxam93b1hsVkl4YTNRVTNoZm5UbDJndnNqUnFpc3QzUElN?oc=5",
-        "title": "„Zagrożenie atakiem z powietrza”. Alert RCB dla dwóch województw, po 20 minutach go odwołano",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-19T16:38:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDAyQTFpbGdsNnJBU2lGRWMzUXo0bkF3ZEV1RGlHUTZ1U0J3Q2NLNkozU2V6T2tXaDhNTVVZNExGOUlhbkh3cjZqLU1keFlHS2FLTDVxREZCbl9oVnBzaDZ4ZmdKTE1id1NFTG1iLVhoSUllUmJUM0pKa3Zjb2p1WmhPUGc4blZ6OGIyS1d6Ul9kSFp4ekJUQzM1TlBsWlllUFV2NTYwTEQzNlVMajhqTHRn?oc=5",
-        "title": "Alert RCB: Rosyjski atak na Ukrainie. Lista powiatów objętych komunikatem",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-19T16:05:00.000Z",
@@ -200,43 +234,53 @@
         "title": "Z serwisów zniknęły niektóre treści sprawcy zamachu. Śledczy proszą o pomoc władze Irlandii",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T13:59:57.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNXNPTUVtamR2MVJDdUI1R2dMdmVHT1RzM280eThWUzExTkh2c285RmFOdmttTUt1T3MzeDhEWFphd2JwVThqUVd4OUhRSEZ5U2U0X05uMjN6OHJiRWlWeGVPakZrOU5JMWFOdHBRVUlUR0drUFFSV3o4eDhEMzRQNHdMUGQwZ0p5Sm9rRjZKZGVFcllSLXZxTHhGNkZQS3BPVC1aOUo2VjFzWEU?oc=5",
-        "title": "Niedźwiedzie u boku polskich Abramsów. \"Informacja z ostatniej chwili\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T13:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-132058/",
-        "title": "Podatność w oprogramowaniu Perfex CRM",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-18T13:29:01.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWk1YVzlaR29tcThlS3NFcW5PcUpuQ24zZTNVdF9jNjlPRUFJdkFlT3k4VFVLdTkwWXNDWXJDQlpPcVNURUdpSkhJajFZMjQ4c3pQdVcwc2ZtcklpZGJadENNSzUyWEVFdHotajFtZE5qWllUTTI3ZzF5YTBBU0M3R01aa3lIdlpMekFnYnhfLTdXUFJIWFlVWXR2aThyMWk5TGc?oc=5",
-        "title": "Strzelanina na plaży Bondi w Australii. Są wyniki śledztwa",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T18:56:50.215Z"
+    "updatedAt": "2026-12-19T22:38:00.343Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-19T21:36:22.000Z",
+        "cat": "disaster",
+        "sev": 3,
+        "source": "GDACS",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ",
+        "title": "Earthquake in Turkey (Orange alert)",
+        "official": true,
+        "forYou": "If you have family in the area, check in. Review your own evacuation plan."
+      },
+      {
+        "at": "2026-12-19T20:58:01.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Punch Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDEwV1MxbnpLdS13MHZFdUVhV1ZlLXY3U1JCVE11YWJaMXJycUtpbXZJRjVaMUlkTHRxOFJQWkhtZE5HLVE2eGJwOUZlV1FvdTNKTC1CWE1NR3VfOWppZUQtVXZMSXhQWWVUaElrdDI5Ql9mVVdudXU3UmFfTjAzSmJMQXc?oc=5",
+        "title": "Expert warns Nigeria to prepare for major cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T19:06:09.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
+        "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T18:23:46.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
+        "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-19T17:31:36.000Z",
         "cat": "cyber",
@@ -264,16 +308,6 @@
         "source": "Tasnim",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWs2TFh5S1NHSlhJSnc3NXh2VTQ1LVBjVzVZVUdRWU1HUXdodXV1S1Bhdm1Fa1ljTGdMN241NmhvRFIzUUxNSTlIMFBkQVJNRlJuMEpOZkhUZ3QzWGl0YWhiaWh6TUlMTFdOMkVFZkRZSEVFTzVxSW1nRTVNRmcwdmdycTBtcEJ3VGlCRUhlVXZXdWtBOGt0NWg3YWFmbi1JSzZMRDRUeFlaZ9IBrwFBVV95cUxPOG1Hd2lIdUtHa3V5aVdPajd1YzhCdVEzU1FiLVN4ODY5eW9ZOEwtMXFRakpHcjNXdHhtRV9KQU9ZWkxwNlc0N1JsVFFrTXVtVmpnc05peTdITU1DbGxVdzRVNDMwbjZNMmdVeFhqaF9kbXp1a1ZDZVpNZnl2UzlBTVdYd3B5eHM2UWswYWowODFKYWFfVjdEQ0ViQ3gwcUdqMkJKYmQySmZaOEtuSXZn?oc=5",
         "title": "Baqaei Links US Airman’s Suicide to Unlawful Iran War",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T12:41:07.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Peoples Gazette Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
-        "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
         "official": false,
         "forYou": ""
       },
@@ -406,38 +440,8 @@
         "title": "National power grid failure plunges much of Nigeria into darkness",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T07:58:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRTk3WWI5OE1La1Vrb3Q2VWtxcS1Vam52YnhrWE9iR25oMGc4TkV1VURmV0ZQQ1VIQ25PYmJGZVNxWDQwUTRrWDRTS3kxaGN6cmFLQ1p3T2NRVFNqWFZqUUQ3VkQ0TDFrYWwyb0RIMXpSNzY1WUc4VzBWNkRPSExRRnF5ME0zV1FIY0kyclQ4cDVXZkhjcGNyeDRLUDNVTzNJRE15YUF6Y3JwTngtcWpCaFdwNllsdmhybDNSMlFpUVNXQdIBtwFBVV95cUxPWlZodGZvR2Q0LUVCT2FkVTZCSmVzTGhzNzh0Z0drN1NXZkRhSms5bUtPRTB3dVpSSENEWk90ZTJUYUdDbnZvSlVEd3dHN0E2NUNjMVFENXRSSHByUnNaalk1VC1JemlPTU1fX0p5d2dPY3lGV2JLY0R1empxYnY0MEE2OTlzaHJycld3bFpUN080UW1ubE9aUWE4aUE4aHpwZTNfMzhZYzhTa1QxdmNhS1R1QTJNSGM?oc=5",
-        "title": "Crimean Bridge hit again, Russian occupation authorities confirm",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T00:02:32.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ?oc=5",
-        "title": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T20:51:39.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WIBC 93.1 FM",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
-        "title": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid?",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T18:58:25.325Z"
+    "updatedAt": "2026-12-19T22:39:46.501Z"
   }
 }
