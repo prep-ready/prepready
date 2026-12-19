@@ -4,6 +4,54 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-19T07:51:27.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVlJLXExWHAtMWRyN29qNVlyTDRHTXZPcTF6a1ROZk9xX1E3cUdUT2dEeDNKcDl6Vmc1YkNBdTBhZGdmT3lfMUdfYUp1Y3U2SnY0ZXZNNG9acjhCNlQzZjdubDJyTjFZNFVCXzAwNHlmbkV5Unc3VG5RVk9PVmpJcU12dGpIYkxOZjg0NkF0TjRnblFZamNfdW5MNThJWkQzQWZzQ1BJcmNLcGVWU1E?oc=5",
+        "title": "Alert RCB na 18 i 19 grudnia. W tych regionach grożą przerwy w dostawie prądu",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T07:30:36.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUS1PMW1qaFFoeGNrNzJVMTF5UXEySVc3Ri1FOUFneFhIR01VaDFycUFVcmtOcHM2RU1KWjJNbVNIU21aVmJ6ZXFlblUweEpXRGpKYUlOUEc1NHVaYUoyY2tHdGQ2YnpDclZISzVCVWVLQWl0TF91LU1Mc2VpMHpwNHA3RXpVU2RYa2N2SThWQWh2RFBFdlBmODJBakRoYVVESi1aZnVUNUdldWc?oc=5",
+        "title": "RCB rozesłało komunikaty. W sobotę mieszkańcy usłyszą syreny alarmowe",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/syreny-alarmowe/",
+          "label": "Sygnały syren alarmowych"
+        }
+      },
+      {
+        "at": "2026-12-19T06:26:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSS1CcTlrblo4a3JBNF9kc2hCbWZvcXRNdHh3NnZzMHBFaHJmbXdybTdwMXhIV2pnRDZCd1Nrdmg4OW9aX2RtSzJlbjVhMnM2WDByUUV4VXVLcWxEVWlCR0Z1MjR3NC1Sc2RWRHlNVjBsUVZteWFRRTdVSEE2RGc1bWxPWU10R19CaE0wemNwUEFUT3BTSWlyanA1M25hWkJLWUxn?oc=5",
+        "title": "Nowa broń Putina. Pocisk umożliwia atak na Europę strategicznymi głowicami jądrowymi",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T05:10:41.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWh2SlNuSjBsbXpadnNoVjBDaHdGYjhjT2VDZkprMW50OWp0ZWxxSlk4bllabmI2RkpYRmprTlN0MG9wVVFXWUxLWHhkTU9YR1pmaFRocWExZU5LMWo5Mk5mdkxmalRnYnQwS0syUUxxMkFwRWJLVFoxZFhCbmRBbDVKNDBRTTZEUTdQUW1LTTVUYXM?oc=5",
+        "title": "Niespokojna noc na Lubelszczyźnie. Trzy alerty RCB w ciągu jednej nocy",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-19T01:22:50.000Z",
         "cat": "health",
         "sev": 1,
@@ -26,6 +74,16 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
+      },
+      {
+        "at": "2026-12-18T18:16:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-18T17:52:35.000Z",
@@ -122,16 +180,6 @@
         }
       },
       {
-        "at": "2026-12-18T10:14:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
         "at": "2026-12-18T09:55:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -170,53 +218,53 @@
         "title": "Łukaszenko mówi o Polsce. Kellogg krytykuje następców. Podsumowanie nocy",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T04:31:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0ZDMnJlNkxhOTJyTXM1TWNGQ1UxaDhlOF9TQzRMRXI5QW10NkFfcm9VSU1qeTBCalB5OEhIZ0hSaGNueEdBRTFIS0RtZnYwcThqa3Y0RzUxYjhibEE2bk9FTExrSDRxd09VZ0xPRFpZMzFjTkdaalp2M3dIN3ljZWU0WXN2Q1Q1bk9iaTAtNWE0UWMwLWZab1RBaU1pZ2JQMnhKNXRadC1SRy03VmptbWZuaVJLUWpMSHFIVG8zREdaTXFj?oc=5",
-        "title": "Miliony strat w Radomiu, miliard zysku w grupie PPL. Wiceprezes ujawnia plany",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T00:24:41.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXdGNWFDek9NX0ZneEUzNURZMG1nS1J3VnIwRFpyY2pvQmp6OHN1SkM4a0h2NUlhSkFCUzV1ZHZla3JXNmR0TW9jWEY5U3dpcHExQWVSYUJtaTg0V2x6VGsxaVBfYXhQNXZudjNvMUFBMjQxM3A3T0hZcE9kOHBZcTU4c1NFWEtTaWlJMGVXVUZqSmg1dnFKNHVNVVUzbzRxV2c?oc=5",
-        "title": "Śledczy weszli do fabryki po wybuchach w Serbii. Zabezpieczyli serwery",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T22:30:00.000Z",
-        "cat": "weather",
-        "sev": 3,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-17T22:30:00.000Z",
-        "cat": "weather",
-        "sev": 3,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2026-12-19T02:45:57.430Z"
+    "updatedAt": "2026-12-19T08:43:07.179Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-19T07:55:50.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Peoples Gazette Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
+        "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T07:45:08.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Latest news from Azerbaijan",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJWVnhZc0d0ZEZnZVZZV2lKRlcyOUMtT0VGVXp1UFpUc19UOEwwUk1jeDZyb2JvdjZJQmFCVXN0S05xeUtUaFlPdXRhWnZkRWVCY3RXZm90MV9BVHN0OE1TX0xiM1NvNmRZMlJvSHNRRDBrVFd2a214bFptOUladHRKWi1UWFBhaXBqMkRoZHI?oc=5",
+        "title": "One killed, several injured in Russian attack on Ukraine's Cherkasy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T05:24:16.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "SOCRadar",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
+        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-18T22:14:25.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EnergyNow.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-18T18:06:49.000Z",
         "cat": "energy",
@@ -254,16 +302,6 @@
         "source": "London Business News",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiSHRKMGZwQ1ZnMG8wXzhsVldzV0pMY1V4VXZlMl9qSmZYdlBpZHNYZVhBQ3dCQ1NuMERFMENYMzA2T0gxX0ZyakExZnZzTmFCRGFj?oc=5",
         "title": "‘I will press the button’: Putin’s ally threatens missile strike on NATO as Kremlin vows military expansion",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T11:23:40.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
         "official": false,
         "forYou": ""
       },
@@ -386,38 +424,8 @@
         "title": "NISO Explains Nationwide Power Outage",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-16T19:35:28.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "MiGFlug",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTlFoQk00WHhaWkROLUlyRFpvTmRoMlROd1J1LXpxdTFWY0xYaEJid2dHSWlFYlV2VzRIcW1wUDhBclBUU25tNmQ1Mm9FS2FQT2pXR2xZSzN6T3o5YW0wY09fWl9lOFMzdG03LWo5b3JRbzdXQ2lNdVhUV0VtTkJYR3ZpblBjSVMxS2M5U0U5TVZ0MXlCYlE1Si1iOHNSYnk2SXc?oc=5",
-        "title": "Flamingo Missile Perm Strike: New 2,185 km Range Record",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T16:59:42.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood",
-        "title": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
-      },
-      {
-        "at": "2026-12-16T11:30:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR0p0M2NscVp1NWZiTElWdUNEZV9oWndJUzdRaml0cXNGSURmQ2ZmOFNIcVZuc2x4eHNpd2ExamxBd21YeFA3MFJpNXVqeXJlUVcyVHRTdVFZZUF0LWxwb2VySjM0YUE1aWp3TXJ5bFlQNGhuOW1jWTM5bHVCejNCSmhBeW90Z2JXdVdqY05ycmJ1MkFxRmRrbw?oc=5",
-        "title": "AI attacks are now inevitable. Blackouts don’t have to be",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T02:48:10.261Z"
+    "updatedAt": "2026-12-19T08:44:27.690Z"
   }
 }
