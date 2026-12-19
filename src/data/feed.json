@@ -4,7 +4,7 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-19T13:56:22.000Z",
+        "at": "2026-12-19T16:56:06.000Z",
         "cat": "safety",
         "sev": 2,
         "source": "Polskie Radio 24",
@@ -16,6 +16,44 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
+      },
+      {
+        "at": "2026-12-19T16:46:21.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZDA4MHZIcVNtUVg0M3l3MldsMkhVTFVWVmpHTmNxNW1aRXBrSWhCak50QzVuaF9hNmpxdTRhWHdhcUNtTi1ocDk0bDg2bTZsSWdxU0ZibnpIclg0VE9WV3Btb3lKRVlMTFUwRlZ2UFVrVmJLSG40ZjU4amZyOHUzTEFuTXoxNk5tOHBPWFdELW9MeVhxMDV4aWw3eXpSeVRrSVQxam93b1hsVkl4YTNRVTNoZm5UbDJndnNqUnFpc3QzUElN?oc=5",
+        "title": "„Zagrożenie atakiem z powietrza”. Alert RCB dla dwóch województw, po 20 minutach go odwołano",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T16:38:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDAyQTFpbGdsNnJBU2lGRWMzUXo0bkF3ZEV1RGlHUTZ1U0J3Q2NLNkozU2V6T2tXaDhNTVVZNExGOUlhbkh3cjZqLU1keFlHS2FLTDVxREZCbl9oVnBzaDZ4ZmdKTE1id1NFTG1iLVhoSUllUmJUM0pKa3Zjb2p1WmhPUGc4blZ6OGIyS1d6Ul9kSFp4ekJUQzM1TlBsWlllUFV2NTYwTEQzNlVMajhqTHRn?oc=5",
+        "title": "Alert RCB: Rosyjski atak na Ukrainie. Lista powiatów objętych komunikatem",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-19T16:05:00.000Z",
+        "cat": "weather",
+        "sev": 3,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-19T12:00:01.000Z",
@@ -192,43 +230,43 @@
         "title": "Strzelanina na plaży Bondi w Australii. Są wyniki śledztwa",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T12:56:46.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeE50TE0tU3E1S0VISzFvbG5wQzBwRUprUkxmMGxRQWVBV3J5Y3hDcUxaN3MxSl9VOGs5X2FJdTkyR0JFNjV5RmVRLWhETXlOYjQ4NE1lY212T21YOVQyRnRJQmtlM1V2Q0R6R1BFQ1JzZTY0eHBReXdGbG42UzVfSF9NaTBCdUlnbDJfMVNlSTd2TkNRckFCZHF5YnlnczJGWE5wWThR?oc=5",
-        "title": "Nieczynna kolejka na Kasprowy Wierch. Halny szaleje w Tatrach",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T12:45:10.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzVuOXZqYkN5anNPMlNnMkRpdTc4OE5xQkhtM2FjZ2hBVmhYWFFuUGkxTFB0bU1FRThEVkVUVGUxcXdEdmtnSXFLLUdzY192Y29GOHJuUk9ZMjNVLWl4QWRvZjBUbTBZV3Z0LWdKQXJZbEZucy04Q3l4cHNwUURqaEh3NlFGTDFEbE5jN1VwazBDNUtpTnZ6YUdGalhUZGF5d2tnbw?oc=5",
-        "title": "Potężna ulewa zamiast śnieżycy w Wigilię. Fala deszczu w tych miastach",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T12:03:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOci1sTjlzeUFVVndSd2RvZV9qRkZlX1ZtQTZnT0NuLThyMTRZNXdMcVNkUHNHLU5CMDEwSG9lcmpVTkJhalptbnVmdWZSX0k5dHllSG1FUkZSNUlPbk1QTVk0OE9sZGxoNVRwQzZUVDROVUhCbDNTNkZlZkM5MEp6dDZ3WXJxaFNqZHRjREthZk5ESnM0MHA4SWFfRkl0bi1PeV9xdFpVTjdUeUp4SkJKR0lMNzNkZXJObDdabGNYdS0?oc=5",
-        "title": "\"Już wystarczy jednych świąt poza domem\". Rodzina z Wyryk-Woli odebrała klucze",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T14:45:54.796Z"
+    "updatedAt": "2026-12-19T18:56:50.215Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-19T17:31:36.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Medical Dialogues",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
+        "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T14:00:10.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzA0R2FjTUpNVFNPWEktSm4zNW5VTmFrQm1RWjk2TXdkaWFIbWI2MEZlemdhRlJOTV9rell5S01tWGJXckw1TlJBV0R0R0w4MXJHMlJSc1NZY0tMX1lIekhQWTdVUDAwRHFrUVptUjc1ZVlkdjRWYjVtS01Fb0ZCb0cxcWZ5MTJvOGJYY09sTFBaR0JUWDVrNWFCNVFmZjFDRk5DeGpNWjFlUU53NE44TXJCQndNU0lfc1lfa3FZZXJRVGh2OGJXcnU4Y05uQdIBzgFBVV95cUxNRWR6NVNGVE1SdE96b0hoaGxzYWRoeEVJcWdwUTZEMkdBMnRGbnZPNW9tMEFHSnZRa0xBbmEwazlCRm1aUUJ4UGV1b2R1MXg0WFlTaUMzYWtIUnRhWnBUSWtrdWtNTzQzdTBDY2czMzREWkc0ejdtTmszb3NabnNlZGNSa2YtZUlIRWpFU0JxTGZsWGJHVFZlSXFGRTgwamxoYVhlbi1GUDRGeFhNOHhiZTl4dlJKZ0VDMDdad2V2bWxNWWlEaTdHVjVJRVAydw?oc=5",
+        "title": "China’s Fujian carrier boosts far-sea strike mix with YJ-15 supersonic missile",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T13:25:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Tasnim",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWs2TFh5S1NHSlhJSnc3NXh2VTQ1LVBjVzVZVUdRWU1HUXdodXV1S1Bhdm1Fa1ljTGdMN241NmhvRFIzUUxNSTlIMFBkQVJNRlJuMEpOZkhUZ3QzWGl0YWhiaWh6TUlMTFdOMkVFZkRZSEVFTzVxSW1nRTVNRmcwdmdycTBtcEJ3VGlCRUhlVXZXdWtBOGt0NWg3YWFmbi1JSzZMRDRUeFlaZ9IBrwFBVV95cUxPOG1Hd2lIdUtHa3V5aVdPajd1YzhCdVEzU1FiLVN4ODY5eW9ZOEwtMXFRakpHcjNXdHhtRV9KQU9ZWkxwNlc0N1JsVFFrTXVtVmpnc05peTdITU1DbGxVdzRVNDMwbjZNMmdVeFhqaF9kbXp1a1ZDZVpNZnl2UzlBTVdYd3B5eHM2UWswYWowODFKYWFfVjdEQ0ViQ3gwcUdqMkJKYmQySmZaOEtuSXZn?oc=5",
+        "title": "Baqaei Links US Airman’s Suicide to Unlawful Iran War",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-19T12:41:07.000Z",
         "cat": "energy",
@@ -398,38 +436,8 @@
         "title": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid?",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-17T15:43:35.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "FTN news",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWFdfLVlCLUNBMWxQX1Foc1BQc29rOTlPYWhEbHRFRWJfeG9MNE5zNDUwbzJ4NDVzdmtCSUFlS2hqU1A2VTBzYUVyZzVwMVhDX2QxSzBxR2F5SzR3cllKMjVqRWRZc29wR3UweGFMSjIzaHZTVG96MkhoWVlZNTFUT1c1aGtsOU5IOEhJeUJzbTd1d1M2emR3T3lPbmpuSlRlYXg2dXVPUXlZbHREVWFIenlLajFrQQ?oc=5",
-        "title": "Spain’s Airport Operator Aena Suffers Cyberattack, Warns Customers of Fraud",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T08:17:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEplNllzbmdGamNVZ2Q0b3doUFZRNndmbnljN0JRYmthNEhMRS1SaDdZQUpqMVZoT0RCVFNZQWpJcFpPSEtNVGMtZ3lZc1lTVjc5YkdCTUpJNWdQRFBFdUgtcDFhVEhDNldoaTUyZXAwcW82MWZ6Qnp5NS1WcHRkUW1QUzVSSGlXTnIycVRfVTJteFZWZ29CRjVDTEdOYzNPYW5sdldSUjR0VWNlUmYwZF9mSFFld9IBqwFBVV95cUxPck80MFVqbEZIbDJqbDZGZW9seDlObWNER2o1dWtRSl8tYWZWMjRTbnlsb1NyTGthUkpCTjBfWUdSOEtEX2g3SE0wVlM0ek9qakd3S09GTGZnc1hhRUhlcVd5c1RDTUs3Y0hSRlRTWXk3VWNnTndKbzlocEFVRjhicmMyTzAxMHhLbVdMczZIYk55YXpSUlZRZDJ0dFczZjBiazI1MTFTWlROWTA?oc=5",
-        "title": "Man rescued after more than 21 hours under rubble following Russian strike on Kharkiv",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-17T01:33:07.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGdseFpWV19WZWI5M3ptSW5PVVQ5dHJraEFiallSSGNjSk1LSGFKdUhVMXhoZ3Y4dnBSSnZKNEFDNzdqc3I2RE91Sk1fZTBQZnVLUWpOZGhxNWppZ1dlTm1hRHhHenlyZmpvYW01YVhJSDhUUUxCcjJta2UwN29oTjFTWmJVTTJXWWJxaHl0dTdFMEdHbFNwMUhHdEVsUEFnVmVQdVRzc3Zjczd6ZDBYLVhtcW4yY2wtOVE?oc=5",
-        "title": "Downed power line sparks fire, causes major power outage in Rehoboth Beach",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T14:48:02.797Z"
+    "updatedAt": "2026-12-19T18:58:25.325Z"
   }
 }
