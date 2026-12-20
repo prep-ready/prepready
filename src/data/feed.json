@@ -4,6 +4,20 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-20T14:00:01.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0JfZDFCOEJ0anVGUTBON2daQ1dnTVBiaE4tekV4dXlaWGp4d1Z2U1prZVJERjlCTHQyM25jQl8yTkVuVE1hbDZiQ0RuZmNFa0FOWXdwV3c3dzZqcU93RzRBdVpCYjFMcnZHZk1ia3FTV3ZzRmNPb2NYbk8xM3NpM3AwUWQ5bnF1eWRMSmEycEROS2V0eFQza2R3?oc=5",
+        "title": "Nowy system zwalczania dronów w Wojsku Polskim. Wkrótce umowa",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-20T13:00:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -43,7 +57,7 @@
         "sev": 3,
         "source": "Polskie Radio 24",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnEtU193WkJuQ0xIU0FKUHFBWF9TQzE5QmlLXzlmbVluOEFBMVRWd3RUeC1hdWhPeldJSkloV25Oc2Ruay1kMllOdVc5MG9KWE5nMGFOTzJnUlBqcm12RnY3NjlCOUNudGd2RkZud2dpbXNMNFZEamZRa1JqLXk3a1QxMWRFU2Y4ZVhfSWNmQ1M4MUVobXdjck9mTlo0N01hQ3c?oc=5",
-        "title": "Nocna strzelanina w Świnoujście. 51-latek mocno krwawił, policja szuka sprawcy",
+        "title": "Nocna strzelanina w Świnoujściu. 51-latek mocno krwawił, policja szuka sprawcy",
         "official": false,
         "forYou": ""
       },
@@ -224,23 +238,53 @@
           "href": "/pl/poradniki/syreny-alarmowe/",
           "label": "Sygnały syren alarmowych"
         }
-      },
-      {
-        "at": "2026-12-19T06:26:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSS1CcTlrblo4a3JBNF9kc2hCbWZvcXRNdHh3NnZzMHBFaHJmbXdybTdwMXhIV2pnRDZCd1Nrdmg4OW9aX2RtSzJlbjVhMnM2WDByUUV4VXVLcWxEVWlCR0Z1MjR3NC1Sc2RWRHlNVjBsUVZteWFRRTdVSEE2RGc1bWxPWU10R19CaE0wemNwUEFUT3BTSWlyanA1M25hWkJLWUxn?oc=5",
-        "title": "Nowa broń Putina. Pocisk umożliwia atak na Europę strategicznymi głowicami jądrowymi",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T13:51:10.214Z"
+    "updatedAt": "2026-12-20T18:56:34.986Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-20T18:49:27.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlcyTU1PcER6ckk0MTF2V0ZoZ2ozOXhCSzUzOGt4RXhhc1NZV29Fd2RnTDBuY3BkV2lXOW9VU0ZLRnh1NlpjQm02U3NLLVh1ZXE0NkN0WmJOS1VmeGlITmg3V1VvMnNZZEg0QVNvcGU1NHA2cS1qX0huRmFZNGlDZkxFcmdqTTFlVF95WTB0dDdtYmtz?oc=5",
+        "title": "The Russian Ministry of Defense has for the first time reported a ballistic missile strike on Moscow",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T15:56:23.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanNYVGRuSzRXRGR5WGRXUDhXa2pUN3g3MC1IXzVJMXRfWFkyMHp0S3NLcWstamVHbnp2cTBvRVZWTFgwQW15czZWNkR3NktxeTNjV0lpbjdmMkc2b1BSdXc5QjhtSExaOEVCTFo5NFdlM2lCUWExOHVxOEoxR0VPRmk0Wm1YTkwtdUtPUmdMVlBveFBua2FHRXFrd1JlRlluMi1LbXFRc1hCejVDbFV1X2F4WUx2UEdyRnFQcnd5bmVHS0E?oc=5",
+        "title": "Germany Bolsters Ukraine’s Air Shield With Another IRIS-T System, Zelenskyy Says",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T15:37:14.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdXEtb21Jdl8ySU5Ud0dWb015dmRUamNmdmp5cUxoVVZ5MFd2RmhVRFRJWE16WEtSNHB0ak1xY3VMOUtFSUhiTkpadHN6VHNJQXlnLTlCS2lTYjRYTmhHeVJxSTlmS3JpUlUtdFdyQ2ZzeW5sajJDOWM5VENSZTRHVU9tRlR2U09zRk1aMTQwa1JrMkFTajFFSVhQRXh2T1pNaloyd1dFdVBTcGpMcm9HZtIBtgFBVV95cUxQQl96NVVmTTItVWtnb2ZQRTJncjZ2b0hfSktWUHM4VGQ2ZVRscWl5YU96Q3paWVZ4eXBoN0JpYUZvcmdhV0pHY1hIOGhfSnRYaVExdUFYU0RQNlFkMy14dVZuNHRYWU50d2dWTHBoY1F3LVBsTU91aTN5QVFWS1JEUVk5cXRnak9Ta0ZoNllEZDV0Q1Q3ZjhBUTJMWXAtRGlRRmxhOU4tb0VMQlpqbHB3QnpRRzJSUQ?oc=5",
+        "title": "Ukraine targets Crimea bridge again with 200 munitions, Russia-installed official says - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T15:29:06.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Cybersecurity Insiders",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
+        "title": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-20T12:06:58.000Z",
         "cat": "security",
@@ -400,48 +444,8 @@
         "title": "One killed, several injured in Russian attack on Ukraine's Cherkasy",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T05:24:16.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "SOCRadar",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
-        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T22:14:25.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EnergyNow.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-        "title": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T18:06:49.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTHRpSngxVElsYUpoS3hkVjBhZXlSY2dXR2lielhYU0RpeVhwS0NwdGJySjlDb05yRlZoOGxyeHN6dTNRVG1QMktUVTlTQ09DOWMzSWZWVVdBQjNuZGFsREFlcTIxQjkwS3RwRVhQR2RBNUJGZVJ4UXUtSDhiUlg2d1NZb3NpQkF4MUNFMV80U0NkcUpabHhSZzBBR2lqeEtmdzAzTFpBZjgyc0VERi0tbGdaMHFNX2ZQYzlPMjZocHlwdXV5NTRsd1lMMTZoMG9RUGxSYzhoeUVPdmtrVmJhMlE2T1htQmZDanM5dFZwQVlrSHJZSU11WjNDZy1PQk9SeGd4NlZldjVuQXZWb0MxbGwwV29tUGg4aGVPb3dRQV96VkN0OXRLaE1oUWhvTTdxMUk4WtIBugJBVV95cUxOY1phMl82d1FXR25DaWwzQWlEb0JTNHJubkdwUHY5Y19KelhFemlDR2YtTVRsdWJyZHF3X2UxNGZZLThSU0ZaYWlRTXVXYlVEdzZMTjdRNDIzZjBHdklfbXdiaDl3ZlV6Qjlva2tvUEw2ZGxYU2NHakRPN1VEd1Y2cDZpbU1yZjJSWHRqZ1VSYmJQNzFoR1M2WVJ1Ry13VDh4emRlSmpUaTY2RThKbHBIWjUzU0k2dEhmSzh3RUZjWVlOZGs5WVNfZ2pvb2Y3SS1zMXU4dHp3RUpJTVF1VWZWSlkxY1R0bU5nLVBBUUltczJvN191cWVDUkZzV0ktajVoRVEzdkNSMDdoLXE4YkR2Nk9acWFsRTVvT254cjR6Z3BuUEJHeE9RRktrWmhWMFBhNGhLaDhCbGhZZw?oc=5",
-        "title": "US power outage alert: 60mph winds threaten widespread blackouts this weekend - which states could be affe",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T17:51:20.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeVhLN2lkQ2ZiMlRwRWI2SlFQUzhXQVdxZFpRVnp1clRqMU5PdzB4ZVNzQXlOZl9uWlNXRjgtRXdXOHRPWDk4U2FqcWx1OHp3cmluZmlFN0VmSzVzRldKMUJrS2hCVHoyeFZaeGx0dURnSWpTZjNQUVFlT24yekFfRmU3enJvaUEyazFGS1VPejhnZFJNbXd1V0IwVXo2eUlNWWRpN3Vfd1JVazA?oc=5",
-        "title": "Ukraine Latest: At Least 18 Dead After Missile Strike on Mall",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T13:52:59.973Z"
+    "updatedAt": "2026-12-20T18:57:59.821Z"
   }
 }
