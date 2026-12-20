@@ -2,7 +2,7 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-20T18:56:34.983Z",
+    "updatedAt": "2026-12-20T22:54:42.233Z",
     "score": 28,
     "delta7": -9,
     "ago30": 49,
@@ -146,7 +146,7 @@
         ],
         "mode": "auto",
         "raw": [],
-        "stale": true
+        "stale": false
       },
       {
         "id": "health",
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-20T18:57:59.820Z",
-    "score": 24,
-    "delta7": -6,
+    "updatedAt": "2026-12-20T22:55:35.219Z",
+    "score": 27,
+    "delta7": -3,
     "ago30": 33,
     "history": [
       33,
@@ -289,7 +289,7 @@
       39,
       36,
       37,
-      24
+      27
     ],
     "components": [
       {
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 5,
+        "value": 24,
         "sources": "Google News",
         "trend": [
           36,
@@ -375,7 +375,7 @@
           20,
           35,
           28,
-          5
+          24
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           37,
           52,
           44,
-          16
+          41
         ],
         "stale": false
       },
