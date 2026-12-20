@@ -4,6 +4,16 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-20T00:05:22.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0ttSkRlb21DalBZcnFtSU9aNVNYM2RKYnoycnAzVFhqVUllU0RDQTdCVGR1anFNVzlIYUQtdFhhamhZNDFjNy13aHFnTk4zVDd5YWdCZGZaUDRBVUlpTHdqU0JLNnEwQlk4T2E5MzFOT3JaVjY5bHJlaXdvNXRoZ3NJNGdKRnpOckRRMmNoVnl2UUtqNEpYQTN5Y3RPTFFYR18xb1Y2V25vaFRHWmc?oc=5",
+        "title": "Akty sabotażu w Polsce. Siemoniak mówi o \"jednorazowych agentach\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-19T21:20:17.000Z",
         "cat": "security",
         "sev": 2,
@@ -224,19 +234,9 @@
         "title": "Nowy premier Izraela: wojsko nie opuści Strefy Gazy w najbliższym czasie",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T16:38:11.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMGZTTVlzVEJBSC1mZDlYS0N6dUl0Y1hIYTBYZHFjV0FuMU5TNEg1UFBHUjlqaDh2WEROUm5BZ0VTZjJBLWpjZXNDVy16WFhUQ2pmeTVnMHpBNzlMcHJldjlhRmdQSnh6TXpaZ2M2aG9qdWV1QnJGZzlPd2xzR0xzZEJEcmpwbmU0elJJNFFWX3J0akN2SmlrQm1CU1RjSVdubV82dHRPajNvMWxJQVlUMGgyTldFZW56Wnc1SmZwMFhXNEF1bjZMSUZqNA?oc=5",
-        "title": "Z serwisów zniknęły niektóre treści sprawcy zamachu. Śledczy proszą o pomoc władze Irlandii",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T22:38:00.343Z"
+    "updatedAt": "2026-12-20T01:30:40.283Z"
   },
   "en": {
     "sample": false,
@@ -288,6 +288,16 @@
         "source": "Medical Dialogues",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
         "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-19T14:00:22.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence Security Asia",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeXc3UFZFUks4NV9KSFVCd1Y1Q3dNT3dNQXdvZ2Y2Qm5lVVpMU2ZMaDl6V0VGZEZaSHBhR3c2aWtLa05VMTFmb3d3MU9QdU53T1E1em9OTGRPbVpDSFNsVktlRllTLWltLWpXQzNXWkdVMFhQYXJmYlVpVEFnUnNLeFRn?oc=5",
+        "title": "France Launches SCALP Mk II Cruise Missile to Extend Rafale Strike Reach",
         "official": false,
         "forYou": ""
       },
@@ -430,18 +440,8 @@
         "title": "Ukrainian Drone Strike Halts Plant for Four Months—Disrupting 250 Iskander-M and All Yars Orders",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T09:16:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp?oc=5",
-        "title": "National power grid failure plunges much of Nigeria into darkness",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-19T22:39:46.501Z"
+    "updatedAt": "2026-12-20T01:32:48.229Z"
   }
 }
