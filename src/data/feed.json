@@ -4,12 +4,12 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-20T00:05:22.000Z",
+        "at": "2026-12-20T04:53:00.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0ttSkRlb21DalBZcnFtSU9aNVNYM2RKYnoycnAzVFhqVUllU0RDQTdCVGR1anFNVzlIYUQtdFhhamhZNDFjNy13aHFnTk4zVDd5YWdCZGZaUDRBVUlpTHdqU0JLNnEwQlk4T2E5MzFOT3JaVjY5bHJlaXdvNXRoZ3NJNGdKRnpOckRRMmNoVnl2UUtqNEpYQTN5Y3RPTFFYR18xb1Y2V25vaFRHWmc?oc=5",
-        "title": "Akty sabotażu w Polsce. Siemoniak mówi o \"jednorazowych agentach\"",
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNl9iZVJvSFBjS210Sm9aRTZzWjNBOGxFQXNURVJjcXVpU2RwOGNyY21lYk03R3hPZzJOR0RBWm5zb284ZTU3WU9qOE9DVEtBTk4zLU1kVkQtVV9NRXp1b0hSVTRxUGJUaUZnVEtoT0gxVmpSZTFLX0VIb0dGUWlDcmgtN2hEWmdvVUVyMUdFM2tHWnhwdW1iX0NxWXVvNG0xZ1QtbENwWHQydGx6anVBVUM2NTNGVFY3RDZKYTU1b1psZDlYbG1PTzFR?oc=5",
+        "title": "Rosja wykorzystuje \"jednorazowych agentów\". Siemoniak ujawnia skalę dywersji w Polsce",
         "official": false,
         "forYou": ""
       },
@@ -236,11 +236,31 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T01:30:40.283Z"
+    "updatedAt": "2026-12-20T07:09:33.854Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-20T06:45:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Hypergrid Business",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFk4enJpTlRxRFlXQ3haODJ0amZwVTlpbU8teWg2VktLX293Y1d6STVrWVpJME0yOHFudTFpRng0emh5QmxqN2xHTDJjOG1kVGN3UXlFekMwUlFuTDdrZlNFUjhsOFkyQjNhOE1PSzBxTHZtVHJoclVBVVkteTktRmpUV29tYVI3WmRObm5mbi1aMmpvSVFv?oc=5",
+        "title": "ZetaWorlds expects to shut down after cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T00:57:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Middle East Eye",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5",
+        "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-19T21:36:22.000Z",
         "cat": "disaster",
@@ -272,16 +292,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-19T18:23:46.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
-        "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-19T17:31:36.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -292,12 +302,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-19T14:00:22.000Z",
+        "at": "2026-12-19T16:02:31.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Defence Security Asia",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeXc3UFZFUks4NV9KSFVCd1Y1Q3dNT3dNQXdvZ2Y2Qm5lVVpMU2ZMaDl6V0VGZEZaSHBhR3c2aWtLa05VMTFmb3d3MU9QdU53T1E1em9OTGRPbVpDSFNsVktlRllTLWltLWpXQzNXWkdVMFhQYXJmYlVpVEFnUnNLeFRn?oc=5",
-        "title": "France Launches SCALP Mk II Cruise Missile to Extend Rafale Strike Reach",
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
+        "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force",
         "official": false,
         "forYou": ""
       },
@@ -422,16 +432,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-18T14:57:12.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "London Business News",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiSHRKMGZwQ1ZnMG8wXzhsVldzV0pMY1V4VXZlMl9qSmZYdlBpZHNYZVhBQ3dCQ1NuMERFMENYMzA2T0gxX0ZyakExZnZzTmFCRGFj?oc=5",
-        "title": "‘I will press the button’: Putin’s ally threatens missile strike on NATO as Kremlin vows military expansion",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-18T10:59:04.000Z",
         "cat": "security",
         "sev": 2,
@@ -442,6 +442,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T01:32:48.229Z"
+    "updatedAt": "2026-12-20T07:11:40.798Z"
   }
 }
