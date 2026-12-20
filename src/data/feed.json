@@ -4,6 +4,50 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-20T13:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmdkNVlLenFwY2w4Z1h0a3JHaEdhOWRQZUdCNHdiZkJJMU53eVAxQ2NGZHM5VDhWYVpzcWZOSTFwNG5XMmt0QzNwTXloLTlWcW9KMXEyaFFnbTRGc0ZveUQ5TEVDY1ZXQmpoTENuMzFwZFpSMXM4R2I4Um84LWJLbmNnR01tNWMtbF9zVkxrcElYdmMxWjk4LXB2UQ?oc=5",
+        "title": "Polska może zostać liderem w NATO. Pierwszy kontrakt już podpisany",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T12:36:01.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMi16eV9jdVFHX09lRnVWWE5taFZNVUFKSUZHZGZUcm9nVGNPREYwLVJ4ci1leUMwYVFZNWNySXpIQjgzYWFUNVdKbS1pdHlsTHZsdjNXcmdHVk9WNkg2QW1EbDdCemRmbFI2dnhRalZQd0FCcmUwLU9FTGtrV0lFNWRjNzczdmFQLXk5MlREcjVBQXhNaFlBUmVyeG51SE1SNHd6UGtXbkVlcDRfbDdv?oc=5",
+        "title": "Dron w rejonie warszawskiego lotniska. Samolot SWISS odszedł na drugi krąg",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-20T12:14:02.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcU1UMVBjb3pFWmJGZ0VkOGNkd1VYdVNyZjFWcC02Ui1wMElROUEzNWNEUU5RN19ES2FoYUlPUVl4R1hQdHFtOTlYM0lUWURZbkd3UWpQTTJNUUhUNjVtcUFndWhPakhvYUdSSEdjZ2RJUl9vNU9tRG0wMEltcDVqSFAybTM4cFVfV0pxRGdxVmFMR1o4UzF5X1FlUE4zd3NpUXNHM09ucVZtbzg?oc=5",
+        "title": "Dwie ofiary ataku Rosji na Zaporoże. \"Jeden z najtrudniejszych tygodni\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T10:27:42.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnEtU193WkJuQ0xIU0FKUHFBWF9TQzE5QmlLXzlmbVluOEFBMVRWd3RUeC1hdWhPeldJSkloV25Oc2Ruay1kMllOdVc5MG9KWE5nMGFOTzJnUlBqcm12RnY3NjlCOUNudGd2RkZud2dpbXNMNFZEamZRa1JqLXk3a1QxMWRFU2Y4ZVhfSWNmQ1M4MUVobXdjck9mTlo0N01hQ3c?oc=5",
+        "title": "Nocna strzelanina w Świnoujście. 51-latek mocno krwawił, policja szuka sprawcy",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-20T04:53:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -78,6 +122,16 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
+      },
+      {
+        "at": "2026-12-19T16:05:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-19T16:05:00.000Z",
@@ -180,67 +234,43 @@
         "title": "Nowa broń Putina. Pocisk umożliwia atak na Europę strategicznymi głowicami jądrowymi",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T05:10:41.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWh2SlNuSjBsbXpadnNoVjBDaHdGYjhjT2VDZkprMW50OWp0ZWxxSlk4bllabmI2RkpYRmprTlN0MG9wVVFXWUxLWHhkTU9YR1pmaFRocWExZU5LMWo5Mk5mdkxmalRnYnQwS0syUUxxMkFwRWJLVFoxZFhCbmRBbDVKNDBRTTZEUTdQUW1LTTVUYXM?oc=5",
-        "title": "Niespokojna noc na Lubelszczyźnie. Trzy alerty RCB w ciągu jednej nocy",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T01:22:50.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFZDMnRicGZhVVl3bnJlTndWT256MFlNWTZ3a0drYzJWZ2JWb2JieFUzWkpzV09INzB6Ml9GN3luMmtaa0M4X20ySk1FXzg0eERjak5WMEI1UXZfWmJVN21YYjNoSFpOVWdLQzJvTlM2RVhhYnM1RXNkN3JmOUxqNG9lSW92TW01eTdRb3pmdWI2UEVaQ053N0ZFTVdIRkx3RXNFblZhM1Q?oc=5",
-        "title": "Najpoważniejsza epidemia od 35 lat. USA walczą z groźną chorobą",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T00:13:37.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzBiZlBzTzN3eGhXMDFOakxSa3prZUpNM19DVFMyQ1dKT2ZZbEhtVHJRX0FCRVM3NThodkhCUFU3UXJRT3pIaGdYelpkLWxicWRVRVlGakQzd1JKYjBOMHBBLTYwZDhWdnU1VmJhanNJV3R3M0pVeGs5YkcwdVk5UXNvZjZOOTgxTWJfb1gyckMzeVc2S1Vwd2xsTUJyWnVmaFNjRFA5V3BVTkhweFE?oc=5",
-        "title": "Alert RCB dla Lubelszczyzny. \"Podniesiono gotowość Systemu Obrony Powietrznej\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-18T18:16:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-18T17:52:35.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2ExeWtQS2VjQkRyYl9pNUJ6bW1yY2VtMUllY2FwRWstdVc2TExDOXh1NV9teHplazNGeEVFaUlnbjNUSDBfNDQ4N3VsWFdZdUtSODE0TDMxYnBPQWtaYWdtWjhsbEh2YjF4QktpYUhJV1pmNld4WmJaMGNETnFNLV83TEpxRlFUTk91OTlfTTVucTFmZTNDYkc0Rk02MjNDZW83ZU1uUkRveWcwUVByTjZDQ2hyYjRlN2c?oc=5",
-        "title": "Nowy premier Izraela: wojsko nie opuści Strefy Gazy w najbliższym czasie",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T07:09:33.854Z"
+    "updatedAt": "2026-12-20T13:51:10.214Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-20T12:06:58.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "ukranews",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWF9fcktnNnh1QThGY3FwVXIxczVqMjNFTTRRZ0FRYWJGVTRpOUlrTFZ6cWZwZzA2NTlab3A1UnpyRy12QTlHMVBpMXdjLTZEUFFxNlMzVTBqQzFZQ2Q3ejBoRmdaY0FlTmRaclJKcGlPX0VwOVpOa3gwZGFnb3k3ZXhmMWdhQ1hFOFJQYm1mdVhtZDFZUGdCdkp4eU56Q2hkQ19YekZmbzlMM2ZEVXNzQUo5cVNROElaMmdlQ0h1dkpKY205UFQ5Sk5kVHQwZ2VYVXfSAdcBQVVfeXFMTUtScUNYQU1Lc3RrNHgzaEQtZ3FiZlhWdlZtV2ZkQW9rbHhTeFg0YV85VVdSOXBmbWdmWTBoR3ktUGRRR05yT3R4VWZYblF5VEh2WkNtanI5UldEMGRkVzhoMHlXcTB3Q3BkeWl3Um9UNjA2NnBqVWxzVTZ2VElxVDUxUEJsZVZ5eDVPMk53eDBZR1NGNW9KMUZjaHdhbUhQV3VYdnI1dmpRVEcxeGR3dHZSeWRKUzF6OEphRWtqZXRxa1B6WldJTWdQbWpGLWctcFdNaGh5a2M?oc=5",
+        "title": "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T11:32:30.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEdMZldscXowbHVadzFLRS0xajFnSHZ4M0hjVXNiMVRLVTlXZElQWDEyMm5zcV80ZkFuTm54Y2JySUJ0bV9rNDVWSXhHTlgtcFlvWm9JNDZnMnNoZTUyMV9xTGM5TXg3Q1Jwc1hCclhjSTRCNDJaSXVtRzVwTnRKc1hPMHpDMi1jcjNSR1dzOUpHMDh6UEpxR19ZbHY0X3ktbGFQcUs3U09YVGlrWjFJ0gG0AUFVX3lxTE9nN2pBOWdLMkJwMVdqZVlBM29rTUR5YkFlSFRVRm5vd0piMHp5dXRyTWRacDRiU1JyS2pGWnktdmpYdWhuZXoxSGVPa003eDNscVoxSTZGbWNGaHVOWXR4WGdNQVBtN2UxTmNCMUlwSlNLVHlublFaWHdZRndkZDI4RElmMGdtSy1VMlJVemNfVUNiX1BFbXdYQUs0QXZLYUpENnNuY3ZMNGNPLVNTVFFvX2J3ZA?oc=5",
+        "title": "Trump blames Minnesota governor, not Iran, for cyberattacks on the state's water systems - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T11:06:21.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Middle East Eye",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
+        "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-20T06:45:00.000Z",
         "cat": "cyber",
@@ -248,16 +278,6 @@
         "source": "Hypergrid Business",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFk4enJpTlRxRFlXQ3haODJ0amZwVTlpbU8teWg2VktLX293Y1d6STVrWVpJME0yOHFudTFpRng0emh5QmxqN2xHTDJjOG1kVGN3UXlFekMwUlFuTDdrZlNFUjhsOFkyQjNhOE1PSzBxTHZtVHJoclVBVVkteTktRmpUV29tYVI3WmRObm5mbi1aMmpvSVFv?oc=5",
         "title": "ZetaWorlds expects to shut down after cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T00:57:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ29qYmpDQklOSVhEV0JhczhsV0UwMTJjSHZuVjhCcEtGVkwxTzRHOHR6X2ktVmZoWnI5YXBEOU5KWUN4dE52VG1GM1Q4Y3hnMF91UEhEUWFiWS1jdHNCWGxTUlBTRmE2V255RXdYWGtRNDdJNTRCbzgzTTlWSzhtdGU0MGpQSXlydHEwWWs4N3JfR3Y4bmNvSEJKV0ctUjJ4LThvMks5WktFRjFQR2F3eVVYTUEtdnJyUUxHU3kwekE?oc=5",
-        "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
         "official": false,
         "forYou": ""
       },
@@ -420,28 +440,8 @@
         "title": "Ukraine Latest: At Least 18 Dead After Missile Strike on Mall",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-18T16:32:50.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "SC Media",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVDVnNXczOEF4WE4xTldxd29yTjhYNmxoTTVRVmFwb0Z0bU9pd1Q4a1F5OXNIVDA2dTdRNE9VR09NazNOdUFJNTZVRGxwQXRWVWlFdU4waXQwdjhfRXFzbGY2QVo5TWNudDdnM21sZEV4MTZOc1hXNkdwR0U2dVk?oc=5",
-        "title": "Polish energy giant Orlen hit by cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-18T10:59:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRnNNdkpkYkk5bGhOeUxBZkltaVllOGhjc2NpUkFWR3ZNbm5CLVVxRUo2NUxLeUdtVEs4b1RLS2tkalRTUjliby12VFFTT0E2OTdmZUZqcWFzTEExbFkxZ3pjT29yNlk1czNubmZxbW1mRkJhNFY1cmtBY29lUDhFeDNnMlJsRHBYSmdvcXNpTXVxVmpFd2RHTE4wZlpFMGFQYVRDS3JacXpmenV2R3p6TkFJRzVFQnRTZFZOUzY2TVJNRTBsQ3EwcGhUVmFBUmpBLTlJUzh5WDZINEE?oc=5",
-        "title": "Ukrainian Drone Strike Halts Plant for Four Months—Disrupting 250 Iskander-M and All Yars Orders",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T07:11:40.798Z"
+    "updatedAt": "2026-12-20T13:52:59.973Z"
   }
 }
