@@ -4,6 +4,104 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-21T17:22:23.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHBvTGVwUWFJVnQ3QW40LUJuR2NfY0ZLMW1sLVdiRkhabW1ETV9EakZqdGk2S19EYVBZQnozdFdORjRnNjdWVHBCZWJTbWtic1htVnNGTG1VNnVVc3NIaURIXzgtbnhoSk92Tk9neUM1cVNVbTlIS2d3MDdtYXBYdjlfOHY0U1BVbnh1UU8tODQ1NlFRakxSVF9CSnhudzZBTi1j?oc=5",
+        "title": "Rów przeciwczołgowy i betonowe zapory. Polska umacnia granicę z Rosją",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T17:09:30.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS19RT3JIenNOZU9KZ1I2V2FKd3NSR2xDeUlnejVWcEo1TFN6cFJvdmFOdWl2YU04UXdaWjhUdU44WHNrdUp0R1o5YTlhUHZpbFFqcjZLT1I3NzFGaFZGcEhWX05mZzZ2ZzROUUw5M2lIcmV0eVhVT052d2QzVjlEdkJfejl2WjE4SUxaQ3hPdV9hRXVjRkNjM2VEMGNqcUxnNlFGcmZNRnhmU01TNlpPSWw1ekJpMk91?oc=5",
+        "title": "17-latek zaatakował w szkole. Ojciec jednego z uczniów obezwładnił napastnika. \"Bohater roku\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-21T15:40:02.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0pPWV9NQTBQM25YTUVsdnp3Y2VqVmYyWWowN0RxMXdTbUhLR01FNXd5YWVFbkc2cmt2SGd4QVVpTTVlajdIakhpcUJrMjl5anc2bWJKa2pWOUVrOGVCeWU1RFNTRWR5LVBMSXVhUjN0bHBTelhhWkVoVHZGeDFtMDdFb0llbGlYN3hsVWFjeFZZYnd6RGNBd0owV2h1VW5FcEEtc0hUQzNzZ2dyclNkbjltc01jSlk?oc=5",
+        "title": "Wojsko zamawia antydrony. \"Małe Łowiki\" mają być ostatnią linią obrony",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-21T15:08:34.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polska Zbrojna",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3kyTnlWZzBEQThXczRQTGpCeE5sT2ZVOHoyelpDQ1pmVXJRa3FCZVF6Ujl2TUhxZVlxQW16cmJIQjhsTDlWN19fVEdzbU91WDVpWElQTm8wME90TU15cnBEN0lZLXdDcHVidVVwNEtzeDlGR0xlRm5TTjFqc2ZCdjdLLXVJQQ?oc=5",
+        "title": "Polska Zbrojna",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T13:30:53.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnFtdWFoTUplOXg2R0IwQkxvU193WVhvZlE2VHo0ZXh6bVhsV1F6bEQ2dXhJVjdYWGRFeFBqTEJUOEpmMDNmUmRXVW5seHhFc0J2SmV4MDlXMUpMb0xnU3o1UVVrc1MyQ196eHhTWEhESnJoa0RjQW5oakNKU1RQaVZmZHRYTk90c2ZWMXdMam1MSFd4QXNGa0RNSG85Vlhxdk5WVWtDcjJLWWYzcHc?oc=5",
+        "title": "Dwie fale zakażeń nakładają się na siebie. GIS ostrzega przed syndemią",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T12:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-141174/",
+        "title": "Podatności w oprogramowaniu qcadoo MES",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-21T11:41:23.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3hBZkJqNXpycjU2MUZsalNnQ3hCVDJSenhIX0NFUDlMZUh2bGlxWUU1ZEZvYTZSN25UVlZMT0o0SzYxMWUzeEZwWnJNYXpPYzhyT1FtU2t2WjZkU2NtZFdnRF9hLXBlNUJmNDZwTHV5YjYweEtWZF95eDdfMDNBVVp1NHBJc2ZkLVoyQjJhVElxRXN5bEpzSjA4THIxelhlQTYzSzZxczBmRFVKaC1lZjJwQV80RDYwZmNzN01qRWkweVNkT3FR?oc=5",
+        "title": "Zamach w Krakowie. Śledczy mają wyniki sekcji zwłok ojca sprawcy, \"przybliżamy się do wyjaśnienia\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T11:38:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-21T10:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-133931/",
+        "title": "Podatności w oprogramowaniu ResourceSpace CMS",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
         "at": "2026-12-21T09:14:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -15,6 +113,20 @@
         "guide": {
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-21T07:21:24.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTd4bXFJZGwxeHU1VEhVTTVUZkE1cEhwX1BTajczM2ZTaV9PQzNfX3Z6QTdNWWMzYmRqZUVtblZlQmJqeGh5amZEalBpZEJ1YXFPS29QejFBTTZpTzhBZHM3ejVKSFJmQUVBQkNZa3liYW9aODZOb256Rkg5TlF5UWJCbUprTVV2Q25j?oc=5",
+        "title": "Zawyją syreny, RCB rozesłało alerty. \"Zachowaj spokój\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/syreny-alarmowe/",
+          "label": "Sygnały syren alarmowych"
         }
       },
       {
@@ -118,129 +230,63 @@
         "title": "Nocna strzelanina w Świnoujściu. 51-latek mocno krwawił, policja szuka sprawcy",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-20T10:17:26.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1VvQzI1LWFXeUNZQzgwQnFkZnJGVXBnVURFa0ZmdjAyc1lxUG5mZlEwbVluaF9YREVGSlBfb29EbGM3NU4yLUc1eDZzYlE0ZWV5MW90amptQk1qbVIwSVlXUVRMYTlCTzZkXy1KSmVPT0k1U2pKQ0pHNlRfU0VzRHp6TllaSW81NEtmX0szQ0xabjBoUDJIc1BzVVlPU2hOS2pLWTBB?oc=5",
-        "title": "51-latek postrzelony na ulicy w Świnoujściu. Napastnik uciekł",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T04:53:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNl9iZVJvSFBjS210Sm9aRTZzWjNBOGxFQXNURVJjcXVpU2RwOGNyY21lYk03R3hPZzJOR0RBWm5zb284ZTU3WU9qOE9DVEtBTk4zLU1kVkQtVV9NRXp1b0hSVTRxUGJUaUZnVEtoT0gxVmpSZTFLX0VIb0dGUWlDcmgtN2hEWmdvVUVyMUdFM2tHWnhwdW1iX0NxWXVvNG0xZ1QtbENwWHQydGx6anVBVUM2NTNGVFY3RDZKYTU1b1psZDlYbG1PTzFR?oc=5",
-        "title": "Rosja wykorzystuje \"jednorazowych agentów\". Siemoniak ujawnia skalę dywersji w Polsce",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T21:20:17.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEhhckd5YXA3UjA5VXZhelRKN3NmRV9tWURxNGxkLWYtZ3JNRGZLYlMyb2FoUEswX1AxZnhfblhhdERVMFdlMllNVl9US2JPTFQtYS1HYmJWVkkzeUE2dGc3eVY0di1aWjlJUWcxQUptQTdHZ3VBdkhEQ1RUanJ5a2ZZR0ZEdmdvME9tRnMxa2pTOUFsNENKWA?oc=5",
-        "title": "Dron tuż przy polskiej granicy? Seria alarmów w rejonie Lwowa",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-19T20:05:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE9GNGJTR3Z3emR4Rm9abTRBQS15ZGd3cUJ0bFJxUWZ2TGxkNXBXOXpDTlpTenpsUlpZZmFtdFY3d3pNSFBhUi0teXNDTGw2MEUwRlZSQ1NiNklBS1BPQWlHMG1jM21KZWdpNUk1OUM2SjB0OG1keFZYWTZfeXNsbDE5NlRpR2stVmZRU3BETVNlS1RZLVkxNzhhRWJtdkd4QXFFSmNGdDFpcDR5dGJqVm1n?oc=5",
-        "title": "Rosyjski atak powietrzny na Ukrainę. Alert RCB w 14 powiatach na wschodzie Polski",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-19T19:57:30.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbGdYOERZZEYtYXZxRENyd3ZEbGNQOTZhd0dnSy1YRjYwdWk5eGQ0OWtPSUt2UnpxMy1iZnRyZkxhdXd6c3BlZURmSmdJbnR5aWY0RFBSV0tsRi1KUWxuOGpEUmg3czhUcURJdDFkdmZFLTZUSVR0Qno4YWVtNDlDN01GUUwwMW1MekhSVTFKeVgwRW9ER0p5XzlXOFYxRXQzclo0aWdn?oc=5",
-        "title": "Alert RCB na Lubelszczyźnie i Podkarpaciu. Jest nowy komunikat, zagrożenie odwołane",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-19T19:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZXpneGlHdDNWV3lOSzF0dE9pME1iQWJCOE01RTJOVGR0RnN2em5CNEtRODc3aVRfMHJfWXpta3QyVmNTa25ZRmxVTmFlZVlwMEFHMGk0WUdRQU9icHZjbW1jelByajZRUGZJQ3BQZW02VW1MYzRWajJ2eFpnMVVXTmozb3BwNnF6dlUxMXk1MEZyUHVtOVN1aDUyRTdHQ1k?oc=5",
-        "title": "Wojsko Polskie dostało nowy sprzęt przed terminem. Ukraińcy komentują",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T16:56:06.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVlJLXExWHAtMWRyN29qNVlyTDRHTXZPcTF6a1ROZk9xX1E3cUdUT2dEeDNKcDl6Vmc1YkNBdTBhZGdmT3lfMUdfYUp1Y3U2SnY0ZXZNNG9acjhCNlQzZjdubDJyTjFZNFVCXzAwNHlmbkV5Unc3VG5RVk9PVmpJcU12dGpIYkxOZjg0NkF0TjRnblFZamNfdW5MNThJWkQzQWZzQ1BJcmNLcGVWU1E?oc=5",
-        "title": "Alert RCB na 18 i 19 grudnia. W tych regionach grożą przerwy w dostawie prądu",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-19T16:05:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-19T16:05:00.000Z",
-        "cat": "weather",
-        "sev": 3,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-19T16:05:00.000Z",
-        "cat": "weather",
-        "sev": 3,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2026-12-21T09:49:25.162Z"
+    "updatedAt": "2026-12-21T19:36:21.547Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-21T19:32:29.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Herald Sun",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcDF1NjFsbmxpWjBpZnNGTGJHVldQQTQ1ZVVUVHJoOXVKbkNSbDh4VUs2SmVzcEpaNmo1UUpSLXdqS3NPYmdRMTFOVU5GaHRNYWJlVzFpYTNOazVkbG16RmY1dkRaalBwdE4tb3B4V2g2NldXUXpCWko2WjlsbzZzOVEwT0ZnNEZvdTE4TzlNc0wwSGdITmZITEJFQjVHaS1RRTdCelVDS2pzcU9wOWU1d2QtdXBXNHJmRERfSHNqVnJzandaTlFkMmUtSjRFZ08xT0t2NTEtSm9lTUFXdmx2VXV4NC1Cb1ZDSVhnbzM1VHd6djg0ZFhPZWM2bDNrM3lHRlJoeg?oc=5",
+        "title": "Could your suburb lose power this summer? Secret failure puts Melbourne on blackout alert",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T19:17:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVdIZTBLTm0zN1dGcXZjSzBGQm9KUVFaa0tUbEtYLWExV1M0STBFN0lzN1JUMzc5d0NGMy1JMDA4QU1SMVNXVXJaWWkxSnQ1VGpJbXNCMEZmMHY4N3VvQlJmbEVmMWFJRmdrLURSNHQ3YTlQOGkxVXBhZVFOWXVqNFlZLXNfTFBsQ0ZCZGJOOXRmTktjc3RFbVN2R01MMnFESGdfYTBLVnJkZVZxWHBMaEhrN2dHWFhwRzQzYlEyZWIySlhJMnZzeWlvQQ?oc=5",
+        "title": "Zelenskyy Approves New Long-Range Operations After Strikes on Russian Missile Plants",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T18:44:41.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "UA.NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDMxd3JQYURkOEdWNTVHdVZ5SExGenFMUThTa0hEaUx3TXk3UVBWaGQ4YTUzcGg1SW9KenhHVnptZnRnWGpuSENJTWEzQ3FRUWhRcXEtVmhLUERIemJYVklzSU1lcjVhemNLYzNKakpiUkZsR2tZd0NvVHVLUGtvbk95cENZYnRLRXR0bFVweWNmNE13Mlk2T0Q1WUQ1VmFFRjhmMldYM2ppVnc?oc=5",
+        "title": "Cyberattack disrupts Polish grid operator website — RMF24",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T16:55:34.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "RT International",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92akg0RmFHZ25IOG5lZkFXSHZHQV9jaENJRVUtQ18ySzZMS0N1RU1WUkduM2t1aFpCaFlSU05hSm51aDVVOFRteWF2enBOSGlFdEVCdUZKSm5tR1ZtTzd6TGEyNDc?oc=5",
+        "title": "Russia-Ukraine conflict",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T13:32:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc1pkY1hhU2d6QWFqNmtxMTMzS2k3SmliQ0xoN0xVSF83QUhheDA0RmJabHVMUF9Qek9VMnlfVFVIM2QtNklXTS10bnAybDNxTENmMEI5VU1USzZqYzVOTFNFdmNJRExRbHpfYlo4SlNlNzh5SHNNR1lLbG9NT0JvbmFETFhhUUZURk9TeGVEUVF6THhfZTVTblhyNUJRQ3BTMGJoSWltVzhxaGJyMUh1M19maDdwVVloVG9DTDVDSGJuOElJ?oc=5",
+        "title": "Fire Point Releases Missile Launch Footage Amid Kerch Bridge Strike",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-21T09:42:44.000Z",
         "cat": "cyber",
@@ -282,32 +328,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-21T08:02:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGplZjNZMTdDX0hGUm1EMnZJQjRNam5BSWhOWl9yTHh2TFdqSGh2MGFpSW5kVWkwSkh4X2Y5aE5Bb2h1cXFOTFpVcnFQVFJmR2g2bkZNcFNuTkkzQXhpbjcxQ0dYZHdsdmcxMW9CRmp5bXlLbUZCYWs5N3ZBMGlYTzdSMzZkeUs0a0RMRUxaZk9TVEJqMExQUFd5NXRiTkkyd09MVjRKTkFYQdIBnwFBVV95cUxQRFZyZVU4dnRIaGY3OC16bkRFSm9JaUQ1WkhQU0pWZlduWE5kT1d6aW05REpZWkttaEttLWNvUExMVXRSOE5aYXB2TDRuZmF2eElHQ1dRV2FGYno5V2RYX2wyZnN5NzZTLVVrb0hoN1RQVktrR0N3SElNMlYtNDJYWGxTV04wQ2cyUGdFY0RLRlQ1ZmJqRUVWeGVVQjU0S00?oc=5",
-        "title": "Drones strike major Russian missile and artillery depot in North Ossetia",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-21T02:05:27.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "TechnoSports Media Group",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSlZia1dUX3pTM0V3Mm1yaExtbklIUTdtTTdPakl6VV9LWXB4TFk4VDRPNXlXRFVSQm8zOWpWM2JGeFdzSkV3UnZlOUtUNm1TeGVvOFdhRmx5MnJxMGpmOWFZQmNOLV9pSHJPNTg2aGkycU1hYU5aOFBqN3M5UQ?oc=5",
         "title": "Libya State Telecom Cyberattack Disrupts Gov Sites",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T22:19:15.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-        "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
         "official": false,
         "forYou": ""
       },
@@ -362,16 +388,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-20T12:06:58.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ukranews",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWF9fcktnNnh1QThGY3FwVXIxczVqMjNFTTRRZ0FRYWJGVTRpOUlrTFZ6cWZwZzA2NTlab3A1UnpyRy12QTlHMVBpMXdjLTZEUFFxNlMzVTBqQzFZQ2Q3ejBoRmdaY0FlTmRaclJKcGlPX0VwOVpOa3gwZGFnb3k3ZXhmMWdhQ1hFOFJQYm1mdVhtZDFZUGdCdkp4eU56Q2hkQ19YekZmbzlMM2ZEVXNzQUo5cVNROElaMmdlQ0h1dkpKY205UFQ5Sk5kVHQwZ2VYVXfSAdcBQVVfeXFMTUtScUNYQU1Lc3RrNHgzaEQtZ3FiZlhWdlZtV2ZkQW9rbHhTeFg0YV85VVdSOXBmbWdmWTBoR3ktUGRRR05yT3R4VWZYblF5VEh2WkNtanI5UldEMGRkVzhoMHlXcTB3Q3BkeWl3Um9UNjA2NnBqVWxzVTZ2VElxVDUxUEJsZVZ5eDVPMk53eDBZR1NGNW9KMUZjaHdhbUhQV3VYdnI1dmpRVEcxeGR3dHZSeWRKUzF6OEphRWtqZXRxa1B6WldJTWdQbWpGLWctcFdNaGh5a2M?oc=5",
-        "title": "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-20T11:32:30.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -420,28 +436,8 @@
         "title": "Expert warns Nigeria to prepare for major cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T19:06:09.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Peoples Gazette Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmVORXFzUVZjelNGTnc3VlB1S0JCSnNGa3lmaGRtZTNWYWJyWWNYbnpLb0JuRlhJbE9kYWxqUlFjdU4yQWpfbWxaR2hOaFIxUl9mcHJyME1oYkhlMUN0WDhkRnFoVlF4R1BKbzg2SkhiWk1Zd0lvcTlyUmE5MmRPdTBoSWJSRkNhcUZza1p3S0poNk5ZLXQxU1ZLZnQ3Wm0tTVk1OVl4Vno?oc=5",
-        "title": "Nationwide Blackout: NISO links second power grid collapse in 24 hours to sabotage",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T17:31:36.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Medical Dialogues",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGFVTEVBMEVEUjdMc2FOcUZoemN6eGhRX3pxdktyaTJxMlg5TDkzYWx4VG5iVzIzSVVxMXlibkxfVEd4cThscUpSZVNaTlpsVl9ESmN4cDN4QXpycV9mY29QcGFzN2ppaXJicTdyTWVYcm1kd2Jodm1ZZjVDbWc5MEJIYkNqQmRBWk43TW9MdlZzMU5xWXhoRUtSdVY4eG15N3ZfZUppQkdITzVtWVVsUmxTc9IBuAFBVV95cUxNWVp6TG9YN0pkdjdkeVJ3TWdEZjRkRkZ2WXZGcFN1b0RZTm53M2xPLVd1UDI2UDh2RWN4NDU4MUxlOVpGcnhUbDVMblBLMERlWUdOampoZVlJU24tc0diMTA3cTFJVm5KR3N5MWd0TzItWVNvQkJ2OEpOejh3UC1EQlZTcXhFcTRoSEtLdzNtQmpRQl9BU1Fic2ZKa2E2d1UteGJZSE9CMURwcG5CRUVUUTFUNWY5WEEt?oc=5",
-        "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-21T09:50:54.918Z"
+    "updatedAt": "2026-12-21T19:38:17.571Z"
   }
 }
