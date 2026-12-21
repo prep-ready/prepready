@@ -4,6 +4,40 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-21T09:14:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Bankier.pl",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1JQY1JmLVlEdC1IUU9MYUJUNXJCZHJTU25yQmNIbVFiNTlaWEZkclJHOXlTdEtGQkhuTUdMcUtNSXpkd0pEZnlFeU9uY1RRNEdPMGJJZ3gxb2ZqekV2UXJfSHBESkNfZXQxc2UxTldqTThsLWFzcThSaVhadHFTNG1QaW1rVEl2aHc5bjB0QzdJQmlfS3dhZ2Q1aHVualBEZE1hTE5jN0JFYWJrV0lZd0hVdU1SN1FQZVp2NFhDdmJrUENpNkFuOQ?oc=5",
+        "title": "Dron startujący z dłoni jako \"ostatnia linia obrony\". Plany MON na najbliższe miesiące",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-21T06:21:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Rynek Zdrowia",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNWoxZ0dIS3VoVUZXaHV2ZTJvZktTNUpaQnRyVFdyUE5Jdld2LTYxcEpQNlMzRVY3VnZDTFVzUTYxQ0x5UjdxbzdCczhzTTRSQkNGSzJ2QkZQc056bm5GWHdJaDdPbEExckljUE1iemxBX1VDS1F6bGNZaWFIMmZYT1ZBbWQxRlk0bnNoTDNZTnBKblBZbEZYc1RKd1E4VzljLVprWHZBMzZlZ1AwdjNiTFhfNlpSaG10d0MzcUw0eG5ZQnI2d090aFZyVGZtM3RTNDFncHE1NEtYXzdSVmZZQg?oc=5",
+        "title": "Alarm GIS przed świętami. Groźna bakteria w śledziach: wszystkie partie wycofane ze sklepów",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T21:06:37.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtBdVdadDIzVC1FaloxeTVxQVlkVmdZamZrLUpMdkg5TmMwR3pESkptZG1hN1loaVltejUwRkpsZC1Hd3c3Z09DcWk0dkFLQUxqUlRNcFpaN18wT0k3aGhUVXVtTnhHclJGTkF4emMzNW1ZNmc4QmlPMGc5QzdxYS1HaVlOQTVqaHdBY3lYbTJhR0xlTkJEU2I4R3FNQU8wa2tF?oc=5",
+        "title": "Groźne manewry Rosjan na północy. Jest reakcja Norwegów",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-20T20:16:36.000Z",
         "cat": "security",
         "sev": 2,
@@ -82,6 +116,16 @@
         "source": "Polskie Radio 24",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnEtU193WkJuQ0xIU0FKUHFBWF9TQzE5QmlLXzlmbVluOEFBMVRWd3RUeC1hdWhPeldJSkloV25Oc2Ruay1kMllOdVc5MG9KWE5nMGFOTzJnUlBqcm12RnY3NjlCOUNudGd2RkZud2dpbXNMNFZEamZRa1JqLXk3a1QxMWRFU2Y4ZVhfSWNmQ1M4MUVobXdjck9mTlo0N01hQ3c?oc=5",
         "title": "Nocna strzelanina w Świnoujściu. 51-latek mocno krwawił, policja szuka sprawcy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T10:17:26.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1VvQzI1LWFXeUNZQzgwQnFkZnJGVXBnVURFa0ZmdjAyc1lxUG5mZlEwbVluaF9YREVGSlBfb29EbGM3NU4yLUc1eDZzYlE0ZWV5MW90amptQk1qbVIwSVlXUVRMYTlCTzZkXy1KSmVPT0k1U2pKQ0pHNlRfU0VzRHp6TllaSW81NEtmX0szQ0xabjBoUDJIc1BzVVlPU2hOS2pLWTBB?oc=5",
+        "title": "51-latek postrzelony na ulicy w Świnoujściu. Napastnik uciekł",
         "official": false,
         "forYou": ""
       },
@@ -190,57 +234,63 @@
         "title": "IMGW: 4 ostrzeżeń meteo, najwyższy stopień 2: Silny wiatr",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-19T12:00:01.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWVBOT25CVGdQZGZXdzBuMkJuZDYtQ0JYNlJObUNGRjVqaHFhcDdFU0JUR0ZoazlMaHIwOUZfZFR3S0dOa3RSdmNOOE9IM19ldXp0bUhhZUxmbHRwSG9Pc0FrNG5BNjJJeFFnRERkNUJTT3JuMHEyWUExbjVrRV9KZXRjMmVrV1VRU3BnMzN1aWlfU05lN1BPTHJn?oc=5",
-        "title": "Polski dron dalekiego zasięgu wygrał testy. PGZ liczy na kontrakt",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-19T11:53:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 5 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-19T10:42:41.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Business Insider Polska",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzVmMi1ZQ095M1gtd2F3MklqY3YxT1p1VDBJaVRkRFhyZjVDZzlmMFNCT0EyTmY3MjIybU1iVnVYYjFseFluOXZYSlN4VjhKM3g2UDlIZTUxNkoyaENrRFY4cjQyaU5PUlZfU0dfcHdxX0FOQzQ0Z3pxUFFQQjdzY3B3WGo3OFZ5VzZJSUxyVUVUZUJ3akwtdmhWbjVyY1VSeDRWZFZUT2NPOFNzb3JNR1dFZzlHN3BFOFE?oc=5",
-        "title": "Zakład lotniczy Safran w ogniu. Dym nad miejscowością Molsheim",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T09:56:49.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjRkRmdmWF9UWEpQd01CS1N5LUZidlpEbmFoZk44dUR6YXlKVmhkVG85ZWowVnVSUXF0MG5CazBKRkZyc2pkdzZEeXNOSlpwWUhob2pFbG9fZlBYWUhnYlhMT0VUQnlTU2NYZlBlSDhzc2QyMF9GRXJDN214Qm90WHdaQTdkTWc0V0V0N3FUVzVnYXEwZXVwb3FVYlc0WXV2Z1k4cnhnUQ?oc=5",
-        "title": "Pilny komunikat GIS. Wykryto groźną bakterię w filetach śledziowych",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-21T02:45:50.164Z"
+    "updatedAt": "2026-12-21T09:49:25.162Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-21T09:42:44.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "BBN Times",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRFVjX0x3ZDNmcUstbmFmZ1RWaHJvZXhQWVlHbHg3aC1CV2t3ZmcxUFlfV1hRQVJ4T3NVNmhkdmlRMEl1MXRXZDgybkNrWno4d05MWlhWTGhNLWY3NHZyM3MycXFiRmZTdFp6MUlmNEVwZF9VbXNtQjNYTXQxd082Q1hkZE9RMWN1cUxlVWFnU3g0eFBPQ2dkWkN5NzNKUk1MUnRZU2FpaWdYckxwdVdZSG1pMlhOVjlGdXdQRA?oc=5",
+        "title": "Australia’s Pre-Christmas Cyberattack Wave: CI-ISAC Raises Threat Level to High as Home Affairs, Woolworths, and Retailers Reel",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T09:38:49.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Odessa Journal",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVEJYWkF5NGpoek4tb0FKdXdWNnliQ2dzcEdtOG1oT3V1eHR6U3gxTkZVYzZUT2MyeVBIWElKX0loUjM1aExIZjVSc0RBSlNZWGdXWEE2WWl1M2FaMmpoWm1IeG14WEJtcUZGM1huMkxsLVJMX2ZmdDFkeDQydUpvdWhKbTMtbjVkVVhmRXhZb290VUVfRmNj?oc=5",
+        "title": "Main",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T09:22:43.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Defense Post",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR19wOFVBZ282QUpCRDEzXzlGaThrZzM5RTBKaUJWRmZNQ3haakdLR1ZfakdqYjRZX1hpVEl2TDRGcmlLelNvdkI1a09iSUJtQlRWaDFlTERSYmRJTVJ2R2NWQWZXWXRFNjRYNS1md3dadHFTX215SmtrdW9RYjFtbEdoRWxIR0xTMjd2eA?oc=5",
+        "title": "Australia Brings Forward Precision Strike Missile Production to 2028",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T09:00:50.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Philenews",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzNhbHh0SHJ5MXI2aFlUOE05VDhMaEJGVkJ0dnZxQ3NPS1lWRURjdmVMTzRfUWthZnhJWkMwbEYtMVFPQ2VxckFHcE5FUGQ5ek4zVlROV3IwVWRkTnZhZnZnRHQzY3JfdHZyU1JZbHlkWENib01LcElDMEE5Z3hNa1RiaVhfbk54MHhpNTVlMGFMeHFrLThB?oc=5",
+        "title": "Cyprus faces blackout risk even in winter, association warns",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-21T08:02:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New Voice of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGplZjNZMTdDX0hGUm1EMnZJQjRNam5BSWhOWl9yTHh2TFdqSGh2MGFpSW5kVWkwSkh4X2Y5aE5Bb2h1cXFOTFpVcnFQVFJmR2g2bkZNcFNuTkkzQXhpbjcxQ0dYZHdsdmcxMW9CRmp5bXlLbUZCYWs5N3ZBMGlYTzdSMzZkeUs0a0RMRUxaZk9TVEJqMExQUFd5NXRiTkkyd09MVjRKTkFYQdIBnwFBVV95cUxQRFZyZVU4dnRIaGY3OC16bkRFSm9JaUQ1WkhQU0pWZlduWE5kT1d6aW05REpZWkttaEttLWNvUExMVXRSOE5aYXB2TDRuZmF2eElHQ1dRV2FGYno5V2RYX2wyZnN5NzZTLVVrb0hoN1RQVktrR0N3SElNMlYtNDJYWGxTV04wQ2cyUGdFY0RLRlQ1ZmJqRUVWeGVVQjU0S00?oc=5",
+        "title": "Drones strike major Russian missile and artillery depot in North Ossetia",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-21T02:05:27.000Z",
         "cat": "cyber",
@@ -390,58 +440,8 @@
         "title": "Wockhardt Confirms Ransomware Attack on IT Infrastructure",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T16:02:31.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zTVAyTVZhcnhOQl81RzBUVjl5QzAyUS1LVkwtdUlyeHAyNTlfZkNfLXVXV3FsSTNrek9jZHVzN3lCQldVMVZTcV9RZldwVFJ5ZDNyeXV5cUU0akIy?oc=5",
-        "title": "Avigdor Liberman pushes missile corps to hit Iran in minutes as critics cite Air Force",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T14:00:10.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzA0R2FjTUpNVFNPWEktSm4zNW5VTmFrQm1RWjk2TXdkaWFIbWI2MEZlemdhRlJOTV9rell5S01tWGJXckw1TlJBV0R0R0w4MXJHMlJSc1NZY0tMX1lIekhQWTdVUDAwRHFrUVptUjc1ZVlkdjRWYjVtS01Fb0ZCb0cxcWZ5MTJvOGJYY09sTFBaR0JUWDVrNWFCNVFmZjFDRk5DeGpNWjFlUU53NE44TXJCQndNU0lfc1lfa3FZZXJRVGh2OGJXcnU4Y05uQdIBzgFBVV95cUxNRWR6NVNGVE1SdE96b0hoaGxzYWRoeEVJcWdwUTZEMkdBMnRGbnZPNW9tMEFHSnZRa0xBbmEwazlCRm1aUUJ4UGV1b2R1MXg0WFlTaUMzYWtIUnRhWnBUSWtrdWtNTzQzdTBDY2czMzREWkc0ejdtTmszb3NabnNlZGNSa2YtZUlIRWpFU0JxTGZsWGJHVFZlSXFGRTgwamxoYVhlbi1GUDRGeFhNOHhiZTl4dlJKZ0VDMDdad2V2bWxNWWlEaTdHVjVJRVAydw?oc=5",
-        "title": "China’s Fujian carrier boosts far-sea strike mix with YJ-15 supersonic missile",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T13:25:15.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWs2TFh5S1NHSlhJSnc3NXh2VTQ1LVBjVzVZVUdRWU1HUXdodXV1S1Bhdm1Fa1ljTGdMN241NmhvRFIzUUxNSTlIMFBkQVJNRlJuMEpOZkhUZ3QzWGl0YWhiaWh6TUlMTFdOMkVFZkRZSEVFTzVxSW1nRTVNRmcwdmdycTBtcEJ3VGlCRUhlVXZXdWtBOGt0NWg3YWFmbi1JSzZMRDRUeFlaZ9IBrwFBVV95cUxPOG1Hd2lIdUtHa3V5aVdPajd1YzhCdVEzU1FiLVN4ODY5eW9ZOEwtMXFRakpHcjNXdHhtRV9KQU9ZWkxwNlc0N1JsVFFrTXVtVmpnc05peTdITU1DbGxVdzRVNDMwbjZNMmdVeFhqaF9kbXp1a1ZDZVpNZnl2UzlBTVdYd3B5eHM2UWswYWowODFKYWFfVjdEQ0ViQ3gwcUdqMkJKYmQySmZaOEtuSXZn?oc=5",
-        "title": "Baqaei Links US Airman’s Suicide to Unlawful Iran War",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T11:41:23.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "ET Now",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQ1BIcnpCeFlqMHBITDNsWHhpOUZIeDJpY3djdG9yMnFfeVJRVjktWnJzZi1zaWk4QXlQaHA4TjRCUlpRbUZ2ZU1nRTE4U3Q3VHlSODBHRjJ5U3EtVFYweEZQa3dNOHlGaXlYd1VNVGRuT2R6LW9CYWgxdjN2dEdkaV9tR1c4amU1eWF1ZGthX3dxcFJPZ2tySk1EVDFIa2lxenBBbm1FR0QtYnRmUFNPVnNlbGZOb3VmN1p6ZEtzSWtSQ1lwdENXMG9RT05PZWNSV2pUZmdsTWZEVzM2U1V5UzBubGk3OXVHVjZXNE5NTUlIZDFlQUIwWnJ0S0wzeEIteXBwR2JFaV9Oc1plZzdRRHpVTU40Z9IBmwJBVV95cUxQdWFxRDQ5TndxT0lWNDljZkdHdTdLX0lVX2J2Ylk2QlF6enNKdDZScFlLUzJ1Y3JHSGVLZGdoSjJqQzAwQ3VDTlRPYm84Z3dLM010TVVGZzZuWUowYU5nRG81YzlHUU1HZmVCN2dQZFJWbU03MURoaEthZk1YS3Y5QjNkUkE2YUtweVBSVjZuR2JQYUlUc3dTRFlIaHNpTWJrSFFSUmxOeHVBV09oV2RTSzMtZ0FfZlVRVUNqZ0YwS3A0TDc3RE5abWRLU0tSX0Q4WVNGendJT3JOUkNEQ3FSN0RJV1ZKVzZ0MGtMSXJrVnpVUHFfRVhXV19ZMHFTNV8xdnBzYVoyRXppTW45OE9iRmhlM3FWdzgwcXF3?oc=5",
-        "title": "From SBI to Tata Electronics and Kudankulam nuclear plant: India's biggest cybersecurity breaches and attacks in 2026",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-19T09:29:53.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IdUNEd0tTanFlNnlJTkJxbFZUNF9iVHZJQ3BVVlFLSTVaZ2Q3d0Z3U01SdGM1WHFnUDJiajB0LXJ1T0M0Z28wcTZscV85VjN1LUd6T2xZU0ZQQ1haTzhzbUFWcnlVSmt4WXk2TTUyUlJfRU15ZWfSAXtBVV95cUxNYXV6SHZKUS1PcVlLdEQ4dmdzNUdKck1JLTg0V0F1TzFEc1g2UzBHUXdUdUd0MkdOSzg0MlNhVXVZakVUTDdBWmI2QnRKVWQ3SG95djhkbUo2S0NmbEZ3bENMamdiVF92XzBzdlcyUDVSTEpWcWVUeEIyb0U?oc=5",
-        "title": "How much is the war with Iran costing the US? - ABC News",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-21T02:48:01.007Z"
+    "updatedAt": "2026-12-21T09:50:54.918Z"
   }
 }

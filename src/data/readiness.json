@@ -2,7 +2,7 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-21T02:45:50.161Z",
+    "updatedAt": "2026-12-21T09:49:25.157Z",
     "score": 20,
     "delta7": -20,
     "ago30": 44,
@@ -132,7 +132,7 @@
         "id": "weather",
         "name": "Pogoda i żywioły",
         "weight": 15,
-        "value": 13,
+        "value": 10,
         "sources": "IMGW · GDACS",
         "trend": [
           34,
@@ -142,7 +142,7 @@
           34,
           59,
           33,
-          13
+          10
         ],
         "mode": "auto",
         "raw": [],
@@ -255,7 +255,7 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-21T02:48:01.006Z",
+    "updatedAt": "2026-12-21T09:50:54.917Z",
     "score": 34,
     "delta7": -5,
     "ago30": 29,
@@ -296,7 +296,7 @@
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 48,
+        "value": 42,
         "sources": "GDELT · Google News",
         "trend": [
           58,
@@ -306,7 +306,7 @@
           50,
           65,
           42,
-          48
+          42
         ],
         "mode": "auto",
         "raw": [
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 26,
+        "value": 36,
         "sources": "Google News",
         "trend": [
           30,
@@ -375,7 +375,7 @@
           35,
           28,
           24,
-          26
+          36
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           52,
           44,
           41,
-          43
+          54
         ],
         "stale": false
       },
@@ -430,7 +430,7 @@
         ],
         "mode": "auto",
         "raw": [],
-        "stale": false
+        "stale": true
       },
       {
         "id": "health",
@@ -456,7 +456,7 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 44,
+        "value": 45,
         "sources": "GDELT · Google News",
         "trend": [
           48,
@@ -466,7 +466,7 @@
           46,
           24,
           10,
-          44
+          45
         ],
         "mode": "auto",
         "raw": [
@@ -499,7 +499,7 @@
           42,
           80,
           58,
-          60
+          62
         ],
         "stale": false
       }
