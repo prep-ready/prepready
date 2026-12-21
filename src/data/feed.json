@@ -236,11 +236,31 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-20T22:54:42.236Z"
+    "updatedAt": "2026-12-21T02:45:50.164Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-21T02:05:27.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "TechnoSports Media Group",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSlZia1dUX3pTM0V3Mm1yaExtbklIUTdtTTdPakl6VV9LWXB4TFk4VDRPNXlXRFVSQm8zOWpWM2JGeFdzSkV3UnZlOUtUNm1TeGVvOFdhRmx5MnJxMGpmOWFZQmNOLV9pSHJPNTg2aGkycU1hYU5aOFBqN3M5UQ?oc=5",
+        "title": "Libya State Telecom Cyberattack Disrupts Gov Sites",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-20T22:19:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+        "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-20T21:35:18.000Z",
         "cat": "cyber",
@@ -420,28 +440,8 @@
         "title": "How much is the war with Iran costing the US? - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T08:56:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Modern Ghana",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMml4c3VlbmtuX2VFMHBreFBCWVd3RjBYOTA0U2JpVHNLMEQyWkpuWGQ1ak52c1VncHlaTHEweEpxWE1EMjhJemZPUFNKaUE5elV5NlRMT2psQmZBdDB3YVFNRkJodEMzbC1iOFlOakNZZU9PaEJxY0ZXUE9IUkpDSEJYZjQ3RVhGR0RNWDBLRExLbXfSAZIBQVVfeXFMTnJ0cHA3MGdrdDhLY25iNG5VckpWWXVVbE1BemNwTkQ1M0FUR29pRzB4ZmNfQWRBQW1Zd2QwVXlXVHh1N0p4dGh5RUtvQm00bTdxWkNzdmo3MXZIOWladnNqVG1HSEFrTjZtMlJhU1JINFVJYWRucXJtZTh0WVB4bW5kSkJhSnlLN3FvSHhfbC1DNlE?oc=5",
-        "title": "Nuclear War Is Closer Than the World Thinks",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-16T16:59:42.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "ECDC",
-        "url": "https://www.ecdc.europa.eu/en/news-events/risk-general-population-remains-low-following-shamonda-virus-antibody-detections-blood",
-        "title": "Risk to general population remains low following Shamonda virus antibody detections in blood donations",
-        "official": true,
-        "forYou": "Usually no action. Check your first-aid kit and expiry dates."
       }
     ],
-    "updatedAt": "2026-12-20T22:55:35.219Z"
+    "updatedAt": "2026-12-21T02:48:01.007Z"
   }
 }
