@@ -4,6 +4,30 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-21T18:05:50.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR19aS0dSWV9sR1FFdVlPOURNQnFFaUhvX0JNUnVhLUZHNWU2NjM1ZW16SGJoRXdXbjEySHdVSUNYOGt5VkRlQnVGakZXbGVraFJ1VmVaSDFoVEpILUtQbzhMMjRmb3ZQVzJ6QUZvbENlczJGRm9kTG9EUDRZSzFSVnctMUVFb08zRXRrV1R3V01RMm9mT0sxSWVEZ2dwSUZ4X1hXWA?oc=5",
+        "title": "Polska armia dostanie \"Małe Łowiki\". Będą polować na drony",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-21T17:22:23.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHBvTGVwUWFJVnQ3QW40LUJuR2NfY0ZLMW1sLVdiRkhabW1ETV9EakZqdGk2S19EYVBZQnozdFdORjRnNjdWVHBCZWJTbWtic1htVnNGTG1VNnVVc3NIaURIXzgtbnhoSk92Tk9neUM1cVNVbTlIS2d3MDdtYXBYdjlfOHY0U1BVbnh1UU8tODQ1NlFRakxSVF9CSnhudzZBTi1j?oc=5",
+        "title": "Polska zbroi wschodnią granicę. Tarcza Wschód ma kupić bezcenny czas",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-21T17:22:23.000Z",
         "cat": "security",
         "sev": 2,
@@ -52,6 +76,16 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-21T13:31:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Medonet",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUGxGQnZrOXZnRGtUMjlzamE2MHMzS2RFUnNxV3RYRHBBamRDUDFNeUlOSmV3a0ZpdWdSYmdnVGJiMndKUjhuWnRSUHVLY0RHbUhUZ3dqU09WUkx2MXRPYWdURHF4ZGZiVlVnUFVlVHRQNjdOTHM2QVFxZUhxX3BMU00tTkhpN2gyS0p1Y1lsNzVoUGZYOFEweDg4T0RLMkJZUHVwYXd3LXpQMEw2TzU3SXF1TzVJT1V6cTFlRVpBaEFLSWNpTTROcDd5MkVUMGVRaE9UWE1nOFFRelZ1Y1YzOQ?oc=5",
+        "title": "W tych województwach jest najwięcej przypadków grypy. Farmaceutka: fala infekcji",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-21T13:30:53.000Z",
         "cat": "health",
         "sev": 1,
@@ -80,6 +114,16 @@
         "title": "Zamach w Krakowie. Śledczy mają wyniki sekcji zwłok ojca sprawcy, \"przybliżamy się do wyjaśnienia\"",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-21T11:38:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-21T11:38:00.000Z",
@@ -186,64 +230,40 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-20T13:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmdkNVlLenFwY2w4Z1h0a3JHaEdhOWRQZUdCNHdiZkJJMU53eVAxQ2NGZHM5VDhWYVpzcWZOSTFwNG5XMmt0QzNwTXloLTlWcW9KMXEyaFFnbTRGc0ZveUQ5TEVDY1ZXQmpoTENuMzFwZFpSMXM4R2I4Um84LWJLbmNnR01tNWMtbF9zVkxrcElYdmMxWjk4LXB2UQ?oc=5",
-        "title": "Polska może zostać liderem w NATO. Pierwszy kontrakt już podpisany",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T12:36:01.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMi16eV9jdVFHX09lRnVWWE5taFZNVUFKSUZHZGZUcm9nVGNPREYwLVJ4ci1leUMwYVFZNWNySXpIQjgzYWFUNVdKbS1pdHlsTHZsdjNXcmdHVk9WNkg2QW1EbDdCemRmbFI2dnhRalZQd0FCcmUwLU9FTGtrV0lFNWRjNzczdmFQLXk5MlREcjVBQXhNaFlBUmVyeG51SE1SNHd6UGtXbkVlcDRfbDdv?oc=5",
-        "title": "Dron w rejonie warszawskiego lotniska. Samolot SWISS odszedł na drugi krąg",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-20T12:14:02.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcU1UMVBjb3pFWmJGZ0VkOGNkd1VYdVNyZjFWcC02Ui1wMElROUEzNWNEUU5RN19ES2FoYUlPUVl4R1hQdHFtOTlYM0lUWURZbkd3UWpQTTJNUUhUNjVtcUFndWhPakhvYUdSSEdjZ2RJUl9vNU9tRG0wMEltcDVqSFAybTM4cFVfV0pxRGdxVmFMR1o4UzF5X1FlUE4zd3NpUXNHM09ucVZtbzg?oc=5",
-        "title": "Dwie ofiary ataku Rosji na Zaporoże. \"Jeden z najtrudniejszych tygodni\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T10:27:42.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnEtU193WkJuQ0xIU0FKUHFBWF9TQzE5QmlLXzlmbVluOEFBMVRWd3RUeC1hdWhPeldJSkloV25Oc2Ruay1kMllOdVc5MG9KWE5nMGFOTzJnUlBqcm12RnY3NjlCOUNudGd2RkZud2dpbXNMNFZEamZRa1JqLXk3a1QxMWRFU2Y4ZVhfSWNmQ1M4MUVobXdjck9mTlo0N01hQ3c?oc=5",
-        "title": "Nocna strzelanina w Świnoujściu. 51-latek mocno krwawił, policja szuka sprawcy",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-21T19:36:21.547Z"
+    "updatedAt": "2026-12-22T01:55:45.535Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-21T19:32:29.000Z",
+        "at": "2026-12-22T01:32:35.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Herald Sun",
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcDF1NjFsbmxpWjBpZnNGTGJHVldQQTQ1ZVVUVHJoOXVKbkNSbDh4VUs2SmVzcEpaNmo1UUpSLXdqS3NPYmdRMTFOVU5GaHRNYWJlVzFpYTNOazVkbG16RmY1dkRaalBwdE4tb3B4V2g2NldXUXpCWko2WjlsbzZzOVEwT0ZnNEZvdTE4TzlNc0wwSGdITmZITEJFQjVHaS1RRTdCelVDS2pzcU9wOWU1d2QtdXBXNHJmRERfSHNqVnJzandaTlFkMmUtSjRFZ08xT0t2NTEtSm9lTUFXdmx2VXV4NC1Cb1ZDSVhnbzM1VHd6djg0ZFhPZWM2bDNrM3lHRlJoeg?oc=5",
-        "title": "Could your suburb lose power this summer? Secret failure puts Melbourne on blackout alert",
+        "title": "Could your suburb lose power this summer? The secret failure putting Melbourne on alert",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T01:30:57.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Outlook India",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0c2UmhpdE52SXNtZ0pLN0lWM1JJejRUZFZDWm95dHM4bTFTdWJfREIzN2pyT2tERjJYd2pnXzNxWHNqVVl1ZnlHQmNwM2lqZmhqc2gzRmhCR0Q0SlNhVTdzSlVCWXNSb1VxVXVZN2RPc21UdTRRSk5YdmdoajUxdU9ZY1JhNDRWSm8wT1V4dVFmOXpDaXR3SGZHZTBEVDh60gGuAUFVX3lxTE93SnZsaXVhYVVNcUhYQzN6YmpCY0VrQUxSN2pwTDV1OE5kT00xZ0pYT0N4Y2hmd0ZmY0ExazdEOHRuNkRmTGpkYlktLUt5cVhmdVE2RmxXYXE3OXJDbFhFN2pyVFotQ2ZjTzFyZlZIV0dnNTdDMjlqQWdnOGJRMXY5Y3lxRU1jU0lrNWtNNGlrRTNvSTFIU2ZpMllKQU5EdUpRQjduS0FfaWFpQm1ydw?oc=5",
+        "title": "Iran Claims Missile Strike On US Military Base In Kuwait",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T00:55:41.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WPXI",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzBNM1BCODFTcUg2TzFNU3BnT01BT0tnM2FUNmdiM0QtcjFjd2Y3TW84ZGR6bkc5cWJyWnJUaTRUNHVWTDlDS2ZjZFhiRHRYRGxCWUtlQVBZTVpSNE5zNi1ZSVQxc19MbVBGT2RvVGhKQzJjMlU4VWNXTzVLdS1WcTdYVnN1cUFmR2c5R3VsUVpzd0k2Ri13cF9DZlE4OUZ5RHV5b28tVG1MVk92?oc=5",
+        "title": "Suspected Cyberattack Disrupts Carnegie Mellon Systems",
         "official": false,
         "forYou": ""
       },
@@ -416,28 +436,8 @@
         "title": "ZetaWorlds expects to shut down after cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-19T21:36:22.000Z",
-        "cat": "disaster",
-        "sev": 3,
-        "source": "GDACS",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ",
-        "title": "Earthquake in Turkey (Orange alert)",
-        "official": true,
-        "forYou": "If you have family in the area, check in. Review your own evacuation plan."
-      },
-      {
-        "at": "2026-12-19T20:58:01.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Punch Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDEwV1MxbnpLdS13MHZFdUVhV1ZlLXY3U1JCVE11YWJaMXJycUtpbXZJRjVaMUlkTHRxOFJQWkhtZE5HLVE2eGJwOUZlV1FvdTNKTC1CWE1NR3VfOWppZUQtVXZMSXhQWWVUaElrdDI5Ql9mVVdudXU3UmFfTjAzSmJMQXc?oc=5",
-        "title": "Expert warns Nigeria to prepare for major cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-21T19:38:17.571Z"
+    "updatedAt": "2026-12-22T01:57:57.829Z"
   }
 }
