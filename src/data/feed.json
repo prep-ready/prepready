@@ -4,6 +4,104 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-22T14:46:49.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHM3SHoyZlJlWHBKOGJsRmxnTVowekFqMGNnUkhxUHVSaEpLaEJaOWQydjJ6UUw2ZEgtdjIzbzhodkQ1Mm1ZT2xOYlp3c1JXLXBuMUxIaTJCeUEyR2FYbjBkOXR1SkJnY09oRUgzRmkzTUNfdjNndTE2aTRfQkpZUHRJek5zYXE1dVRISk1kUlRWTDdKaWE1Z0ZMODlzaXRLeFE?oc=5",
+        "title": "Policja namierzyła 47-latka poszukiwanego przez Interpol. Ukrywał się na wyspie Man",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T14:29:30.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkZFbHNsU3RYaTU1SE40bl9LWEJzLXpzc1JkdGhkVXhaTmFINUJJeWctYWZtU1A4MG5LZXFnR1hBMEVuNHNWYVdkdVJkeVVnWFJGS2o0OE1xc3J0N0lKZnNqakdSazd5WUhIZ2NKQWJIbkRueWFHM1FPeXpGUVpiTGJiV25nUEtjOTVMN3lndWM0c2JydnNZeFd5MkJTeE9XNjJxTXVJRExhNThEVW1aS09rNXRoTV9GOU5sampFdWZaZDBzRVVHSmRneGc2aExaVGRBamphdDlkTzBNMlVOMHh6UEZWU29YdGFr?oc=5",
+        "title": "Do plecaków polskich żołnierzy trafią drony kamikadze, które obronią ich przed dronami rosyjskimi",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-22T13:42:07.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU08wZjRJaGU3UUttVkNGRFJnRm1VNzQ5MXRMT2VjNlU0MzVLbDY5c05HZmkxWW0zZW13dkFyX0hiUTRpSk5HT2xhNE9SclhWZGhUTHRCM1phdmJsdGZTb3JFcWRnMmE2QnhjVmZIbk5ZWW9mOTBPc05mdGEwaVlrZlpIdDJNQmdJdVpTYnk2VFk5dmdUcnRfMHNRWnRqVlBRR0VRRVotbzFpTmd0?oc=5",
+        "title": "Żołnierze bez świątecznej przerwy. „Polska świętuje. Wojsko Polskie czuwa”",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T12:34:02.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWxqbjVCYlJzSjJLNTF6TTJkVlpXYU9sQjBYS0ltSzZtU09URUJuVzVRVUdvZ1VBQ2UtUzk5LXh4eUptR2ZyY243dVJialJhSXJXMjlCSXVCUTlVa1lnUGhHeWtuRzdYQlQxeVRXTmthTlZsVlZxMzM1VnlFSzJKdWs1WDNtbEFhQ1VrTHQ1VnljQ1pBeUNzb2FuWWlBSUNiUWc?oc=5",
+        "title": "Strażnik sam otworzył mu bramę. Kulisy ucieczki z aresztu w Krakowie",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T11:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-144751/",
+        "title": "Podatności w oprogramowaniu Sylius",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-22T11:46:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-22T11:27:26.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYjVDX0tUcWt2X1NxVGVWSHRvWTVwV0NDalkybHN1ZzIzQUZDN2xnZmJuV2FtQUNNTHk5ZXp1Y09CeUgxTEFMN1N6YzZvRmNyRWl3cEo2SXU1R041RnVzQjZIamRlMjM1aHYyMlpxT1pMbWZpR1ZQbm41WDJUVVFmX3pPeFEtaDNhSmkzUXlfb0l2VG1XRzBNYzJVYmR4aThaTC13Y2ZTQmt5WTBtQXgwX3lsQ2VraVRDendlSVV2OG9vd0lLeTU3WHNEa250TjA?oc=5",
+        "title": "Zakończenie dostaw pierwszej partii Rosomaków z wieżami ZSSW-30",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T10:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-150101/",
+        "title": "Podatności w oprogramowaniu yii2-grid",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-22T07:07:38.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHNITzVoQmotWFlfRFBNaEdXTTdZUFlOYXp0TnZLZXlmTXBWUllTZERRbmFBTHdtUVlmOXdjYkFuWnhjSTNlZFYwSUx0MFBWb3BvNVRWYWdkMllMNVF6NER0d0dadnBockNtWFEtMlBrNXhyNWE5ZDN2RnFnSjV5NGNtMk1rUDI0dUItNmp4Yjg1bWRLSkFUZ1Z1YTRXVHlNdjVPNkJseFgyOS0tcWJfaXMwdFpFX294Umo4bHJB?oc=5",
+        "title": "14-latek miał w pokoju arsenał. Groził nauczycielom i uczniom -",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
         "at": "2026-12-22T06:02:00.000Z",
         "cat": "safety",
         "sev": 2,
@@ -132,118 +230,40 @@
         "title": "Dwie fale zakażeń nakładają się na siebie. GIS ostrzega przed syndemią",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-21T12:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-141174/",
-        "title": "Podatności w oprogramowaniu qcadoo MES",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-21T11:41:23.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3hBZkJqNXpycjU2MUZsalNnQ3hCVDJSenhIX0NFUDlMZUh2bGlxWUU1ZEZvYTZSN25UVlZMT0o0SzYxMWUzeEZwWnJNYXpPYzhyT1FtU2t2WjZkU2NtZFdnRF9hLXBlNUJmNDZwTHV5YjYweEtWZF95eDdfMDNBVVp1NHBJc2ZkLVoyQjJhVElxRXN5bEpzSjA4THIxelhlQTYzSzZxczBmRFVKaC1lZjJwQV80RDYwZmNzN01qRWkweVNkT3FR?oc=5",
-        "title": "Zamach w Krakowie. Śledczy mają wyniki sekcji zwłok ojca sprawcy, \"przybliżamy się do wyjaśnienia\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T11:38:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-21T11:38:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-21T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-133931/",
-        "title": "Podatności w oprogramowaniu ResourceSpace CMS",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-21T09:14:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Bankier.pl",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1JQY1JmLVlEdC1IUU9MYUJUNXJCZHJTU25yQmNIbVFiNTlaWEZkclJHOXlTdEtGQkhuTUdMcUtNSXpkd0pEZnlFeU9uY1RRNEdPMGJJZ3gxb2ZqekV2UXJfSHBESkNfZXQxc2UxTldqTThsLWFzcThSaVhadHFTNG1QaW1rVEl2aHc5bjB0QzdJQmlfS3dhZ2Q1aHVualBEZE1hTE5jN0JFYWJrV0lZd0hVdU1SN1FQZVp2NFhDdmJrUENpNkFuOQ?oc=5",
-        "title": "Dron startujący z dłoni jako \"ostatnia linia obrony\". Plany MON na najbliższe miesiące",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-21T07:21:24.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUTd4bXFJZGwxeHU1VEhVTTVUZkE1cEhwX1BTajczM2ZTaV9PQzNfX3Z6QTdNWWMzYmRqZUVtblZlQmJqeGh5amZEalBpZEJ1YXFPS29QejFBTTZpTzhBZHM3ejVKSFJmQUVBQkNZa3liYW9aODZOb256Rkg5TlF5UWJCbUprTVV2Q25j?oc=5",
-        "title": "Zawyją syreny, RCB rozesłało alerty. \"Zachowaj spokój\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/syreny-alarmowe/",
-          "label": "Sygnały syren alarmowych"
-        }
-      },
-      {
-        "at": "2026-12-21T06:21:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Rynek Zdrowia",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNWoxZ0dIS3VoVUZXaHV2ZTJvZktTNUpaQnRyVFdyUE5Jdld2LTYxcEpQNlMzRVY3VnZDTFVzUTYxQ0x5UjdxbzdCczhzTTRSQkNGSzJ2QkZQc056bm5GWHdJaDdPbEExckljUE1iemxBX1VDS1F6bGNZaWFIMmZYT1ZBbWQxRlk0bnNoTDNZTnBKblBZbEZYc1RKd1E4VzljLVprWHZBMzZlZ1AwdjNiTFhfNlpSaG10d0MzcUw0eG5ZQnI2d090aFZyVGZtM3RTNDFncHE1NEtYXzdSVmZZQg?oc=5",
-        "title": "Alarm GIS przed świętami. Groźna bakteria w śledziach: wszystkie partie wycofane ze sklepów",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T21:06:37.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtBdVdadDIzVC1FaloxeTVxQVlkVmdZamZrLUpMdkg5TmMwR3pESkptZG1hN1loaVltejUwRkpsZC1Hd3c3Z09DcWk0dkFLQUxqUlRNcFpaN18wT0k3aGhUVXVtTnhHclJGTkF4emMzNW1ZNmc4QmlPMGc5QzdxYS1HaVlOQTVqaHdBY3lYbTJhR0xlTkJEU2I4R3FNQU8wa2tF?oc=5",
-        "title": "Groźne manewry Rosjan na północy. Jest reakcja Norwegów",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T09:37:51.035Z"
+    "updatedAt": "2026-12-22T17:18:55.230Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-22T09:26:41.000Z",
+        "at": "2026-12-22T16:07:41.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "News12 | Brooklyn",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbFhyakR2SEpfSUJkdzZ5T2ZncmEzN3RnRlM5NTN3UHlnOTM1Y05NNFZCNTdqaVM4aXc3eVpqaThmRXV2TkcyNFJ0TjRxRWpGLWZyTTJFdUdlTlY2bFI1U3U2VU1lX1pQYzhSWXhVSTJaN1k4a2FLMzd6OHNnMnF0MUdjZ29ybUxMT2NCeTVxd0F1V0RyUGJqLXliOW1MQWxMMlJFMk5zN01ibUU2ZVEtM3JWeFJ1LXN5b2VPOXQ4ZWhkaF9TdVZwMVJnM05iOERQbGdtcEVwVC1tMXRMNVE?oc=5",
+        "title": "Christmas Eve storm bears down on the tri-state area. Here are some helpful resources",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T16:03:45.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVg2VXJnMGZUYnNUZXM4aHhzWjdURkJTTGVvcjRSUV9CU18wQjh6elFYVXlnaVhTSjlnc3gyNTBJVGhuQ2RHNkJWVXZpVHJUeHV5THI1Ui16V1ZZN2RKeHQyeWtPY1F6bXFmUDlHMlpiOC1qRGozaExnRVd2c255NUxiaElodnJmOHI2WGcyQXB5d0FtQ0xPNnBCblA5dDhTWDlxRno2cmI2OXFBVVRkS2JGYzl0ejBUa3UtTFVWdkFsbzVMeWVXVktoSzZISmRaWjZkMWlPUDVLWnFjcl9MSV8yaUY?oc=5",
-        "title": "Ukraine Successfully Strikes Russian Military Target With Its Own FP-7 Ballistic Missile for First Time",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDI3cnNUcGRPSW1CVkZIWGdMMGU2RktlX1ByWFdsVXRXQnA0YW9PZXJ1ZnlPOGN1ejBNeXZEUURjMW1pYjBSdkYtZTRvckFGMWdFMzJabGN6MXQ0SDFQNDFMazk0cTI2cTlsSm5wSHF6V1l3elZOal9EX3BvTnVQTWhKY1lEN3J2cjRtRENTYk5hOGw5MWVZMGJXZjlVRFFuY1F1NzJlVmIzc0Y1bHc1c2NZcTVsVUx3cDRXNlcyQlB2X3NVSjZOUS1n0gHKAUFVX3lxTFB0Mjdyc1RwZE9JbUJWRkhYZ0wwZTZGS2VfUHJYV2xVdFdCcDRhb09lcnVmeU84Y3V6ME15dkRRRGMxbWliMFJ2Ri1lNG9yQUYxZ0UzMlpsY3oxdDRIMVA0MUxrOTRxMjZxOWxKbnBIcXpXWXd6Vk5qX0RfcG9OdVBNaEpjWUQ3cnZyNG1EQ1NiTmE4bDkxZVkwYldmOVVEUW5jUXU3MmVWYjNzRjVsdzVzY1lxNWxVTHdwNFc2VzJCUHZfc1VKNk5RLWc?oc=5",
+        "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T13:00:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "DysruptionHub",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUGl6ektGRHhHOE1JMnhuYVRpbUcta3FSMWtjdmFFQy1SdS1DS3hXajliT29nb2ZxOEdvTzJMVFhTUno3WXR1R0l2cDhIekVOSThPUjhZeHpQbDdYc2pJODB1NEl5d0wyUHlEOENkODdNY3IzQk9UQnBmVlI?oc=5",
+        "title": "Erie Indemnity reports minor disruptions after cyberattack",
         "official": false,
         "forYou": ""
       },
@@ -416,28 +436,8 @@
         "title": "Trump blames Minnesota governor, not Iran, for cyberattacks on the state's water systems - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-20T11:06:21.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Middle East Eye",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2dqR0tHT2ZrV1FKNmI1RXVhS0lqYjVZdjFxeUVrcjJVOHNPLXBTNzcyVmg3WjdDUWtQZk5pX3dESWxKRWFfMmRfNk55THhpNm52TVZ6SjVQdkx6cFhCN2swaWprVU94ZTBSWThiY0VSbXJfYTJKUFNpSzBWUUxMMXNiUS1wenJsOU80YWt4VjBTSVAtcHc?oc=5",
-        "title": "Live: Houthis threaten to strike Saudi ports as coalition downs cruise missile",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T06:45:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Hypergrid Business",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbFk4enJpTlRxRFlXQ3haODJ0amZwVTlpbU8teWg2VktLX293Y1d6STVrWVpJME0yOHFudTFpRng0emh5QmxqN2xHTDJjOG1kVGN3UXlFekMwUlFuTDdrZlNFUjhsOFkyQjNhOE1PSzBxTHZtVHJoclVBVVkteTktRmpUV29tYVI3WmRObm5mbi1aMmpvSVFv?oc=5",
-        "title": "ZetaWorlds expects to shut down after cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T09:39:13.288Z"
+    "updatedAt": "2026-12-22T17:21:03.602Z"
   }
 }
