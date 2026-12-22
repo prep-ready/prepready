@@ -4,6 +4,44 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-22T06:02:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Rynek Zdrowia",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRXVyRjZvTWZ5a19sQ051Qm5WYUU0UFJwV2V0NVNvZmFQYmZQT3pRUEhuTGRQRFhNLWVsVEZVY0ZKaHlUTjFGSFAwbm92Zm01V3VOWjlSaER5YkZNTThVNW1NcENucS1kRlktMDVJV1Fic2pXTUFsaWFyM0xUYTBPelBfRjNNc1VsRXpFdVdKOEZiMFM4YVlCX0YyWjNVWnh6T3lYYkpmZldNUjA4UWxzcktReERQS1FGUzk1TFh3YzlIVjNBanFjQjJNUFI0alNfb2lmNUpCSEx2eFcwZXhV?oc=5",
+        "title": "Ewakuacja medyczna pacjentów z Ukrainy do Polski. Pierwszy raz zastosowano nową procedurę",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-22T04:59:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Lublin.Wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXBFRjNHejFpZS1zV3N2SWI0RXdxdlNTYlJEZzhnSW9wd1VuTFVuelhoaUxZVE43bzFEMTN1WWFRR05aUGxfSVJpOHkxSHRlUFFZZFFhczAyWlBHSDZIQkRQYTR2cjVKdWdEVXkxMkZtQ2ItckNfYjZ1MW55ZmFMaWY5OU51TmZaZUFTdy15bTRBSTFrRzNERlVPQWpSaFpoc3NQYjl5NGRmaUNVV29Wcm1wSlhscHI4?oc=5",
+        "title": "W ich dom uderzyła rakieta, która ścigała rosyjskie drony. Szykują święta w nowym, sfinansowanym przez MON",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-21T20:13:18.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGVPZk1FYktoREcwV0VwbmRxMV8yX0RDQnhUcTduY244c0RFOFZSRm9vbno1Vld1NjBDdmZhU2x1Z2VWQTcxR2VBMjZlYTZfcUVLQmpfY3Z3X0dROXhVOVJVZDY0bWh3dy1fQ1dsdGlJUk1UOVo5VEZTLWpSS1NvVTBxaG5Tb2N5UVd1X3ZrNUVKUQ?oc=5",
+        "title": "Ucieczka z krakowskiego więzienia. Nowy komunikat policji",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-21T18:05:50.000Z",
         "cat": "security",
         "sev": 2,
@@ -192,53 +230,35 @@
         "title": "Groźne manewry Rosjan na północy. Jest reakcja Norwegów",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-20T20:16:36.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkZrMWREZFVBdnU3Z0VrdHoyVi1HdmNHbWtrekowVHFrQjRwaENWZkZjRWh2bF9Lc1loaGkxYnRWbnJTTnFOX3NCRFRfSVRHUVBDY0dvelVmVkg1SlF3aUt3N3JZUUJkRmx5QWZSdUVzZlpnTFRnWkM0MjVndzlyeXBVZ1ZlMnhTbERLV3FmVUdKY3dMQW14WUhiWDVpRklncDdqZA?oc=5",
-        "title": "Rosja mówi o ataku na Moskwę przerobionymi pociskami. Jej wersja budzi poważne wątpliwości",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T15:57:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFB0WXFkVjlCbEdMMUZrZEFoUDJlY2EwRzJZWTc4WXlRcUpERHNpSFRoQWlxMl9LXzN4TzdjcWRrQnlVZENQQmV3d2JKMFZEcjJOaWZ1YkZjQm5paGhhQTBlaXhWek5VVHpUUGtQTWlCcDVjVDlBTElaeS1VS2lIeWE5TE84LW1wWE94aGx0VmxORkU1a01TOE1yUEFIQm9MYkJQQ2ZGOUtSSElnczFlU3BINA?oc=5",
-        "title": "Nie żyje nauczycielka, śledczy potwierdzają zabójstwo. Mąż kobiety zatrzymany",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-20T14:00:01.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0JfZDFCOEJ0anVGUTBON2daQ1dnTVBiaE4tekV4dXlaWGp4d1Z2U1prZVJERjlCTHQyM25jQl8yTkVuVE1hbDZiQ0RuZmNFa0FOWXdwV3c3dzZqcU93RzRBdVpCYjFMcnZHZk1ia3FTV3ZzRmNPb2NYbk8xM3NpM3AwUWQ5bnF1eWRMSmEycEROS2V0eFQza2R3?oc=5",
-        "title": "Nowy system zwalczania dronów w Wojsku Polskim. Wkrótce umowa",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-22T01:55:45.535Z"
+    "updatedAt": "2026-12-22T09:37:51.035Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-22T01:32:35.000Z",
+        "at": "2026-12-22T09:26:41.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSVg2VXJnMGZUYnNUZXM4aHhzWjdURkJTTGVvcjRSUV9CU18wQjh6elFYVXlnaVhTSjlnc3gyNTBJVGhuQ2RHNkJWVXZpVHJUeHV5THI1Ui16V1ZZN2RKeHQyeWtPY1F6bXFmUDlHMlpiOC1qRGozaExnRVd2c255NUxiaElodnJmOHI2WGcyQXB5d0FtQ0xPNnBCblA5dDhTWDlxRno2cmI2OXFBVVRkS2JGYzl0ejBUa3UtTFVWdkFsbzVMeWVXVktoSzZISmRaWjZkMWlPUDVLWnFjcl9MSV8yaUY?oc=5",
+        "title": "Ukraine Successfully Strikes Russian Military Target With Its Own FP-7 Ballistic Missile for First Time",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T09:23:16.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "pv magazine Global",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHNJRjJNNFhwaW9vTlNFMldUdXRxeWI0ejdRT01mMk9saVd4WFJLeE5TWE43cHozc0RFNTNtTHg4UGxsaGJ2UkZGYlZJSDZtamRMb1BTclUtYWpEUGJIdy1MY3p2M1J3RERqbnl6bGU2NVZpQ0VuR1RUVU4zellDMHQxdlR3RGlham82YVpRZmxBVF9IRHhfOVl1TS01OTAyYUI3SDVhNUNLSkduR0E?oc=5",
+        "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T09:02:44.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Herald Sun",
@@ -248,12 +268,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-22T01:30:57.000Z",
+        "at": "2026-12-22T08:27:17.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Outlook India",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV0c2UmhpdE52SXNtZ0pLN0lWM1JJejRUZFZDWm95dHM4bTFTdWJfREIzN2pyT2tERjJYd2pnXzNxWHNqVVl1ZnlHQmNwM2lqZmhqc2gzRmhCR0Q0SlNhVTdzSlVCWXNSb1VxVXVZN2RPc21UdTRRSk5YdmdoajUxdU9ZY1JhNDRWSm8wT1V4dVFmOXpDaXR3SGZHZTBEVDh60gGuAUFVX3lxTE93SnZsaXVhYVVNcUhYQzN6YmpCY0VrQUxSN2pwTDV1OE5kT00xZ0pYT0N4Y2hmd0ZmY0ExazdEOHRuNkRmTGpkYlktLUt5cVhmdVE2RmxXYXE3OXJDbFhFN2pyVFotQ2ZjTzFyZlZIV0dnNTdDMjlqQWdnOGJRMXY5Y3lxRU1jU0lrNWtNNGlrRTNvSTFIU2ZpMllKQU5EdUpRQjduS0FfaWFpQm1ydw?oc=5",
-        "title": "Iran Claims Missile Strike On US Military Base In Kuwait",
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+        "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
         "official": false,
         "forYou": ""
       },
@@ -264,16 +284,6 @@
         "source": "WPXI",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzBNM1BCODFTcUg2TzFNU3BnT01BT0tnM2FUNmdiM0QtcjFjd2Y3TW84ZGR6bkc5cWJyWnJUaTRUNHVWTDlDS2ZjZFhiRHRYRGxCWUtlQVBZTVpSNE5zNi1ZSVQxc19MbVBGT2RvVGhKQzJjMlU4VWNXTzVLdS1WcTdYVnN1cUFmR2c5R3VsUVpzd0k2Ri13cF9DZlE4OUZ5RHV5b28tVG1MVk92?oc=5",
         "title": "Suspected Cyberattack Disrupts Carnegie Mellon Systems",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T19:17:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVdIZTBLTm0zN1dGcXZjSzBGQm9KUVFaa0tUbEtYLWExV1M0STBFN0lzN1JUMzc5d0NGMy1JMDA4QU1SMVNXVXJaWWkxSnQ1VGpJbXNCMEZmMHY4N3VvQlJmbEVmMWFJRmdrLURSNHQ3YTlQOGkxVXBhZVFOWXVqNFlZLXNfTFBsQ0ZCZGJOOXRmTktjc3RFbVN2R01MMnFESGdfYTBLVnJkZVZxWHBMaEhrN2dHWFhwRzQzYlEyZWIySlhJMnZzeWlvQQ?oc=5",
-        "title": "Zelenskyy Approves New Long-Range Operations After Strikes on Russian Missile Plants",
         "official": false,
         "forYou": ""
       },
@@ -368,16 +378,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-20T20:21:08.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5",
-        "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-20T15:56:23.000Z",
         "cat": "security",
         "sev": 2,
@@ -438,6 +438,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T01:57:57.829Z"
+    "updatedAt": "2026-12-22T09:39:13.288Z"
   }
 }
