@@ -4,6 +4,26 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-22T21:26:08.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGE2amJib2t5SlhZRnA5dTE4cmZjQ0dMWFdMTlFYY3gzOVJ4WGRpVEEyN3NZekRmRFB4RnRXRnpDakJoVkI3enk4MDU3ekZwRWRXVVE1aUtUTHhJbERKYkp4bi1KZkZSbXdMWml2UEt0bk9scE9pSFpZUDlEZC1XUUNXMk5rakhjOGdiXzY0UU9TQXZPZnE3eGtDQ2gzWFBLT3RXZV95Q2RpV1FlcTk1aXFZYThSZw?oc=5",
+        "title": "Siły powietrzne Ukrainy wydały ostrzeżenie. Rosjanie poderwali bombowce",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T15:50:49.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObEwxQlNpSktkRTI2eG85VC0wZk1TUkZZbUptOVg5VW9aR29ULVR4LUZKX0lVYmxmQzVCTmxrWkpNM2FyQnh1NFpLeFlkZHRRTGFsM3JsRFlPZFJxdUZSYjZ0V0ZuMm13UERUYld2bkhlMl92TjhfSmp6VmNhZDAtWnhQS0tlWXR4WXRXMERSMUJtTDBGS04xLXNsR2tBUVd2VzNaVTd1OFgxb0NKSEl3MDJVaUdMQjNrOFQ1T1ZyVDJTbTlrZTA4N3BZMUE?oc=5",
+        "title": "Policja szuka sprawcy postrzelenia 51-latka w Świnoujściu",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-22T14:46:49.000Z",
         "cat": "safety",
         "sev": 2,
@@ -63,6 +83,16 @@
         "sev": 2,
         "source": "IMGW",
         "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-22T11:46:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
         "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
@@ -76,6 +106,20 @@
         "title": "Zakończenie dostaw pierwszej partii Rosomaków z wieżami ZSSW-30",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-22T11:03:40.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yaGo0cHhBNXhBYWFxWFNEZUdiV05hV1E5Q01RNllkY3dLdEhrU2dKT1dHMW1xa09KaDZNVWhlMnRIT2FqelZ6cVdPVWg4clhWak41SGtnTk1LUjVKc3JnSDQ5Y0RyQU5ieXExempSeHlnV2dkZEIteEttQTZvVUU?oc=5",
+        "title": "Alert RCB - trening z wykorzystaniem syren (21.12)",
+        "official": true,
+        "forYou": "Przeczytaj całą treść Alertu RCB i zrób to, co zalecają służby. Jeśli dotyczy Twojego województwa, sprawdź najbliższy schron na mapie PrepReady.",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
       },
       {
         "at": "2026-12-22T10:55:00.000Z",
@@ -186,57 +230,43 @@
           "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
           "label": "Bezpieczeństwo dziecka w szkole"
         }
-      },
-      {
-        "at": "2026-12-21T15:40:02.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Onet",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0pPWV9NQTBQM25YTUVsdnp3Y2VqVmYyWWowN0RxMXdTbUhLR01FNXd5YWVFbkc2cmt2SGd4QVVpTTVlajdIakhpcUJrMjl5anc2bWJKa2pWOUVrOGVCeWU1RFNTRWR5LVBMSXVhUjN0bHBTelhhWkVoVHZGeDFtMDdFb0llbGlYN3hsVWFjeFZZYnd6RGNBd0owV2h1VW5FcEEtc0hUQzNzZ2dyclNkbjltc01jSlk?oc=5",
-        "title": "Wojsko zamawia antydrony. \"Małe Łowiki\" mają być ostatnią linią obrony",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-21T15:08:34.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polska Zbrojna",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3kyTnlWZzBEQThXczRQTGpCeE5sT2ZVOHoyelpDQ1pmVXJRa3FCZVF6Ujl2TUhxZVlxQW16cmJIQjhsTDlWN19fVEdzbU91WDVpWElQTm8wME90TU15cnBEN0lZLXdDcHVidVVwNEtzeDlGR0xlRm5TTjFqc2ZCdjdLLXVJQQ?oc=5",
-        "title": "Polska Zbrojna",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T13:31:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Medonet",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUGxGQnZrOXZnRGtUMjlzamE2MHMzS2RFUnNxV3RYRHBBamRDUDFNeUlOSmV3a0ZpdWdSYmdnVGJiMndKUjhuWnRSUHVLY0RHbUhUZ3dqU09WUkx2MXRPYWdURHF4ZGZiVlVnUFVlVHRQNjdOTHM2QVFxZUhxX3BMU00tTkhpN2gyS0p1Y1lsNzVoUGZYOFEweDg4T0RLMkJZUHVwYXd3LXpQMEw2TzU3SXF1TzVJT1V6cTFlRVpBaEFLSWNpTTROcDd5MkVUMGVRaE9UWE1nOFFRelZ1Y1YzOQ?oc=5",
-        "title": "W tych województwach jest najwięcej przypadków grypy. Farmaceutka: fala infekcji",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T13:30:53.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnFtdWFoTUplOXg2R0IwQkxvU193WVhvZlE2VHo0ZXh6bVhsV1F6bEQ2dXhJVjdYWGRFeFBqTEJUOEpmMDNmUmRXVW5seHhFc0J2SmV4MDlXMUpMb0xnU3o1UVVrc1MyQ196eHhTWEhESnJoa0RjQW5oakNKU1RQaVZmZHRYTk90c2ZWMXdMam1MSFd4QXNGa0RNSG85Vlhxdk5WVWtDcjJLWWYzcHc?oc=5",
-        "title": "Dwie fale zakażeń nakładają się na siebie. GIS ostrzega przed syndemią",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T17:18:55.230Z"
+    "updatedAt": "2026-12-22T22:32:36.675Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-22T21:51:36.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Hot 107.9",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NVDdjRHY3ejh1cVN2dldPRFIzc1k0MkxyR0JlaHdCRWQ4cTZ4b0EtVFJRRUZVQjJ6VkUtc3BXSGFJaUpIQTF0cnpuODFzUFVESDk0d291RFFHZkdGS1QyX2gxYnNPTFYwMnNtTjM0eG5lY3hMbHlpeEZyZW9hYU0?oc=5",
+        "title": "SLEMCO Shares Video of Massive Cane Fire as 16,000 Lose Power",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T17:59:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "CBS News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
+        "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T17:54:29.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRlpZQWFod0JpeHlUOVo5aWw4R2ZQZGgyTk9waXhwTkN2S1ltTjhXY3BUNWZNSGdpVDFRcUpIM3k1QW43Y01mejVIbm5QREVPRG4wazB6OGlwWUNVbmFkNFBQUmd2TVM1d3cxajNMS3Uwc3owU3c4Ylo3amRPc1FUeFMxUWoyRFdMVk02bjBVSElsU3ItQTg2TWtiaTRLS2xud0lLSG9zWjVSUXV5akN1dWxDaUhXcGFrYkU4ZXl4XzR1a2g2RkUxXzlBem50QWJaUThsbm1sc18tcWVSa2ZNWU5PV2pLOVg4Rm1wM3poS3JBbjhrdHRFZW9Yd3hPc1g2UzUyLXhfdlo1VHJfSEltNXNENFR1dGQ4VmZNNjhzWUJ6NElf0gGqAkFVX3lxTE02cGxRaHI2amFNXzZzVWhacDNHcXUtaXJBdlc3MTBRWXBGcEVaakJETElyMF9WUHNqR2tvSktRWFZ6cXE1UzZYLVZNYk56TFUwLVFQTkt1czY0QWt1blctRnprTUhhOTRJM2hrdUNjQnFSdnFKN1kzVDBVcy1GTzBjVFMzS2c0NnJ3OFpoNENwRy1Ta1Q3SzVYdFdacjJ0VzBBcUo0MDZfd1BheW92eUlQWmROelVGM1BHRXl1RmlaeG05WG9qVmI0SUJZbFNnN1htc1Z1aUNWeUlNdUNEX2ZfMjUyek9PMXB6SFdSNXhjSGRLUmpKalluU3p4eGgxQ2JLM1JrcHoxRWtvLV9nM3BvcmFxdTJVaFRrQV82QXRzQWVQWm1CX1V1QWc?oc=5",
+        "title": "Kansas declares state of disaster after cyberattack, days after Microsoft president's chilling 60-day warn",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-22T16:07:41.000Z",
         "cat": "energy",
@@ -244,16 +274,6 @@
         "source": "News12 | Brooklyn",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbFhyakR2SEpfSUJkdzZ5T2ZncmEzN3RnRlM5NTN3UHlnOTM1Y05NNFZCNTdqaVM4aXc3eVpqaThmRXV2TkcyNFJ0TjRxRWpGLWZyTTJFdUdlTlY2bFI1U3U2VU1lX1pQYzhSWXhVSTJaN1k4a2FLMzd6OHNnMnF0MUdjZ29ybUxMT2NCeTVxd0F1V0RyUGJqLXliOW1MQWxMMlJFMk5zN01ibUU2ZVEtM3JWeFJ1LXN5b2VPOXQ4ZWhkaF9TdVZwMVJnM05iOERQbGdtcEVwVC1tMXRMNVE?oc=5",
         "title": "Christmas Eve storm bears down on the tri-state area. Here are some helpful resources",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T16:03:45.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdDI3cnNUcGRPSW1CVkZIWGdMMGU2RktlX1ByWFdsVXRXQnA0YW9PZXJ1ZnlPOGN1ejBNeXZEUURjMW1pYjBSdkYtZTRvckFGMWdFMzJabGN6MXQ0SDFQNDFMazk0cTI2cTlsSm5wSHF6V1l3elZOal9EX3BvTnVQTWhKY1lEN3J2cjRtRENTYk5hOGw5MWVZMGJXZjlVRFFuY1F1NzJlVmIzc0Y1bHc1c2NZcTVsVUx3cDRXNlcyQlB2X3NVSjZOUS1n0gHKAUFVX3lxTFB0Mjdyc1RwZE9JbUJWRkhYZ0wwZTZGS2VfUHJYV2xVdFdCcDRhb09lcnVmeU84Y3V6ME15dkRRRGMxbWliMFJ2Ri1lNG9yQUYxZ0UzMlpsY3oxdDRIMVA0MUxrOTRxMjZxOWxKbnBIcXpXWXd6Vk5qX0RfcG9OdVBNaEpjWUQ3cnZyNG1EQ1NiTmE4bDkxZVkwYldmOVVEUW5jUXU3MmVWYjNzRjVsdzVzY1lxNWxVTHdwNFc2VzJCUHZfc1VKNk5RLWc?oc=5",
-        "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
         "official": false,
         "forYou": ""
       },
@@ -358,16 +378,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-21T09:22:43.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Defense Post",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR19wOFVBZ282QUpCRDEzXzlGaThrZzM5RTBKaUJWRmZNQ3haakdLR1ZfakdqYjRZX1hpVEl2TDRGcmlLelNvdkI1a09iSUJtQlRWaDFlTERSYmRJTVJ2R2NWQWZXWXRFNjRYNS1md3dadHFTX215SmtrdW9RYjFtbEdoRWxIR0xTMjd2eA?oc=5",
-        "title": "Australia Brings Forward Precision Strike Missile Production to 2028",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-21T09:00:50.000Z",
         "cat": "energy",
         "sev": 2,
@@ -426,18 +436,8 @@
         "title": "National Grid Failure Forces Supermarket to Cool Goods With Ice Block",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-20T11:32:30.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEdMZldscXowbHVadzFLRS0xajFnSHZ4M0hjVXNiMVRLVTlXZElQWDEyMm5zcV80ZkFuTm54Y2JySUJ0bV9rNDVWSXhHTlgtcFlvWm9JNDZnMnNoZTUyMV9xTGM5TXg3Q1Jwc1hCclhjSTRCNDJaSXVtRzVwTnRKc1hPMHpDMi1jcjNSR1dzOUpHMDh6UEpxR19ZbHY0X3ktbGFQcUs3U09YVGlrWjFJ0gG0AUFVX3lxTE9nN2pBOWdLMkJwMVdqZVlBM29rTUR5YkFlSFRVRm5vd0piMHp5dXRyTWRacDRiU1JyS2pGWnktdmpYdWhuZXoxSGVPa003eDNscVoxSTZGbWNGaHVOWXR4WGdNQVBtN2UxTmNCMUlwSlNLVHlublFaWHdZRndkZDI4RElmMGdtSy1VMlJVemNfVUNiX1BFbXdYQUs0QXZLYUpENnNuY3ZMNGNPLVNTVFFvX2J3ZA?oc=5",
-        "title": "Trump blames Minnesota governor, not Iran, for cyberattacks on the state's water systems - ABC News",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T17:21:03.602Z"
+    "updatedAt": "2026-12-22T22:34:46.636Z"
   }
 }
