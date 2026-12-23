@@ -4,6 +4,60 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-23T10:05:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Portal Samorządowy",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMloySVQtWHIyNlVPNU04ZGt0VHRSMjZubm9tUXFoZFpMRTMtRXo0OVc4dUt2RHBXOHU4QWEyVHBKLWZXQlJyWlU5d2lOdVJNVkFWMnRBaGJWOVQ1al9IVGZCamROcmpjR1JxcF95d21GYllhWWhnN3lRU1E0WExsS1FkR044Z1IxSkdpZ205VWNZZGlzSHUxamstUDJPVXg5TExMcE5pbVE4MHNVbEI1YVQ0RDlSWXdVaVBVUjRRNlZpc1hwWk8xVGYwX1duQQ?oc=5",
+        "title": "W styczniu zacznie się najgorsze. Zamiast epidemii będziemy mieć syndemię",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T08:55:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Bankier.pl",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1FzSTJlcDc3NGhwLTE5RFJYUnNRT0FITFVHZWltcEpNdjlUVE50UTU0cGdqN09iQ3J6ekh4ZlFzc0RhQzVwQVpQU1kzVzdHdnRPREQyVVFjSFY4NVgwWjViZk5vbUlpX0dTUGxGbzY4amsxZUxWX3N5SEZYTU9rZk5WZUVLWWUwTnF4T3V3bm5UUjRTQ19qcGJ2UU5uMWY5NGZNM3ZNMEhIZDhWS2ZsQVd3?oc=5",
+        "title": "Wojsko zintegruje nowe radary z systemem IBCS. Dostawy od 2030 roku",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T06:51:55.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "CyberDefence24",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGEzdjNaZDM2MnFuLTh0V1ZZZ2RDZC16VTJ4XzZnTC0xUVJGRWhPcHhJUlUxOVhrdFNjbVpGdDlKX3NGVEFWdVpPcVFOLVBhcWVLOUItRGNrcC1Uak1vMzNkVHpMcmJsLTd6VFNMSXNobUpCc0xBV0Vock9oOFdrMUVfZWxFRUlVOHFRSUNFZTlVNGhYckc2SzB0VjJGMEV2bXZqb1RDckVyVnRORHFmNGpLRFZJdVZIc19Pd0FJOHVFUk42Tk9vNHNtcmxfa2Vwc0R5R3VXeW00UWNpLVQtaC1jN3c?oc=5",
+        "title": "RSO czy ALARM.SOIA? A może mObywatel, Alert RCB lub Cell Broadcast? Kilka systemów ostrzegania w jednym telefonie",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-23T05:33:49.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVdFMFdHMGg3SFBITGZwTGdXeWFuMXluUW90TWFGVUdWTTV5OVQ5eDhQTFNzRjhxNE5ob3NvUzZWSnJVVUpYb2xXYVdWYmx0ald3ckJINkFRLUgyLTUwS09lSHlMdUNPRWJDTURkdnRZeHdEeE00dTZJRWZxQlJzV1JOUHd6eFZKdE9tMDRKMzExYkp5ZGg4OGw0R2huUVZ3R1E?oc=5",
+        "title": "Trzecia ofiara tragedii w Krzczonowie. Nie żyje 3-letnia dziewczynka",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T05:25:49.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polska Zbrojna",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXVzMGQyNVBPRU5DdW85LWFKQVVwVTFGcnZrNmM4UmlQNHhGVVg4RUJHQXB1eUhxR0gtRWN4cEJnWFktUUtTYnQ4ZHZnXzhXVnExNXFMSThNbHF3TjBLSHh6bUV3LW9uSHdqN1JOc1J6OVBxNHBGdUpvTWRJUnB0NXVvZ0E0TTd2MUEySThaOGw0ajFOWjk3RF9R?oc=5",
+        "title": "Polska Zbrojna",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-22T21:26:08.000Z",
         "cat": "security",
         "sev": 2,
@@ -172,78 +226,50 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-21T20:13:18.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGVPZk1FYktoREcwV0VwbmRxMV8yX0RDQnhUcTduY244c0RFOFZSRm9vbno1Vld1NjBDdmZhU2x1Z2VWQTcxR2VBMjZlYTZfcUVLQmpfY3Z3X0dROXhVOVJVZDY0bWh3dy1fQ1dsdGlJUk1UOVo5VEZTLWpSS1NvVTBxaG5Tb2N5UVd1X3ZrNUVKUQ?oc=5",
-        "title": "Ucieczka z krakowskiego więzienia. Nowy komunikat policji",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T18:05:50.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR19aS0dSWV9sR1FFdVlPOURNQnFFaUhvX0JNUnVhLUZHNWU2NjM1ZW16SGJoRXdXbjEySHdVSUNYOGt5VkRlQnVGakZXbGVraFJ1VmVaSDFoVEpILUtQbzhMMjRmb3ZQVzJ6QUZvbENlczJGRm9kTG9EUDRZSzFSVnctMUVFb08zRXRrV1R3V01RMm9mT0sxSWVEZ2dwSUZ4X1hXWA?oc=5",
-        "title": "Polska armia dostanie \"Małe Łowiki\". Będą polować na drony",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-21T17:22:23.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHBvTGVwUWFJVnQ3QW40LUJuR2NfY0ZLMW1sLVdiRkhabW1ETV9EakZqdGk2S19EYVBZQnozdFdORjRnNjdWVHBCZWJTbWtic1htVnNGTG1VNnVVc3NIaURIXzgtbnhoSk92Tk9neUM1cVNVbTlIS2d3MDdtYXBYdjlfOHY0U1BVbnh1UU8tODQ1NlFRakxSVF9CSnhudzZBTi1j?oc=5",
-        "title": "Polska zbroi wschodnią granicę. Tarcza Wschód ma kupić bezcenny czas",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T17:22:23.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHBvTGVwUWFJVnQ3QW40LUJuR2NfY0ZLMW1sLVdiRkhabW1ETV9EakZqdGk2S19EYVBZQnozdFdORjRnNjdWVHBCZWJTbWtic1htVnNGTG1VNnVVc3NIaURIXzgtbnhoSk92Tk9neUM1cVNVbTlIS2d3MDdtYXBYdjlfOHY0U1BVbnh1UU8tODQ1NlFRakxSVF9CSnhudzZBTi1j?oc=5",
-        "title": "Rów przeciwczołgowy i betonowe zapory. Polska umacnia granicę z Rosją",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T17:09:30.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS19RT3JIenNOZU9KZ1I2V2FKd3NSR2xDeUlnejVWcEo1TFN6cFJvdmFOdWl2YU04UXdaWjhUdU44WHNrdUp0R1o5YTlhUHZpbFFqcjZLT1I3NzFGaFZGcEhWX05mZzZ2ZzROUUw5M2lIcmV0eVhVT052d2QzVjlEdkJfejl2WjE4SUxaQ3hPdV9hRXVjRkNjM2VEMGNqcUxnNlFGcmZNRnhmU01TNlpPSWw1ekJpMk91?oc=5",
-        "title": "17-latek zaatakował w szkole. Ojciec jednego z uczniów obezwładnił napastnika. \"Bohater roku\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
       }
     ],
-    "updatedAt": "2026-12-23T02:59:08.692Z"
+    "updatedAt": "2026-12-23T11:00:40.046Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-23T02:41:00.000Z",
+        "at": "2026-12-23T10:40:15.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Legit.ng",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2NVbWFMTHRGSmZEUnRZR2tJdmthOVBrN2oxeU9yNnAyQ05COG53cVZyajJSUENiME84LThiZFZGMU45Wi1ucjR4dkJwb2h2bV9WU2lmWS1FT0RlZzRqRW5zTHhNU2hzcTNJSkpCb2ZSMGJNeWRHaFk1aThXb21qYTYwOG1rcVNfZFkyZmdyYThvMG5hOEN3YldDSVZmWURJZ2xRWl8tRnBqZ29wYk40RUNkODA1bmRHZ2t1bmhUS080dVcwb0c0dkVtOGN6Tjgw?oc=5",
+        "title": "New video: FG educates Nigerians on causes of power supply disruptions",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T08:59:15.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "SOCRadar",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
+        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T06:10:00.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
-        "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+        "source": "АНТИКОР",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWRkR25sYkluWFdtYUFLa2d0NTJvLXdEMnVnMWJXdWhxNmMtZ0o3NU1hQkdRQTRiWTFqRDNlUTFDeDAzRnppSVJKdnNRdGE2bmFYVEpGNkRBR00yRnNNYjI3alVMT3ZBZklwYjBWanp0ZUtFSDJTSExlSVNEU3RVOXNVYVRIa2hnblNvbEF4WW9WX2JDYlVHTnhxWmc0RXhGSTd5a2hSWFZwMFlaXzhFamd3akV0SDlFTlA3QkVneTBTUGJy?oc=5",
+        "title": "Up to 65 missiles in two waves: monitoring channels warn of the threat of a new Russian strike",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T05:40:10.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Прямий",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjFSaEtzeWFDZ1dZU2dvOGNDQjFDaFItdWgwRUZ3S3RxaWpXT2hhekZKZzM5cm9YbUlxSkx0TzZtV1JCaXoyUnhqbkYzczg3QTNJaUdPeXVRZG4tXzNLc0Jvb2ZUcGprT0M3SDVrc1hVeTdPZmMwQ29sOVhoblhrdEt2TmN2WUFhRXZCWWg3OHM?oc=5",
+        "title": "Missile strike on Kyiv: consequences of the attack and number of victims",
         "official": false,
         "forYou": ""
       },
@@ -406,38 +432,8 @@
         "title": "Main",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-21T09:00:50.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Philenews",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzNhbHh0SHJ5MXI2aFlUOE05VDhMaEJGVkJ0dnZxQ3NPS1lWRURjdmVMTzRfUWthZnhJWkMwbEYtMVFPQ2VxckFHcE5FUGQ5ek4zVlROV3IwVWRkTnZhZnZnRHQzY3JfdHZyU1JZbHlkWENib01LcElDMEE5Z3hNa1RiaVhfbk54MHhpNTVlMGFMeHFrLThB?oc=5",
-        "title": "Cyprus faces blackout risk even in winter, association warns",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-21T02:05:27.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "TechnoSports Media Group",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rSlZia1dUX3pTM0V3Mm1yaExtbklIUTdtTTdPakl6VV9LWXB4TFk4VDRPNXlXRFVSQm8zOWpWM2JGeFdzSkV3UnZlOUtUNm1TeGVvOFdhRmx5MnJxMGpmOWFZQmNOLV9pSHJPNTg2aGkycU1hYU5aOFBqN3M5UQ?oc=5",
-        "title": "Libya State Telecom Cyberattack Disrupts Gov Sites",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T21:35:18.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXhIR3pWc2tnQTVUYTNzQzA2WFlsbFhVZ3U4SHl1WnBHdmxVbU93LWp3MDVXVTlySnJSMllkZy1kbkhBMHdXLVJRdko1TE41MGI4ODdfX3F5UEJHTjRud3Z4ZXE3SkZuMGt2X0tkbXUtNG9sRDBjaENxWjdHMi1vMV8ta2xvRWNDSzBlZVVHX3BIaTZRUlZ6VUpjNHgxRDFUZDFYeVhERkFtZw?oc=5",
-        "title": "Eurostar warns passengers after third-party supplier cyberattack exposes booking data",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-23T03:01:11.324Z"
+    "updatedAt": "2026-12-23T11:02:51.938Z"
   }
 }
