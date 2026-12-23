@@ -4,6 +4,16 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-23T20:34:41.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNk5LZlRDSVFta0dQYm9FdTBTVlFSWEE5RF9ZVk9YZDduZVlfOWphUUhvdldYYjBJMnBLWi1YVmlvWl9XZDlqbVhZUDNEM2drcDlLczZ4MzUwMEo0d0dOaHFNSXBTbnRZS3A4b1lmVUlNMHpmMmdNbmZGXzFocjZwamtnWkJVazh4Q3o1X1BtaEZMcEd5bnEyNUV3YmZRTEhWVjZmSmdmTldlU196MndwWGlnSlZvaHp3VnNuV1ExRQ?oc=5",
+        "title": "Wojsko boi się strzelać? \"To nie gra\". Generał ostro reaguje i obnaża słabość armii",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-23T19:10:00.000Z",
         "cat": "weather",
         "sev": 3,
@@ -204,23 +214,43 @@
         "title": "Strażnik sam otworzył mu bramę. Kulisy ucieczki z aresztu w Krakowie",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T11:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-144751/",
-        "title": "Podatności w oprogramowaniu Sylius",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
       }
     ],
-    "updatedAt": "2026-12-23T18:16:19.644Z"
+    "updatedAt": "2026-12-23T23:34:30.558Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-23T22:15:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Mirror",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG9xRlU5cWpsbUxjRGJqQ3N5QjNySXNWaWFMaHM2Q2ZwX09jd2RCX19LeG45bFlmUTZwY0JWdUZYTU05VjhWZnB0d1NPSWZXZHlCY0VGZjhKLVVJOWdQN2ttQkR4MjZnTmhGc3YxSFFjaERlamV5VTlmVmJxNk4ycGV3ek95UjlaUzlLV28wNUg1RktD0gGaAUFVX3lxTE5kNi0tdGlUal9WV0xRUVQzcFhvc1NXQUhGR2NrMTAzVzNmYW1yb0RXUHpManBabGhTeFQ4NEdHMzRpYVNzbXJjaTd5VEJpNVhzRVUxdGh4RTN5djI5VTZudWZnWW8zM1lXNVB3V0pyOThLcl93RjZkY0xZeUluODFkR3lHVzFxUU9OcDR1X09fMGlfWTdMZENTU0E?oc=5",
+        "title": "Zoella gives cryptic update following year-long social media blackout",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T20:58:52.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Barracuda Blog",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5",
+        "title": "Law enforcement agencies takedown Akira ransomware infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T18:43:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-23T17:40:44.000Z",
         "cat": "cyber",
@@ -258,16 +288,6 @@
         "source": "Council on Foreign Relations",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
         "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T16:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
         "official": false,
         "forYou": ""
       },
@@ -400,28 +420,8 @@
         "title": "Could your suburb lose power this summer? The secret failure putting Melbourne on alert",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T08:27:17.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
-        "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T00:55:41.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WPXI",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUzBNM1BCODFTcUg2TzFNU3BnT01BT0tnM2FUNmdiM0QtcjFjd2Y3TW84ZGR6bkc5cWJyWnJUaTRUNHVWTDlDS2ZjZFhiRHRYRGxCWUtlQVBZTVpSNE5zNi1ZSVQxc19MbVBGT2RvVGhKQzJjMlU4VWNXTzVLdS1WcTdYVnN1cUFmR2c5R3VsUVpzd0k2Ri13cF9DZlE4OUZ5RHV5b28tVG1MVk92?oc=5",
-        "title": "Suspected Cyberattack Disrupts Carnegie Mellon Systems",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-23T18:18:23.729Z"
+    "updatedAt": "2026-12-23T23:36:43.187Z"
   }
 }
