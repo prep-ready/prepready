@@ -232,11 +232,41 @@
         }
       }
     ],
-    "updatedAt": "2026-12-22T22:32:36.675Z"
+    "updatedAt": "2026-12-23T02:59:08.692Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-23T02:41:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZTZlVWFlUjYtT0pEU29QbnZzNGV2MWVWQnNzN2tNeWdSMUpqNWs0dExlZ20yZ3kza2R0X1MwcERQdHljWVp1d1A3amJ5by1mdVZVMkZ5Wi1IZ2JHSUpnU08yeG50bDZlVGhYVVZZZ2w2VXZ3TGRkUzZHQUFmRHdORXJUWF8xa0txemFiV2JRVm5jbUN1NXFmUzk5QXRBS1JUbGNqOHIySFYyR3ppeE1RX29XcjlMYUdyQ3pVcEwyMG9RMmE5dFdVVDdZc0piTDNCT0JiSG9GTVZSYmI3cFYtZVc2MFJkeFl6cDlz?oc=5",
+        "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T00:01:39.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Sun Nigeria",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQW5RQnNFdkxiaDRsLXItVjNKYXpia2lzQ3RUSUd3dDN5Si0ybzB2QnV1UWVmQ3lVUVNiRkk5dHpjY0diQXoxYmdJTTJXdWF2RTdlQUg4VkFMWUp3NEFFS29odEQwRDJnb3NlVHV6ZnpYRjREeEdOUk9qZkZJSVhia1pJWjItdUpHS2VSc3JIRWZyUQ?oc=5",
+        "title": "Ministry releases explainer video on recurring national grid failures",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-22T22:26:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WESH",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT19DR3hjWXlvektoeXlJREw1enQzZnQ5eE1Rc2o2cEhjaS1tazdRZEFfdjBXY1RQd0ZqUE9yaDZoWnhiNU9Mai1rUjkxSDc4OVBhSUpPd2pZbTgwcERhRXN1V25fMGVXa05rbUE1NlRLX3MydkVBZER0RjVnQjRRVUVFNjk?oc=5",
+        "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-22T21:51:36.000Z",
         "cat": "energy",
@@ -248,12 +278,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-22T17:59:16.000Z",
+        "at": "2026-12-22T21:05:02.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5",
-        "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+        "source": "Scripps News",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFYtQkNEQW5VVENreWVVYmlsdlBZX2dIenU2VjU2c0ljdlZBT3BWSzg4cjhKeGo5b0lTel9vRG9wNUVKTFVuazM1MlVpUjhUdnZlYTZDNS1CeHhPZHZ3S2d4WGpOMWR2czE5SkNsNURsQ3diOWxJSlRuUkRLSW9JZS14TnEzUnhTekQ1NWg3LUx2ZTlCU2psUUdab1RxWHlnSF9HOUlQMnc4MGdBN2tac0xPSWNBY0FOdjNJeGJvMzZDbzNFM2g2SGVsUEZZdkZJbWdGekx1VkJ3QmoxUlRMQjhZdGh3dw?oc=5",
+        "title": "Air Force officer discharged over objections to Iran war as more service members question military service",
         "official": false,
         "forYou": ""
       },
@@ -406,38 +436,8 @@
         "title": "Eurostar warns passengers after third-party supplier cyberattack exposes booking data",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-20T15:56:23.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPanNYVGRuSzRXRGR5WGRXUDhXa2pUN3g3MC1IXzVJMXRfWFkyMHp0S3NLcWstamVHbnp2cTBvRVZWTFgwQW15czZWNkR3NktxeTNjV0lpbjdmMkc2b1BSdXc5QjhtSExaOEVCTFo5NFdlM2lCUWExOHVxOEoxR0VPRmk0Wm1YTkwtdUtPUmdMVlBveFBua2FHRXFrd1JlRlluMi1LbXFRc1hCejVDbFV1X2F4WUx2UEdyRnFQcnd5bmVHS0E?oc=5",
-        "title": "Germany Bolsters Ukraine’s Air Shield With Another IRIS-T System, Zelenskyy Says",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T15:29:06.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Cybersecurity Insiders",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkJ4dWZLSHRHRG90MjR2dFNYS1pBNlFuU0VtOWtYY0xmVWhKY3FuRi1DeGlmMEtUb3ZWRWdDMDhGQXotNE11OW9qMU1GRTN6Nm5XdF9pLXVBUV9hZ1lvUWM5ZjNlLTZzcDFzTmliVDlFTW56V0EyaEp3MXk0Zm5rbVdDdEJnVnd1WEhzVDNPSng3WUlnRFNneTVQNWVSWVp3OC0xdmdReXhYNTFLbjhGWkhSTEpNOTE0enpBczVpQnVsd1U?oc=5",
-        "title": "As AI Accelerates Ransomware, Vulnerability Transparency Becomes a Security Imperative",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-20T14:51:03.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "FIJ NG",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnZ0Nkt1X0RuWWhlUGwwS1h3NFZiSE14MWV0U2pSc045WmpaS25VMFVsWWFXRXZLOElkcnNiTUxuM1lYMldQZFVnR2ZoMm4tZGZYb1JtZjdidEIxWHMwQU0zRzM3Tk9pZzFsa0k2b1I2aU9nN2N0Q2ZETjk1QlFqdUZQZlROMUtiM2w4QkxmRTF3SmlKVUhaQg?oc=5",
-        "title": "National Grid Failure Forces Supermarket to Cool Goods With Ice Block",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-22T22:34:46.636Z"
+    "updatedAt": "2026-12-23T03:01:11.324Z"
   }
 }
