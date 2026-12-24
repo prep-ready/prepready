@@ -4,6 +4,46 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-24T17:46:51.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDRjdUJ5OXJNMVRnendkc0stMzlkY2h2TzNncXJORGFuQkpuN2RsalJ0Ql9jR0xBTllpdW1LMEs0TFlDNWtacGF0MFYwWGpTaXVYNDBaUHRIZkpLMDIwWmM2OTNCS0FiV1BLQVhFMmplcFJ3dEF4M2FTUWN5TTkxN20wUkd2bS1oQXc2ZkpGZnRRcU54UmVEWk1jSEdjU3FaSXAyNXh0d181U041?oc=5",
+        "title": "Gwałtowny wzrost zakażeń COVID-19. Na Lubelszczyźnie zwołano sztab kryzysowy",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T15:02:49.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFp3eE9fMERKcnBPWmp5OEQ2QUZKQ1JYNlNLNm5VLTR5SGlSTW5GcDFnV2xqNzliUDh1cUdBOEphWFlBNFUwWEtlek01WDNkQnJBZVZlUGZ0aThjSmJyX3ByWjR5dHNRYkdQeHlfZTdwcUQzWTUwbkZHNGtGTm11cUl1X2JBbXdXeGxQQ0ZSTV9mYml5RXhScFliTjFLc0JKeWtPaQ?oc=5",
+        "title": "Druga strzelanina w Świnoujściu. Policja zatrzymała 24-latka",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T14:04:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc21MUDZDVTdFLWkwMTJnVEJ0MXh4UDRfVUx0b3I4QTM2ek12NTBEN2dRbHJEY19rNlkwVU5XeVBDX3FUZWRWZkdUR2xUNThrRHRneklobTRVZlZCaFVxbWpNV09XQnZWbWdwZUZGMU9rZ2lsS2FxZHBhR1VtMFoxV0VkdmxBdS15Zm1LYnR3?oc=5",
+        "title": "Jedna osoba ranna w Świnoujściu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T13:00:01.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjRoUXhkMWNIRVhyZENHRko0cVh6MDBkSS1HQjlEX3F4cWlVUWtPY3hnOWxXQmVROWw4bWxWcnBYTzZSS1p3UVVVcWtTbmpnNW9TeHk4ZUI1ajlhOUVYTGdSUlBNck9kRTNYTkN5TlBqQzZOdkR3VV9RQWRDaGdIbGVkNXBhLVJDMVlzMkxMdlc1TmlvNERpWVdKS20zMmc?oc=5",
+        "title": "Oficer CIA ostrzega: Rosja nasili sabotaż, Polska jest na linii frontu",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-23T20:34:41.000Z",
         "cat": "security",
         "sev": 2,
@@ -170,57 +210,33 @@
         "title": "Siły powietrzne Ukrainy wydały ostrzeżenie. Rosjanie poderwali bombowce",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T15:50:49.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObEwxQlNpSktkRTI2eG85VC0wZk1TUkZZbUptOVg5VW9aR29ULVR4LUZKX0lVYmxmQzVCTmxrWkpNM2FyQnh1NFpLeFlkZHRRTGFsM3JsRFlPZFJxdUZSYjZ0V0ZuMm13UERUYld2bkhlMl92TjhfSmp6VmNhZDAtWnhQS0tlWXR4WXRXMERSMUJtTDBGS04xLXNsR2tBUVd2VzNaVTd1OFgxb0NKSEl3MDJVaUdMQjNrOFQ1T1ZyVDJTbTlrZTA4N3BZMUE?oc=5",
-        "title": "Policja szuka sprawcy postrzelenia 51-latka w Świnoujściu",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T14:46:49.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONHM3SHoyZlJlWHBKOGJsRmxnTVowekFqMGNnUkhxUHVSaEpLaEJaOWQydjJ6UUw2ZEgtdjIzbzhodkQ1Mm1ZT2xOYlp3c1JXLXBuMUxIaTJCeUEyR2FYbjBkOXR1SkJnY09oRUgzRmkzTUNfdjNndTE2aTRfQkpZUHRJek5zYXE1dVRISk1kUlRWTDdKaWE1Z0ZMODlzaXRLeFE?oc=5",
-        "title": "Policja namierzyła 47-latka poszukiwanego przez Interpol. Ukrywał się na wyspie Man",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T14:29:30.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkZFbHNsU3RYaTU1SE40bl9LWEJzLXpzc1JkdGhkVXhaTmFINUJJeWctYWZtU1A4MG5LZXFnR1hBMEVuNHNWYVdkdVJkeVVnWFJGS2o0OE1xc3J0N0lKZnNqakdSazd5WUhIZ2NKQWJIbkRueWFHM1FPeXpGUVpiTGJiV25nUEtjOTVMN3lndWM0c2JydnNZeFd5MkJTeE9XNjJxTXVJRExhNThEVW1aS09rNXRoTV9GOU5sampFdWZaZDBzRVVHSmRneGc2aExaVGRBamphdDlkTzBNMlVOMHh6UEZWU29YdGFr?oc=5",
-        "title": "Do plecaków polskich żołnierzy trafią drony kamikadze, które obronią ich przed dronami rosyjskimi",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-22T13:42:07.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU08wZjRJaGU3UUttVkNGRFJnRm1VNzQ5MXRMT2VjNlU0MzVLbDY5c05HZmkxWW0zZW13dkFyX0hiUTRpSk5HT2xhNE9SclhWZGhUTHRCM1phdmJsdGZTb3JFcWRnMmE2QnhjVmZIbk5ZWW9mOTBPc05mdGEwaVlrZlpIdDJNQmdJdVpTYnk2VFk5dmdUcnRfMHNRWnRqVlBRR0VRRVotbzFpTmd0?oc=5",
-        "title": "Żołnierze bez świątecznej przerwy. „Polska świętuje. Wojsko Polskie czuwa”",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T11:00:01.944Z"
+    "updatedAt": "2026-12-24T17:58:56.930Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-24T17:48:54.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Nacionale",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazhIQnRDRFRkb2V5VnVUVWdoRXBsZE9ZQVB3anozTTAyMHhfOTB1dGg2S3I0d1VyeFVqa2F6OW1oYXpkRWwySXRYT1V2UjRKcnBralhSczlGR0lQSVdLX3BsRzlQQmdfekRxQndUbHR3V1lxMXBlT1hHbGhCZksyWm5YZE4wdlFSeWc1Y2R3QlZXcXJqdFNXNGRsWmd2ZGFDTlRiYUN5MnhZV01yQW5R?oc=5",
+        "title": "Do you get money for a power outage in Michigan? $44 a day, but only after 16 to 96 hours",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T16:50:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "SILive.com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU9WWE1GR1ZyZDBrVTEzdFVjbmFvSmFHN1dYUGVnc0szNWhzQUdCNno5TXFLY0Itc0VLa1VqZklMaG1ZaXZtbkNITXJURDNYazVBc2d5ZkdJcmZBV3JjY3NZTFRmZWMzTGY2bjc3bVlxMjBMdmRoUzRnNjFFZ0E1am5JUm9tRGZ0UGZsWmJqbU1iN2ZteHpFUllFckFGZ3g3YkFtY0tvUHdZc0h1UnlRVmd0Y1pFcVJmUVpoaUYzSQ?oc=5",
+        "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-24T10:00:00.000Z",
         "cat": "energy",
@@ -252,6 +268,16 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-24T04:49:30.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjMwenUwdjlxckc2UjRuUldjNFl4WTI4VjltX3ptVHg5QW9SN255X0VvR0pBdUU1OGVJVmg1XzF5bTlkSjF4RzVLU1VuN3M4aHhsRjVaTnVrLUlabUpraTIwTE9rU2YtVGoxT280UWI1eFpmLXJQVDRwNl91NW51TUswVmRiNmE4YVRXRkJRdFpldVc3czA2RkNNTFVnQWVObkJ6TGlyVjFTTFFvN25ZMXR30gG3AUFVX3lxTE1QT2RNVmNoN2Nnc0taTWRlVHBWV194MjFQRldOWHNUR1NUWnM1UnYxcGhjVGtpTlJxWWJzOWpJWHllV2htVk9PaXBtSWdGemgxXzR5cEV6SVF3SV85TmU5Yi0tODBmTTF3dlZNc1Fva1VFUV9qZ1c4SGotenQtSGNnTzhMYmdUX1ozNnlxaUdGTTFLcmMwb0F1MWVzTDFYVFdqUDBZN2lOZ01HdFNUQklvSl96UXQ1RQ?oc=5",
+        "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-24T02:26:32.000Z",
         "cat": "energy",
         "sev": 2,
@@ -272,22 +298,22 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-23T21:51:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-23T20:58:52.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "Barracuda Blog",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5",
         "title": "Law enforcement agencies takedown Akira ransomware infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-23T19:23:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
         "official": false,
         "forYou": ""
       },
@@ -390,38 +416,8 @@
         "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T21:51:36.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Hot 107.9",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NVDdjRHY3ejh1cVN2dldPRFIzc1k0MkxyR0JlaHdCRWQ4cTZ4b0EtVFJRRUZVQjJ6VkUtc3BXSGFJaUpIQTF0cnpuODFzUFVESDk0d291RFFHZkdGS1QyX2gxYnNPTFYwMnNtTjM0eG5lY3hMbHlpeEZyZW9hYU0?oc=5",
-        "title": "SLEMCO Shares Video of Massive Cane Fire as 16,000 Lose Power",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T21:05:02.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Scripps News",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFYtQkNEQW5VVENreWVVYmlsdlBZX2dIenU2VjU2c0ljdlZBT3BWSzg4cjhKeGo5b0lTel9vRG9wNUVKTFVuazM1MlVpUjhUdnZlYTZDNS1CeHhPZHZ3S2d4WGpOMWR2czE5SkNsNURsQ3diOWxJSlRuUkRLSW9JZS14TnEzUnhTekQ1NWg3LUx2ZTlCU2psUUdab1RxWHlnSF9HOUlQMnc4MGdBN2tac0xPSWNBY0FOdjNJeGJvMzZDbzNFM2g2SGVsUEZZdkZJbWdGekx1VkJ3QmoxUlRMQjhZdGh3dw?oc=5",
-        "title": "Air Force officer discharged over objections to Iran war as more service members question military service",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T17:54:29.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRlpZQWFod0JpeHlUOVo5aWw4R2ZQZGgyTk9waXhwTkN2S1ltTjhXY3BUNWZNSGdpVDFRcUpIM3k1QW43Y01mejVIbm5QREVPRG4wazB6OGlwWUNVbmFkNFBQUmd2TVM1d3cxajNMS3Uwc3owU3c4Ylo3amRPc1FUeFMxUWoyRFdMVk02bjBVSElsU3ItQTg2TWtiaTRLS2xud0lLSG9zWjVSUXV5akN1dWxDaUhXcGFrYkU4ZXl4XzR1a2g2RkUxXzlBem50QWJaUThsbm1sc18tcWVSa2ZNWU5PV2pLOVg4Rm1wM3poS3JBbjhrdHRFZW9Yd3hPc1g2UzUyLXhfdlo1VHJfSEltNXNENFR1dGQ4VmZNNjhzWUJ6NElf0gGqAkFVX3lxTE02cGxRaHI2amFNXzZzVWhacDNHcXUtaXJBdlc3MTBRWXBGcEVaakJETElyMF9WUHNqR2tvSktRWFZ6cXE1UzZYLVZNYk56TFUwLVFQTkt1czY0QWt1blctRnprTUhhOTRJM2hrdUNjQnFSdnFKN1kzVDBVcy1GTzBjVFMzS2c0NnJ3OFpoNENwRy1Ta1Q3SzVYdFdacjJ0VzBBcUo0MDZfd1BheW92eUlQWmROelVGM1BHRXl1RmlaeG05WG9qVmI0SUJZbFNnN1htc1Z1aUNWeUlNdUNEX2ZfMjUyek9PMXB6SFdSNXhjSGRLUmpKalluU3p4eGgxQ2JLM1JrcHoxRWtvLV9nM3BvcmFxdTJVaFRrQV82QXRzQWVQWm1CX1V1QWc?oc=5",
-        "title": "Kansas declares state of disaster after cyberattack, days after Microsoft president's chilling 60-day warn",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T11:02:05.596Z"
+    "updatedAt": "2026-12-24T18:00:58.315Z"
   }
 }
