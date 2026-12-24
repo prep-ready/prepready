@@ -4,6 +4,44 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-24T20:47:58.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2xKZWR6clVCMU0wRURjSXgwYlBmRnczVFlVZ2hfZ1N0N1RHNXJuRkRLeF9NOHY0MEhmYVJrclNSXzJnYzhrVFRpNWg0emJXekJxVmc3Z2k2TVBHNm9sSTJFbnI1WmJMQTQwODRybTBpUE15TEdfZnYxQU5KR1V2Y0ZRR2JOTXJTa0VoRzBIT1dCOFpjcC1yN0dKN0NaNXd0ZEJwU1AwQzRIWEE?oc=5",
+        "title": "Wigilijna ewakuacja szczecińskiego bloku z powodu wybuchu gazu. Są ranni",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-24T19:27:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTkVlNkFCcncyTFdGaGF1MDhWUzBVRkYwUUlYSnYyYjU4MHdteVExNFp0cDVIb2NsVjVsYnRhWmthaTlYcFhqck1jVGgwVllYSGdYUGhjZ3g2UndPa1QyS3A4N3Y3d3BwZzhNMFlTbVIwbUNmanVkVmVXOHJKNTllYWFVZHN6dzFYVVVHSTBjRVpVWDZrMFI2dERQeS1VY3lxZjVYTndvSzFCNmxBd0ItZ0szUFByVVg0UGwxbFFlWUxWamdHTkhFT2Q0bnJkaTg4dXhVVzZ5c0tqZw?oc=5",
+        "title": "Strzelanina przed siłownią. 33-latek walczy o życie",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T19:00:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1NwME4xaXBla3huOXRvQ3k5amFDQzJWZ3pBa2dud0dwdi12a1pUSGxBanhSbm9JWVVVYUdSOTVLT0NDT2U0UDdDRUI4VlBESzdDY09VTW41Y3BpaGVGMUxaSmJKOTAzV2FmX1NXRm41RDlJdmp3VFk5Zkh2UF9SeGc2d1RCd2xXUWdDdHNSZjFueEhzVWJEZURSanhDdkNYVzBucQ?oc=5",
+        "title": "Polska rakieta modułowa Artemida. Technologia z Politechniki Warszawskiej",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-24T17:46:51.000Z",
         "cat": "health",
         "sev": 1,
@@ -180,43 +218,33 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-23T05:33:49.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVdFMFdHMGg3SFBITGZwTGdXeWFuMXluUW90TWFGVUdWTTV5OVQ5eDhQTFNzRjhxNE5ob3NvUzZWSnJVVUpYb2xXYVdWYmx0ald3ckJINkFRLUgyLTUwS09lSHlMdUNPRWJDTURkdnRZeHdEeE00dTZJRWZxQlJzV1JOUHd6eFZKdE9tMDRKMzExYkp5ZGg4OGw0R2huUVZ3R1E?oc=5",
-        "title": "Trzecia ofiara tragedii w Krzczonowie. Nie żyje 3-letnia dziewczynka",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T05:25:49.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polska Zbrojna",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXVzMGQyNVBPRU5DdW85LWFKQVVwVTFGcnZrNmM4UmlQNHhGVVg4RUJHQXB1eUhxR0gtRWN4cEJnWFktUUtTYnQ4ZHZnXzhXVnExNXFMSThNbHF3TjBLSHh6bUV3LW9uSHdqN1JOc1J6OVBxNHBGdUpvTWRJUnB0NXVvZ0E0TTd2MUEySThaOGw0ajFOWjk3RF9R?oc=5",
-        "title": "Polska Zbrojna",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T21:26:08.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGE2amJib2t5SlhZRnA5dTE4cmZjQ0dMWFdMTlFYY3gzOVJ4WGRpVEEyN3NZekRmRFB4RnRXRnpDakJoVkI3enk4MDU3ekZwRWRXVVE1aUtUTHhJbERKYkp4bi1KZkZSbXdMWml2UEt0bk9scE9pSFpZUDlEZC1XUUNXMk5rakhjOGdiXzY0UU9TQXZPZnE3eGtDQ2gzWFBLT3RXZV95Q2RpV1FlcTk1aXFZYThSZw?oc=5",
-        "title": "Siły powietrzne Ukrainy wydały ostrzeżenie. Rosjanie poderwali bombowce",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T17:58:56.930Z"
+    "updatedAt": "2026-12-24T23:19:17.001Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-24T22:57:44.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "cedarnews.net",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVVBM3dXNFlPNmFvMEVuUXJxTHg2UXF2YnJkSlljU28xZ3JpdUx4RTdPQ2JlMmhuQ2tCUEl2SHpvbmV4UUUxQTVrU3g1YU8wVXJaZ2tlZlVwRUdyanVlbE45eWxVU3d3ZFdJcUt2c0ZvUGZ2RHo0Skp1VVpadGZxdURTYWFCQkV1R2dnd193?oc=5",
+        "title": "Christmas Eve flight delays, RDU power outage disrupt holiday travel plans",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T19:16:31.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The Defiant",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWENTaGhhUVlQM2FrVlZGdzVtNlJ5Z3o2dUxkdTlNT2pUcndoZ0ZjeG1ZMUhnX0plRk5zbURTbGlraGRod3dlRlAzeEdzbHE5OVNCSXpNQldzS2gwemJmSnBVWDN2UlBDVjZnbnFjSFVzbTM1UmtMYWlZMzdMd3hROUtVOEhYMDZsdS1fanRVR0Q?oc=5",
+        "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-24T17:48:54.000Z",
         "cat": "energy",
@@ -253,7 +281,7 @@
         "sev": 2,
         "source": "Metro.co.uk",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2FublBQR1NDZ3Rzc2x6Mmp2TGtaaUl6N2FXVVNUVXVvNVVYQy0wbG9JdXl2ZFZ0ZkVaWXZxRjdQR2VDaHlTMzJuTmoyWldFSGpMWURSR2FUNGlZOXd4NnlocGI2bHVEdUdVVTBxTUE3ejVJZFFlNWN4MFBmSnktaklyV2Y1WkpkaTZ3QjUtTmRTQm1pUTFvako5c0JwZzNNMzZoamJmUDBUNXhTUmUxV2JodFPSAboBQVVfeXFMTnYxRjFPWUpTREhMbFF4dWNlWHJ3MmhrMWNjLU1jaUpjUnNjdUVuWDFrUHRNdkl0R2FVTGV2UXJ2YXkybnhEbl8tcFo4MWt6dEw2TXlUZjhDcjdCMi15UkdxNS1LLU9WSGJuZ3JieEtqc0tWc3VzU2xXeVFXbU9TYzVubV9IbGFOd0JCVFVHVi1VWFZ3VjBtZWZaSmZmRWVNbVBtakJZTGxTdjJyNTllYV93d1lFSUFoRTZ3?oc=5",
-        "title": "Dashcam captures terrifying moment before missile blasts into packed bridge",
+        "title": "Dashcam captures terrifying moment before impact of missile that struck packed bridge",
         "official": false,
         "forYou": ""
       },
@@ -298,22 +326,22 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-23T21:51:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-23T20:58:52.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "Barracuda Blog",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5",
         "title": "Law enforcement agencies takedown Akira ransomware infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T19:23:16.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
         "official": false,
         "forYou": ""
       },
@@ -396,28 +424,8 @@
         "title": "Missile strike on Kyiv: consequences of the attack and number of victims",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T00:01:39.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Sun Nigeria",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQW5RQnNFdkxiaDRsLXItVjNKYXpia2lzQ3RUSUd3dDN5Si0ybzB2QnV1UWVmQ3lVUVNiRkk5dHpjY0diQXoxYmdJTTJXdWF2RTdlQUg4VkFMWUp3NEFFS29odEQwRDJnb3NlVHV6ZnpYRjREeEdOUk9qZkZJSVhia1pJWjItdUpHS2VSc3JIRWZyUQ?oc=5",
-        "title": "Ministry releases explainer video on recurring national grid failures",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T22:26:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WESH",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT19DR3hjWXlvektoeXlJREw1enQzZnQ5eE1Rc2o2cEhjaS1tazdRZEFfdjBXY1RQd0ZqUE9yaDZoWnhiNU9Mai1rUjkxSDc4OVBhSUpPd2pZbTgwcERhRXN1V25fMGVXa05rbUE1NlRLX3MydkVBZER0RjVnQjRRVUVFNjk?oc=5",
-        "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T18:00:58.315Z"
+    "updatedAt": "2026-12-24T23:20:03.419Z"
   }
 }
