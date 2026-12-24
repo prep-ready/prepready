@@ -216,11 +216,21 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-23T23:34:30.558Z"
+    "updatedAt": "2026-12-24T03:46:01.609Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-24T02:26:32.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Daily Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbklXbHBKZ3NpTVFTZDk4RXJHTE04Ujk3SUZvRnFXMUM1aWFRbGdHN1F5d0J3TlN4QnM5ZmhGampCZkRHU1djTjJwOGNfbjdhd0Q4RUVyczkyR3FlWk9uMS15c3p6MWhoeEJMdU9JRXMtbzA4MnhXWnQ2RXFpeEktaU9Ea1ZMTkhmVkJhckFVTy1HbGhQTlFKeGpFX3lpajBKWHNMVXFUNkxsczFLUkNPaXl3OW1ZTURHYkJTeFNjQ281T2FZRjRxam94YjkzTFBpNHlrTHEyNVFKTk5yOFFNZ003QkxJWWxTMjZvWVJEcmlicEk?oc=5",
+        "title": "Paw form: NSW pulls plug on pet registry over holidays",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-23T22:15:00.000Z",
         "cat": "energy",
@@ -232,22 +242,22 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-23T21:51:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-23T20:58:52.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "Barracuda Blog",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5",
         "title": "Law enforcement agencies takedown Akira ransomware infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T18:43:15.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
         "official": false,
         "forYou": ""
       },
@@ -410,18 +420,8 @@
         "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T09:02:44.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Herald Sun",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcDF1NjFsbmxpWjBpZnNGTGJHVldQQTQ1ZVVUVHJoOXVKbkNSbDh4VUs2SmVzcEpaNmo1UUpSLXdqS3NPYmdRMTFOVU5GaHRNYWJlVzFpYTNOazVkbG16RmY1dkRaalBwdE4tb3B4V2g2NldXUXpCWko2WjlsbzZzOVEwT0ZnNEZvdTE4TzlNc0wwSGdITmZITEJFQjVHaS1RRTdCelVDS2pzcU9wOWU1d2QtdXBXNHJmRERfSHNqVnJzandaTlFkMmUtSjRFZ08xT0t2NTEtSm9lTUFXdmx2VXV4NC1Cb1ZDSVhnbzM1VHd6djg0ZFhPZWM2bDNrM3lHRlJoeg?oc=5",
-        "title": "Could your suburb lose power this summer? The secret failure putting Melbourne on alert",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-23T23:36:43.187Z"
+    "updatedAt": "2026-12-24T03:47:58.220Z"
   }
 }

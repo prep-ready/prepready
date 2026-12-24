@@ -17,12 +17,6 @@
   "fuel": {
     "history": [
       {
-        "date": "2026-11-16",
-        "pb95": 6.04,
-        "on": 7.48,
-        "lpg": 4.01
-      },
-      {
         "date": "2026-11-23",
         "pb95": 5.82,
         "on": 7.24,
@@ -87,9 +81,15 @@
         "pb95": 5.82,
         "on": 6.73,
         "lpg": 3.76
+      },
+      {
+        "date": "2026-12-24",
+        "pb95": 5.82,
+        "on": 6.73,
+        "lpg": 3.76
       }
     ],
     "source": "Komisja Europejska, Weekly Oil Bulletin (ceny z podatkami, przeliczone kursem NBP)"
   },
-  "updatedAt": "2026-12-23T23:36:44.089Z"
+  "updatedAt": "2026-12-24T03:47:59.359Z"
 }
