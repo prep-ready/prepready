@@ -34,6 +34,16 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-23T17:48:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Rynek Zdrowia",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTJEWnkyazdSa2tUQk4tVXJUYWNVYjhNUlNKYlk4RWZWdEFtYTExa2Z0NlJfSW15VUpuRDJ2Nl9wZHl1SUtsbV80d2tidXBQQUstWkozRzVBR1FFNmdQTWtWUXU4ZTlBbF95aW5wUWFiTkgybE1MZU5mbkFiejZ6ZHlveG1NV3lhZGQtMXd6TVlRbUkxN0pLT04xUnB3MVZLTFpSbVJsQnZ4LTdtZnJOOGRrZE1ZLU9GUndDSXBYdFd1TTBGX1E?oc=5",
+        "title": "Masz te śledzie w domu? Natychmiast wyrzuć: GIS ostrzega przed świętami",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-23T17:14:16.000Z",
         "cat": "safety",
         "sev": 2,
@@ -204,23 +214,43 @@
         "title": "Żołnierze bez świątecznej przerwy. „Polska świętuje. Wojsko Polskie czuwa”",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T12:34:02.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUWxqbjVCYlJzSjJLNTF6TTJkVlpXYU9sQjBYS0ltSzZtU09URUJuVzVRVUdvZ1VBQ2UtUzk5LXh4eUptR2ZyY243dVJialJhSXJXMjlCSXVCUTlVa1lnUGhHeWtuRzdYQlQxeVRXTmthTlZsVlZxMzM1VnlFSzJKdWs1WDNtbEFhQ1VrTHQ1VnljQ1pBeUNzb2FuWWlBSUNiUWc?oc=5",
-        "title": "Strażnik sam otworzył mu bramę. Kulisy ucieczki z aresztu w Krakowie",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T03:46:01.609Z"
+    "updatedAt": "2026-12-24T11:00:01.944Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-24T10:00:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Newsweek",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGFJOHNveDNQc2ZjZ256Ml95Xzd0cUg3WV9vSjlrOXJ4QzNfVWF4eWxXSHFCVnp0dkxQeEJmdEFpOWlhMXZvMGpSTFQ1SnlrY2NyMVp3WXREUVQ1bGhZVzNDSnJaOF9oY0RIbkI2ZlZvWUd3SVpULTFEWTdNbjJJR2ViTkI0WFZ0djRQWWFNSVM5QzNKbVFzRld4b0NudUQ3dlZKajdfRjVEdw?oc=5",
+        "title": "Power Outage Warnings: How Long Every State Says Americans Should Prepare",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T07:47:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Metro.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2FublBQR1NDZ3Rzc2x6Mmp2TGtaaUl6N2FXVVNUVXVvNVVYQy0wbG9JdXl2ZFZ0ZkVaWXZxRjdQR2VDaHlTMzJuTmoyWldFSGpMWURSR2FUNGlZOXd4NnlocGI2bHVEdUdVVTBxTUE3ejVJZFFlNWN4MFBmSnktaklyV2Y1WkpkaTZ3QjUtTmRTQm1pUTFvako5c0JwZzNNMzZoamJmUDBUNXhTUmUxV2JodFPSAboBQVVfeXFMTnYxRjFPWUpTREhMbFF4dWNlWHJ3MmhrMWNjLU1jaUpjUnNjdUVuWDFrUHRNdkl0R2FVTGV2UXJ2YXkybnhEbl8tcFo4MWt6dEw2TXlUZjhDcjdCMi15UkdxNS1LLU9WSGJuZ3JieEtqc0tWc3VzU2xXeVFXbU9TYzVubV9IbGFOd0JCVFVHVi1VWFZ3VjBtZWZaSmZmRWVNbVBtakJZTGxTdjJyNTllYV93d1lFSUFoRTZ3?oc=5",
+        "title": "Dashcam captures terrifying moment before missile blasts into packed bridge",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T07:18:45.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "varindia",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUNPM3d1ZFJzWmdCWTdKNm1UdjF2N1FOTzhiSTRGcHJVNmp6T2lrNWRpWmdoZVBlU21yQkpKakdJVUI0V19IUkJNcnVqdzhWekthVnVONHoySG5hWHIwMnFCc2ltUDEwWmxSNkNLWDJ6NTY4VHJjb1Q5RlNPdVN2Z1JvSGdzRnpHX3U1UzcyMGJOeWt5R0pPajhoaTJ0NVVJaGc?oc=5",
+        "title": "Cyberattack on UK Nuclear Agency Exposes Critical Infrastructure Risks",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-24T02:26:32.000Z",
         "cat": "energy",
@@ -390,38 +420,8 @@
         "title": "Kansas declares state of disaster after cyberattack, days after Microsoft president's chilling 60-day warn",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-22T16:07:41.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "News12 | Brooklyn",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbFhyakR2SEpfSUJkdzZ5T2ZncmEzN3RnRlM5NTN3UHlnOTM1Y05NNFZCNTdqaVM4aXc3eVpqaThmRXV2TkcyNFJ0TjRxRWpGLWZyTTJFdUdlTlY2bFI1U3U2VU1lX1pQYzhSWXhVSTJaN1k4a2FLMzd6OHNnMnF0MUdjZ29ybUxMT2NCeTVxd0F1V0RyUGJqLXliOW1MQWxMMlJFMk5zN01ibUU2ZVEtM3JWeFJ1LXN5b2VPOXQ4ZWhkaF9TdVZwMVJnM05iOERQbGdtcEVwVC1tMXRMNVE?oc=5",
-        "title": "Christmas Eve storm bears down on the tri-state area. Here are some helpful resources",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T13:00:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "DysruptionHub",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhUGl6ektGRHhHOE1JMnhuYVRpbUcta3FSMWtjdmFFQy1SdS1DS3hXajliT29nb2ZxOEdvTzJMVFhTUno3WXR1R0l2cDhIekVOSThPUjhZeHpQbDdYc2pJODB1NEl5d0wyUHlEOENkODdNY3IzQk9UQnBmVlI?oc=5",
-        "title": "Erie Indemnity reports minor disruptions after cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-22T09:23:16.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "pv magazine Global",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHNJRjJNNFhwaW9vTlNFMldUdXRxeWI0ejdRT01mMk9saVd4WFJLeE5TWE43cHozc0RFNTNtTHg4UGxsaGJ2UkZGYlZJSDZtamRMb1BTclUtYWpEUGJIdy1MY3p2M1J3RERqbnl6bGU2NVZpQ0VuR1RUVU4zellDMHQxdlR3RGlham82YVpRZmxBVF9IRHhfOVl1TS01OTAyYUI3SDVhNUNLSkduR0E?oc=5",
-        "title": "Ofgem cyberattack creates solar payment uncertainty for UK households",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T03:47:58.220Z"
+    "updatedAt": "2026-12-24T11:02:05.596Z"
   }
 }
