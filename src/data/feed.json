@@ -4,6 +4,36 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-25T21:37:52.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVk5RENKakVCUlVBS3ZNWEQ0UXpmMEJBMjVnQm5kZTJOZ2ZIbmdCRkI3dS1vRUFqblBFRmg4N3pjNFI3ZFAwVVliV2EtdGdNNk0xZnJfSFgzT25WQU9qclIydWMtdGhfSWxQRk54cW93QmlnOXZuMEpvOHpqbnNRYlU4bmpYS2FHcnN5NHBZQ0VYNTJnc3JYelRZdTM?oc=5",
+        "title": "Chwile grozy na wyciągu. 24 osoby były uwięzione na kolejce linowej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T20:54:35.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGJJUDlTWU9Ub3VvSENVX2pxZU9tb2ZsLUFlWUZFMWtPQkY3WDNrNVJ5ZkRzaVR3SmktUDlxenoyRHRUNzI4WFo0YWFpdlFrRGRYWUpvSVVDRGpXOGZrcV8ydHZWSkhmVmluUVdDdlFMTUJiTkhoaHlBc0tCTUxVRUQybThaYTk4SGxrWlprd2lzcmRQZ2JPMmEzWm50UQ?oc=5",
+        "title": "Awaria wyciągu w Białce Tatrzańskiej. Finał nocnej akcji ratunkowej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T19:57:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzZzT255RmdxTm95anlNbm1KdTRpNF9KeGl6elhQRk5zRzdpRG5QbGp4b2FZS0ZjNTV1ellfT0NQZFNyWVRpUGRDYmN5a0h2VzNXMzFibkRwRElhUXdmdzV0TURSRkpiN3lsZXpQRUJMYngyS1lCNFAtNnZSRXpySXN3OWtwRnV6cFh1YnA5TDJudjh5Z0pEZF9ySEZiM3NsWTdlMnFtUF9Lc3Rh?oc=5",
+        "title": "Rosyjski pocisk nad Finlandią. Nawrocki zwrócił się do sojuszników",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-25T17:36:45.000Z",
         "cat": "security",
         "sev": 2,
@@ -184,47 +214,53 @@
         "title": "Wigilijny prezent od zbrojeniówki. Wojsko dostało dwa gotowe zestawy Pilica+",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T13:00:19.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Medonet",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWt6Qk13TGphZXNzYXBYaTYzdkxkQkNtYzVfYmV0NVB4aUhaMm5DSUhYZXAxcGFPR0ltOWpLeEpRUDlwYmdxR18xTzhYdDcyTXNHYnhzWUNuU21ITWVFTXFUOXFlYVR5Q0lycFpVcHFtSWI5TVpnd1A2OUJBeEVMcG5NMXEzMTg4RjFsdnNINjUxbERQNS1XcXNkMVpUMkI2cENCOFh5RTVRZGlGTDFZZ0tYa0QxaGlBN3RablNEQVllb2tx?oc=5",
-        "title": "W ciągu miesiąca 2,5 razy więcej zachorowań. Sanepid ostrzega",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T12:04:20.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWpPRHBhQ3BUTVF6XzhhS2drT2xGQkJhV3JsSlotaHJzcXJjdE9uX21Gai10WnEzRnctMnl2T0FfMGlUZGxnV3otdUdzc2QyM0V3bmREVE1BT0dlWWVoU0FabXFCajJBWHpqMEExQ29MMEVxaVhNQ2RKMkhHcGUwSUdvSkxyZkxfQVRnNWFyVG82NUVGRWZpeW9UWkpTOGFjSG03X0NfN1EwUEhO?oc=5",
-        "title": "Fińska przestrzeń powietrzna naruszona. Interweniowały myśliwce",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-23T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-123821/",
-        "title": "Podatności w oprogramowaniu DRIMO CMS",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
       }
     ],
-    "updatedAt": "2026-12-25T17:59:33.487Z"
+    "updatedAt": "2026-12-25T23:17:13.887Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-25T22:40:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "BeritaJejaring.co.id",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tU0JoUXJhSlF4RlhIUmVkQnVFNHI1QXRjQlA5Nmo3T1lORU5yaFpTWHlSRUlWSmNZaFk0dWNNNHBJWHAzVjAyOVVNTXl1MktNS1V1REIyUUtydmItRW1PMUhmWEhCQ25ZYWxyV1A5dlI?oc=5",
+        "title": "RDU Power Outage and Winter Storms Disrupt Holiday Travel",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T22:22:16.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbjR6eW5naEZxMXVXaVJhaDV2cXZxLXBQU2FmZnFZVEs0UXJyOEdRbkVRX00zZGtLbjZfTDFRdGdCR201ZjVkcWpNd0xvckl6R0JTVGtkTFhrWjc5el9XV201bWxpOGdYRTdObnA5cTJvNHJPbFJhUG5DQXVKQ2h1WUhoLUd5Y2wxZVRPZXFqMXhlVXV0eEJZeTFHdE1jZlcwNFdtcVJOckdVVlU5bUJ4NE9IeEVwaGFKYUhGOTNfa3RIdjZxT29yNTdhSVVXMmk4MUh1TklORks1M2VaQ1RTVA?oc=5",
+        "title": "GUNZ blockchain still halted a day after Gunzilla cyberattack, but Off The Grid is back",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T19:25:30.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZGeFpXeXNKREY2NDJGc0poejJCV0NYQ2VRY1AwYTZCWGlEZzlQQ3RZMmplaWZ6bjcyelhLUk9KbzQ2NU5XcnZlbjFCRzJadmpYaDI4ODlycldaWWVWMTJfdU9QRVJMaFFnNDhOampJQUNENEc1dlM2QTRkRWNQeFctQWFoNEJ6QVhSbEtfbmp4blVxbWNKZTFXZjZCdFhZdmJ2dEUtdWcxY2pSRklWakJJdHZHYXdyWnR3WEwzaE1rcHBTYmp6Rmg1aTVKbk1HZ2M2bm9XX2NwcndjeEN6T3ZKNFhXN0hmcjMtYkEtcTdmbVJRbGfSAfsBQVVfeXFMTXhmeTM1TWpOTHFWU0RuNjhiaF91RUhneC1zcjBnczA1U1V6aWJLNU9TcWVlLXdvOWg2eHp1RjRyN0FVbUpnX2hNS0ZFT2IxWV81d3hSX3ViU0ItNGlWbzZVU0JzcC1YV1pnOW94WnR2Zl9NTkxta1VPUy1jRVA5eTQ5OVN1M2hlMDlHSTVYWDNNNHhuZkNnNE5DdTVvVGN1VmpyQ25sNXpqNTJYc285OEpIc28xTnlSZ204ejRmVW9KWmFzS213d3d4SUF5TkRVTUczd1pwNG1TOTFqRlVXcjZSNUF5NGtKdjcyUy1DREpMbFBmbW9obnNxZ00?oc=5",
+        "title": "Russian cruise missile shot down over NATO member Finland; alliance warns of dangerous escalation",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T17:47:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmtuMHpySUNVMjFxTTJJMkdFbVdSdU1rZy13NU1GNUdFaVZQUF92SkprdXBQLWVxb2tIc2tHVDlQYVhqUjV0ZTZ1Q1hBTFM1VzJYOE95Z2NGOFNPQzJ5OTVtbDhTdWt1emJqNTVTYmJIWXUxQy1GcERvSWFvbnpUdTR0d18zQVlsdmhVR0dzc2VpTVJZVTR0TFZqei0yNmFkNTF1dm02dERmRTB6UmVUTFM5M2hZSjVWNl81dDZSLXNmcmFzeXBPWkJvNA?oc=5",
+        "title": "Russia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-25T16:39:43.000Z",
         "cat": "cyber",
@@ -252,16 +288,6 @@
         "source": "The New Voice of Ukraine",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUW4ycGIxWnUwa1NlYjlkYzNnM1lIcE5UZ3pTX2l4d1dRUUctYUJsMDlUS3FPMmlnMGpTNURYdTByME9QeWY5VmpuQ2p1R0lheDBRdlI3Z2VkR3VnR1lzQ0h1TEw1a21DamVVa3R5Y296VG9uSF9YZVFfSlo2RlpCXzBZVDRuUnR6U3ZVV0lIcUFsNTRHa3FrTlhndnhvdjhzbXdfMHlIcDRoS3BlTS1LV2lqTHFzZ1AzYzZnam5jc1NaT01TbldvRmRhamdTa0xDS2VXRU9Zd9IBzAFBVV95cUxOQi1Jb1hBTUlSYnhRMGVRS0hQQkxyWjdWcXNpYWlhRlcxOTJnYmhYejdhdXB4ZGNjSm5qZlNIZUZGZlh3QVM3d3h3YU0waHhkUVluWTZ2T0VyRTd6VTM1Mk9ZR3hiNVhSSWgzX19aY1Q4aTFFQUEtaERrOFMtNmRWM1Rtc2kzZXVGa2RTbmczemVOekVWekV1Yk9jcDVuNXdNWnVIQVBYN011SjBRaFhPNmNQSXZqdmdzNC1ZdEluV0R4b0RPSEpTVFZHV3U?oc=5",
         "title": "Satellite images reveal damage from Ukrainian Flamingo missile strike on Perm Gunpowder Plant",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T11:05:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Media",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONXlJNERkdnlHbUhFbXFwblJ0LW5tOHJKc0VmZWJDRlQzX2pidFBEa2ZNUFRDeUNBT3NXTU1GY0RYNGViMVRYUy0tYS11cVJuUHdfUkF5d3FYazRqSVpDMDJ0d3dFZFdjSzloeUd6RllyckVRc25TUGgxUTF3cmwtaGNqZGxhb1dkYm9VeVFteUpOMTRrRGZZbHo0TDh2ZUNwTXBQRVFzb1JiM3lOYkNjTHRaLVFyRzlEYVFjQnl1OFN2THlERkQwMUlLVHUwdDd0QUl6T0Q2NnFsbnZiWE9aZDBtc2Q0bjhmN0dsRFM3OGpVU1M0b1E?oc=5",
-        "title": "Finnish president says downed object was likely a Russian cruise missile - The Tribune-Democrat",
         "official": false,
         "forYou": ""
       },
@@ -394,38 +420,8 @@
         "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T02:26:32.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Daily Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbklXbHBKZ3NpTVFTZDk4RXJHTE04Ujk3SUZvRnFXMUM1aWFRbGdHN1F5d0J3TlN4QnM5ZmhGampCZkRHU1djTjJwOGNfbjdhd0Q4RUVyczkyR3FlWk9uMS15c3p6MWhoeEJMdU9JRXMtbzA4MnhXWnQ2RXFpeEktaU9Ea1ZMTkhmVkJhckFVTy1HbGhQTlFKeGpFX3lpajBKWHNMVXFUNkxsczFLUkNPaXl3OW1ZTURHYkJTeFNjQ281T2FZRjRxam94YjkzTFBpNHlrTHEyNVFKTk5yOFFNZ003QkxJWWxTMjZvWVJEcmlicEk?oc=5",
-        "title": "Paw form: NSW pulls plug on pet registry over holidays",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T22:15:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Mirror",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG9xRlU5cWpsbUxjRGJqQ3N5QjNySXNWaWFMaHM2Q2ZwX09jd2RCX19LeG45bFlmUTZwY0JWdUZYTU05VjhWZnB0d1NPSWZXZHlCY0VGZjhKLVVJOWdQN2ttQkR4MjZnTmhGc3YxSFFjaERlamV5VTlmVmJxNk4ycGV3ek95UjlaUzlLV28wNUg1RktD0gGaAUFVX3lxTE5kNi0tdGlUal9WV0xRUVQzcFhvc1NXQUhGR2NrMTAzVzNmYW1yb0RXUHpManBabGhTeFQ4NEdHMzRpYVNzbXJjaTd5VEJpNVhzRVUxdGh4RTN5djI5VTZudWZnWW8zM1lXNVB3V0pyOThLcl93RjZkY0xZeUluODFkR3lHVzFxUU9OcDR1X09fMGlfWTdMZENTU0E?oc=5",
-        "title": "Zoella gives cryptic update following year-long social media blackout",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T21:51:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-        "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-25T18:00:51.320Z"
+    "updatedAt": "2026-12-25T23:18:34.041Z"
   }
 }
