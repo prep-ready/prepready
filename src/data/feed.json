@@ -220,11 +220,21 @@
         }
       }
     ],
-    "updatedAt": "2026-12-24T23:19:17.001Z"
+    "updatedAt": "2026-12-25T03:27:33.016Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-25T02:23:04.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Orlando Sentinel",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
+        "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-24T22:57:44.000Z",
         "cat": "energy",
@@ -414,18 +424,8 @@
         "title": "Up to 65 missiles in two waves: monitoring channels warn of the threat of a new Russian strike",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T05:40:10.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Прямий",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjFSaEtzeWFDZ1dZU2dvOGNDQjFDaFItdWgwRUZ3S3RxaWpXT2hhekZKZzM5cm9YbUlxSkx0TzZtV1JCaXoyUnhqbkYzczg3QTNJaUdPeXVRZG4tXzNLc0Jvb2ZUcGprT0M3SDVrc1hVeTdPZmMwQ29sOVhoblhrdEt2TmN2WUFhRXZCWWg3OHM?oc=5",
-        "title": "Missile strike on Kyiv: consequences of the attack and number of victims",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-24T23:20:03.419Z"
+    "updatedAt": "2026-12-25T03:29:22.005Z"
   }
 }
