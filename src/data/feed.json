@@ -4,6 +4,40 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-25T17:36:45.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW5GNHZTd3I1YUdIbnltWmRaWUlsMWFUQ3NlR1dBYnB3Vm12Rmd5Mkhqd2kzWnd6bFNxWTM4ekVWV2ZielVVbnFzU0s3WlJZbGlXSGJjN1hQNFFNV3pielFKeXdJOUNaN01VX2o5SjlqMWEzV0NmZUdKbGYtZGVEaElIQjdNWW5CakFNQmdwZmdveG5yd1dJTkRkN3FHUmhrVGJzTWljaElHa3Npc1JaQmZFdGxNNDhQcUFMTg?oc=5",
+        "title": "Polska nie mogła strzelać do rakiety, która spadła w województwie lubelskim. Powód był oczywisty",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-25T17:23:16.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdPQzg5NjNrOVZ1YTFmQktKQzFIdF9xUDRuUXIzTkJXMkJFeTRSUkx6QUpJMVhJVHExU2c5TldZLWM3dnk3SlZaTDRhdGVwNG54WHNJay15MGdvdWdSaVlMMkhlZ0ZUd0xlZ0NDRkpMUTdyZF9NM2JIdkJGUnkzQ1FPbVhwc01rb1Q3QXdfZXpMXzlJXzdNdlVZazdGdnpiTXdpaWJJYw?oc=5",
+        "title": "Strzelanina w Świnoujściu. Policja przekazała nowe informacje",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T12:10:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2026-12-24T20:47:58.000Z",
         "cat": "safety",
         "sev": 2,
@@ -58,16 +92,6 @@
         "source": "Polskie Radio 24",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDRjdUJ5OXJNMVRnendkc0stMzlkY2h2TzNncXJORGFuQkpuN2RsalJ0Ql9jR0xBTllpdW1LMEs0TFlDNWtacGF0MFYwWGpTaXVYNDBaUHRIZkpLMDIwWmM2OTNCS0FiV1BLQVhFMmplcFJ3dEF4M2FTUWN5TTkxN20wUkd2bS1oQXc2ZkpGZnRRcU54UmVEWk1jSEdjU3FaSXAyNXh0d181U041?oc=5",
         "title": "Gwałtowny wzrost zakażeń COVID-19. Na Lubelszczyźnie zwołano sztab kryzysowy",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T15:02:49.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFp3eE9fMERKcnBPWmp5OEQ2QUZKQ1JYNlNLNm5VLTR5SGlSTW5GcDFnV2xqNzliUDh1cUdBOEphWFlBNFUwWEtlek01WDNkQnJBZVZlUGZ0aThjSmJyX3ByWjR5dHNRYkdQeHlfZTdwcUQzWTUwbkZHNGtGTm11cUl1X2JBbXdXeGxQQ0ZSTV9mYml5RXhScFliTjFLc0JKeWtPaQ?oc=5",
-        "title": "Druga strzelanina w Świnoujściu. Policja zatrzymała 24-latka",
         "official": false,
         "forYou": ""
       },
@@ -194,33 +218,53 @@
         "title": "Podatności w oprogramowaniu DRIMO CMS",
         "official": true,
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-23T10:05:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMloySVQtWHIyNlVPNU04ZGt0VHRSMjZubm9tUXFoZFpMRTMtRXo0OVc4dUt2RHBXOHU4QWEyVHBKLWZXQlJyWlU5d2lOdVJNVkFWMnRBaGJWOVQ1al9IVGZCamROcmpjR1JxcF95d21GYllhWWhnN3lRU1E0WExsS1FkR044Z1IxSkdpZ205VWNZZGlzSHUxamstUDJPVXg5TExMcE5pbVE4MHNVbEI1YVQ0RDlSWXdVaVBVUjRRNlZpc1hwWk8xVGYwX1duQQ?oc=5",
-        "title": "W styczniu zacznie się najgorsze. Zamiast epidemii będziemy mieć syndemię",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T08:55:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Bankier.pl",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT1FzSTJlcDc3NGhwLTE5RFJYUnNRT0FITFVHZWltcEpNdjlUVE50UTU0cGdqN09iQ3J6ekh4ZlFzc0RhQzVwQVpQU1kzVzdHdnRPREQyVVFjSFY4NVgwWjViZk5vbUlpX0dTUGxGbzY4amsxZUxWX3N5SEZYTU9rZk5WZUVLWWUwTnF4T3V3bm5UUjRTQ19qcGJ2UU5uMWY5NGZNM3ZNMEhIZDhWS2ZsQVd3?oc=5",
-        "title": "Wojsko zintegruje nowe radary z systemem IBCS. Dostawy od 2030 roku",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-25T11:11:13.472Z"
+    "updatedAt": "2026-12-25T17:59:33.487Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-25T16:39:43.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "TechStory",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnlKMU4yWWRyVi1zdFoyNWlKUmF2UjRoYzFvYmNLVzNaNmhDX25hd3ZTakpwTk90MjI0dDJMQ1prTERfSVZSVGpNYV9NdTNSNkxkLTg4bnIzZGFlcU15NWVPYXpVTFp2dFpKSTlzeW5tWGpQRUFRcWM5bXJIckoxR0VwWTNSd2VNOE8xQzRjR29kSXZTdEZmRURvX2xGbHV2ZkFmOFNFZWVqXzd6?oc=5",
+        "title": "Rajasthan Government Takes Official Websites Offline After Suspected Ransomware Attack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T15:38:19.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "arabcanadanews.ca",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0VBX3IxOHdkZ2JiUjFRMXVMbXZRdjFnZXk5U3M5NGRmbDROc0JhSElJNXJHdEZUZVR1WmxzeHhueklQLTl6N0NaV3RNNkpIUGRac1RfdFQ2T1duWVNvRzB3S3Blc3pOR0xoSnpuUHN5VmJMVVFqT1dMdTR6cGlaaW5QWktDV2V2ZGwzV3VpZy1YY1BuRkNrZ0tVM1UtWFY0eng3X185S3BnbVp3TDFPTXlPQUUxQ3dQb2c?oc=5",
+        "title": "Power outage in Canada due to Christmas storm affects more than 70,000 subscribers",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T13:27:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New Voice of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUW4ycGIxWnUwa1NlYjlkYzNnM1lIcE5UZ3pTX2l4d1dRUUctYUJsMDlUS3FPMmlnMGpTNURYdTByME9QeWY5VmpuQ2p1R0lheDBRdlI3Z2VkR3VnR1lzQ0h1TEw1a21DamVVa3R5Y296VG9uSF9YZVFfSlo2RlpCXzBZVDRuUnR6U3ZVV0lIcUFsNTRHa3FrTlhndnhvdjhzbXdfMHlIcDRoS3BlTS1LV2lqTHFzZ1AzYzZnam5jc1NaT01TbldvRmRhamdTa0xDS2VXRU9Zd9IBzAFBVV95cUxOQi1Jb1hBTUlSYnhRMGVRS0hQQkxyWjdWcXNpYWlhRlcxOTJnYmhYejdhdXB4ZGNjSm5qZlNIZUZGZlh3QVM3d3h3YU0waHhkUVluWTZ2T0VyRTd6VTM1Mk9ZR3hiNVhSSWgzX19aY1Q4aTFFQUEtaERrOFMtNmRWM1Rtc2kzZXVGa2RTbmczemVOekVWekV1Yk9jcDVuNXdNWnVIQVBYN011SjBRaFhPNmNQSXZqdmdzNC1ZdEluV0R4b0RPSEpTVFZHV3U?oc=5",
+        "title": "Satellite images reveal damage from Ukrainian Flamingo missile strike on Perm Gunpowder Plant",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T11:05:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Media",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONXlJNERkdnlHbUhFbXFwblJ0LW5tOHJKc0VmZWJDRlQzX2pidFBEa2ZNUFRDeUNBT3NXTU1GY0RYNGViMVRYUy0tYS11cVJuUHdfUkF5d3FYazRqSVpDMDJ0d3dFZFdjSzloeUd6RllyckVRc25TUGgxUTF3cmwtaGNqZGxhb1dkYm9VeVFteUpOMTRrRGZZbHo0TDh2ZUNwTXBQRVFzb1JiM3lOYkNjTHRaLVFyRzlEYVFjQnl1OFN2THlERkQwMUlLVHUwdDd0QUl6T0Q2NnFsbnZiWE9aZDBtc2Q0bjhmN0dsRFM3OGpVU1M0b1E?oc=5",
+        "title": "Finnish president says downed object was likely a Russian cruise missile - The Tribune-Democrat",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-25T09:54:00.000Z",
         "cat": "cyber",
@@ -258,16 +302,6 @@
         "source": "Orlando Sentinel",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
         "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T22:57:44.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "cedarnews.net",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVVBM3dXNFlPNmFvMEVuUXJxTHg2UXF2YnJkSlljU28xZ3JpdUx4RTdPQ2JlMmhuQ2tCUEl2SHpvbmV4UUUxQTVrU3g1YU8wVXJaZ2tlZlVwRUdyanVlbE45eWxVU3d3ZFdJcUt2c0ZvUGZ2RHo0Skp1VVpadGZxdURTYWFCQkV1R2dnd193?oc=5",
-        "title": "Christmas Eve flight delays, RDU power outage disrupt holiday travel plans",
         "official": false,
         "forYou": ""
       },
@@ -390,38 +424,8 @@
         "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T20:58:52.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Barracuda Blog",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQWxDSDN6QlNvZmhkSmlLb3NFbEpSWlFzS0p6R3RyeE5MbVhRSTk3QkhncEpYNDJrclZzajRsdWVseWZOUlRXVTlMaW9oNEV2ck56QmVOeHZ1UHZyN3lVQ1NndEExVFZWQlNPbkdMWEFvbXB1aHJ4aV9WaU54ZFdpcVdMakNVeUVaR3JCTzhkdlZoVzFNYzF4bGhYaGx2T1JuYUo3Wg?oc=5",
-        "title": "Law enforcement agencies takedown Akira ransomware infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T17:40:44.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Omaha Reader",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWc0Q2dnVjllY19oSEk2WWpNTk5WMUlXNWtiZkZFMVdoRkU0RDZaQjNvRFlOUWU5OEtKcEhNaEJ2OGZ0bGVvT2dXZk1iRmRyVUhYbTNzM1BJMDd6bFhWZzY5c1kzbjI5dWtGSGQxV3dUQ3A4VEZrSEpuS1dUaDR0V1Jhc1VqcTR5ZEdzNlNsMXJ0czEyMGdQU1J3cWxaSGZ4N0lNRWY5MEY1NnEw?oc=5",
-        "title": "Ransomware group takes credit for cyberattack on Omaha city, county systems",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T17:25:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "CBC",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWpHR1gyRmswbXBvWnJBTTVPSmNyTy14Q0Ewbkdvb0JqZGVReFhrOHpLUUM3WHVlRVRiRU1GRm90d0ZlYTRJa0Q3em9MaVlpemRmMDVjM1hFOTIwYl9RR2ItQTJxRnZ6SU43d3NNUk1hOXdsUFFHS05qS0lGNEQyZmp1U1RWZmJMaXV3OGp0cUZDQQ?oc=5",
-        "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-25T11:13:05.292Z"
+    "updatedAt": "2026-12-25T18:00:51.320Z"
   }
 }
