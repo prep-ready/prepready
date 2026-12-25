@@ -18,6 +18,16 @@
         }
       },
       {
+        "at": "2026-12-24T20:15:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxIdUhEdl8wd2I1OGlVM3ZicjBoM0JyZXBDZW1QN09US0N3QmhYQUVRWkVOUWlnaXZ3QmN6WFJ0Q3A2YmdUT0VQaUtOZC0teDh0WG1LSUpVQjlRWU96QlVRUkdzcVJkTFdWVHJOMWhlVVNvZWV6Z2ZBSnhadTdWVjFGdk40VDcxQUpzbThyc19ONkdZVmZiZHpiOENNUzVWWWZKcmRXdnUtcVJxNUg3azdyVjJ3cUNxekppS3YxdFE5RkNmMEpaSm9zX3JpZ0s5OEplUVZaRQ?oc=5",
+        "title": "Wybuch gazu w Wigilię. Eksplozja zniszczyła mieszkanie",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-24T19:27:00.000Z",
         "cat": "safety",
         "sev": 3,
@@ -204,27 +214,43 @@
         "title": "Wojsko zintegruje nowe radary z systemem IBCS. Dostawy od 2030 roku",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T06:51:55.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "CyberDefence24",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGEzdjNaZDM2MnFuLTh0V1ZZZ2RDZC16VTJ4XzZnTC0xUVJGRWhPcHhJUlUxOVhrdFNjbVpGdDlKX3NGVEFWdVpPcVFOLVBhcWVLOUItRGNrcC1Uak1vMzNkVHpMcmJsLTd6VFNMSXNobUpCc0xBV0Vock9oOFdrMUVfZWxFRUlVOHFRSUNFZTlVNGhYckc2SzB0VjJGMEV2bXZqb1RDckVyVnRORHFmNGpLRFZJdVZIc19Pd0FJOHVFUk42Tk9vNHNtcmxfa2Vwc0R5R3VXeW00UWNpLVQtaC1jN3c?oc=5",
-        "title": "RSO czy ALARM.SOIA? A może mObywatel, Alert RCB lub Cell Broadcast? Kilka systemów ostrzegania w jednym telefonie",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-25T03:27:33.016Z"
+    "updatedAt": "2026-12-25T11:11:13.472Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-25T09:54:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "French Breaches",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSV9FNEpqSWRtNWxLSUl4cC1qZS1aa1pLS2FPSE1ETC1rWndvcEx4R1o3UmZZMEh3SHJPS3EybzZkOURDOEo0VGRlQnVoZ1ozSnZZZHBfSi16bnZtNWNlZ1JhLW94VlRnMTVVeElVNThkU1RIbmgydnV1N1VJaU9WX0k3emNkOG8?oc=5",
+        "title": "Nice Airport: data leak after Isoskèle hack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T08:01:25.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb01reGpWR0YyRnFwYktWWTZKLXpIaXJEemNUNXNGWnlkeTE2RDNzeFBnb0VrR0Q5SGhjZi1vN0lFcDlyTndya3E4QlhrVjBNVHZ2MTNsWVBNMlFXS0dEUGxqN1ZER05oSVVYYldLZEFqdENVQ1daOTRYRGxUUzBpMkREbHZka0JGQXBNYWxBRERFeFVuUGNQWGxFYk1ONzVNVzRMeGYzbUYyVk50SE94cU5FUWxUUkpD?oc=5",
+        "title": "Missile War Monitor: Russian strike blacks out Kramatorsk on first day of Christmas truce",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-25T03:12:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "bdnews24.com",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sSkZsSUdCQzV0T2RFT2VWaGVUZ2R2QmVOYnVtLVBpNXA5NVk2VjBZcFZkeUpFcEhUelpyT0tzd2hfLVpRZEZQdHJxczdmc2NiM3JHcGphdkdoQQ?oc=5",
+        "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-25T02:23:04.000Z",
         "cat": "cyber",
@@ -272,6 +298,26 @@
         "source": "SILive.com",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU9WWE1GR1ZyZDBrVTEzdFVjbmFvSmFHN1dYUGVnc0szNWhzQUdCNno5TXFLY0Itc0VLa1VqZklMaG1ZaXZtbkNITXJURDNYazVBc2d5ZkdJcmZBV3JjY3NZTFRmZWMzTGY2bjc3bVlxMjBMdmRoUzRnNjFFZ0E1am5JUm9tRGZ0UGZsWmJqbU1iN2ZteHpFUllFckFGZ3g3YkFtY0tvUHdZc0h1UnlRVmd0Y1pFcVJmUVpoaUYzSQ?oc=5",
         "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T12:17:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDlHRmd2UzVIcC02dS1GZ0JVMGZGME8zVlpBNF84TXZaWGpmU1RMdXBuVlFjRzFJS1NyandyTE1UQ2NmdmNYTUFCbDN4OTlKUlJfaWtVa3hTQTJ1TzM2R1NLb0c3UEVjbTl2YkwxUUJCYnp6cjNzZG1jem9hajhNQzRkWTd1dmwtdVZlaXFPTm1tclVhWmNPWWxNaUZOcVnSAaQBQVVfeXFMUG1CZktpZXBQRGNON3hBQXR4N2hnTkV3c2o2MC1UdnlSNVpIaHNtMWRtYVhPc1dadnNNdXpUWjRFaGJMS1BKb3puUUQyOC00akRwR2YzM1AxLXUyNTZwYm9NTHVfeEh3Y2JLenNab1BCcHNnRWVlWFF4OEtISUZ6bURjNTl6c0F0N2dJeEExbm1PemJLU1VUcmpJcHZJd21CMExBVW0?oc=5",
+        "title": "US missile seen hitting building near Iranian girls' school, experts say - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-24T10:49:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
+        "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
         "official": false,
         "forYou": ""
       },
@@ -374,58 +420,8 @@
         "title": "Russian drone strike hit Canadian diplomatic housing in Kyiv, Anand confirms",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T17:09:14.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "GMA Network",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTE0enR0aTdqbHJXNDlsNU9oX2w1bGhrZC1xYkc5T3J3c0lqZEYyRGptLVJRSF9Bb1h3ZmlRMlZ6U1VES3VzSGtPYndqRks1SWNUaV92bERuSnA0N1NVeEt2RHlsZTJLelZLQnR0bGRoNUhPUHo5TFc5NktvRGYtLS1CM2o0VGpaMmxvVWYzNGZMVWI4dE5KQmRTbnB0VGlzSkJHb0V4c9IBrAFBVV95cUxOa1ZRMDV2dFlORWNkVHY3MTVNVGtDZzRrVVdMV21SbExaa0ZHT0VPYndrQWlRdFpmWE51ekpGbUV0dUk3aEdVUjNnaXlQU1V3UldsX0g5dzQxMXlxM1VocGhfR1dBcjI2WU1QOGxERXRmVVFXTVVtbkx2WndJbUVGZ2R6aTBrblNNSEw3YzRucy1oZHVWdVBKOGxQZmh2dDd4ZTZfWnJEdjZSTXpW?oc=5",
-        "title": "Will cyberattacks make cash king once again?",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T16:12:32.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
-        "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T10:40:15.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Legit.ng",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2NVbWFMTHRGSmZEUnRZR2tJdmthOVBrN2oxeU9yNnAyQ05COG53cVZyajJSUENiME84LThiZFZGMU45Wi1ucjR4dkJwb2h2bV9WU2lmWS1FT0RlZzRqRW5zTHhNU2hzcTNJSkpCb2ZSMGJNeWRHaFk1aThXb21qYTYwOG1rcVNfZFkyZmdyYThvMG5hOEN3YldDSVZmWURJZ2xRWl8tRnBqZ29wYk40RUNkODA1bmRHZ2t1bmhUS080dVcwb0c0dkVtOGN6Tjgw?oc=5",
-        "title": "New video: FG educates Nigerians on causes of power supply disruptions",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T08:59:15.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "SOCRadar",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
-        "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T06:10:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "АНТИКОР",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWRkR25sYkluWFdtYUFLa2d0NTJvLXdEMnVnMWJXdWhxNmMtZ0o3NU1hQkdRQTRiWTFqRDNlUTFDeDAzRnppSVJKdnNRdGE2bmFYVEpGNkRBR00yRnNNYjI3alVMT3ZBZklwYjBWanp0ZUtFSDJTSExlSVNEU3RVOXNVYVRIa2hnblNvbEF4WW9WX2JDYlVHTnhxWmc0RXhGSTd5a2hSWFZwMFlaXzhFamd3akV0SDlFTlA3QkVneTBTUGJy?oc=5",
-        "title": "Up to 65 missiles in two waves: monitoring channels warn of the threat of a new Russian strike",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-25T03:29:22.005Z"
+    "updatedAt": "2026-12-25T11:13:05.292Z"
   }
 }
