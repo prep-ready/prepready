@@ -4,6 +4,36 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-26T07:24:16.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDVxYzhEQ25kVkNEelg2NnB2V2tJRXpDOGk0VlRaYmQ1TnpEQWdFcFBxbDl5Zy1FVW10ZHVYNjJNZkdOU2hTczd1WnFGTzFvenJLZ3BjSF92MWdFNkYwWGU3c0w5NDgxU2JZMk1lQmp1OWxBcThwZU5PS2VRZVl5Zkk5NS1YZFdzdFQ3TTRfVWxxNkZsWFgwMEFCNGRPWTFYcmpQV3hvZGhZdU01N29kaHZTYTJBVlBFOF9LWEdwdUtCdw?oc=5",
+        "title": "Akcja ratunkowa Polaka w Alpach. \"Nie przetrwałby kolejnej nocy na tej wysokości\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T06:13:42.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOU1zSlRXdkRMVVExdkJqYVpqajdvSDJtMmpyR21BRTFJdFYxeW5PeHJhYUlBeDY1UDNTS0hHcjg4MVJtOVFkWlM1SUxFZE9vcFZGUWNkQ1RpNnNnejVYODdpQ2I3Z0NWUjlrQm1xaGdhNWJxd0E3UDFRQm9vWm5vX2JHcXg4SUlNRV9kcXNNM0EzQk40bmNoUWxaZW1kMGJOaXppS1JPYXc?oc=5",
+        "title": "Straż pożarna ewakuowała ludzi z wyciągu krzesełkowego w Białce Tatrzańskiej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T06:00:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Onet",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTTBCdlVOWTZxc1Jtc0hxYVFwNGVrcEpCaUV4OFRadU1MdzlCMldtZ05reTRldW10U2RvMC1JY2ZmbnBoRW92VGh2cGF6MlFUS2tMLWdpVE1nSUdBckxEdm1Pc2FBdDFjcDc2U0ZzVHlKUmZPUnZWY2lKa0hIZWRUZk5mbUZuaV9OQV9VXzB3N1VmRGh5N19ISVNoTjFCNGJhakllWWV5ODFoTFBUMHVkaXVHbUp6b2p4bllqWUpKaWZldzZsOW1xUUExdEgwMkpiZG9MWjJ4TFRyZ1NOVXY5NDFZaEROc0ZKcms0?oc=5",
+        "title": "Główny Inspektor Sanitarny: od czterech lat obserwujemy wzrost zagrożeń biologicznych -",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-25T22:54:57.000Z",
         "cat": "security",
         "sev": 2,
@@ -15,6 +45,20 @@
         "guide": {
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-25T21:38:24.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Portal Samorządowy",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWtUcUdncFdybTZKQXh5Q29PTVVWX0VsMnB0OWIzWmNPVlBQcEpNYS1xYzJlU2xQblpyTUJ3REluTHFpMDJsVnJCMS1OVm1ZcGpOcEZpcUtVbmhvY0NUd0RkNXhTUlV0TE1yd3UxNUNSTFNMSHJFSEVVZkkwZElLYk05MkEwXzMxUnR0SzBveDZEbmp4aXVGS1NXN1ZqZ1l6a1VPeGNuNTBIdS1iVkZQVlIwWjMxYXhFLTJ6eFZ6Zzc?oc=5",
+        "title": "24 osoby utknęły na wyciągu, ewakuacja zakończona po godz. 22",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
         }
       },
       {
@@ -40,16 +84,6 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-25T20:54:35.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGJJUDlTWU9Ub3VvSENVX2pxZU9tb2ZsLUFlWUZFMWtPQkY3WDNrNVJ5ZkRzaVR3SmktUDlxenoyRHRUNzI4WFo0YWFpdlFrRGRYWUpvSVVDRGpXOGZrcV8ydHZWSkhmVmluUVdDdlFMTUJiTkhoaHlBc0tCTUxVRUQybThaYTk4SGxrWlprd2lzcmRQZ2JPMmEzWm50UQ?oc=5",
-        "title": "Awaria wyciągu w Białce Tatrzańskiej. Finał nocnej akcji ratunkowej",
-        "official": false,
-        "forYou": ""
       },
       {
         "at": "2026-12-25T19:57:13.000Z",
@@ -94,6 +128,16 @@
         "title": "Strzelanina w Świnoujściu. Policja przekazała nowe informacje",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-25T12:10:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-25T12:10:00.000Z",
@@ -182,53 +226,73 @@
         "title": "Oficer CIA ostrzega: Rosja nasili sabotaż, Polska jest na linii frontu",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-23T20:34:41.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNk5LZlRDSVFta0dQYm9FdTBTVlFSWEE5RF9ZVk9YZDduZVlfOWphUUhvdldYYjBJMnBLWi1YVmlvWl9XZDlqbVhZUDNEM2drcDlLczZ4MzUwMEo0d0dOaHFNSXBTbnRZS3A4b1lmVUlNMHpmMmdNbmZGXzFocjZwamtnWkJVazh4Q3o1X1BtaEZMcEd5bnEyNUV3YmZRTEhWVjZmSmdmTldlU196MndwWGlnSlZvaHp3VnNuV1ExRQ?oc=5",
-        "title": "Wojsko boi się strzelać? \"To nie gra\". Generał ostro reaguje i obnaża słabość armii",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T19:10:00.000Z",
-        "cat": "weather",
-        "sev": 3,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 2: Intensywne opady śniegu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-23T18:04:04.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkpwYUxJRTBEb21EZ2pSZ1NycmVMdWpxVGFfZ2NsZWp4TWhIS3NPckF3aGVheWtaNXA4RzMtMk41Wk81LWFBX3d0OTRuN1NvbVFlRk5TejRLVGdkU0MwRDd2Z3NSYWxJdVd1aW05bnlTU0Y3T2xLNzNKcHZyN2VTWGtfbEFyYkh0Y3hVV3VTSXc2Y2hLN0dFdVBQMi1UUlFLTXZqTnNqYllaUQ?oc=5",
-        "title": "Tragedia w Krzczonowie. 22-latek z zarzutami. Prokuratura ujawnia, co zeznał",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-23T17:48:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Rynek Zdrowia",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWTJEWnkyazdSa2tUQk4tVXJUYWNVYjhNUlNKYlk4RWZWdEFtYTExa2Z0NlJfSW15VUpuRDJ2Nl9wZHl1SUtsbV80d2tidXBQQUstWkozRzVBR1FFNmdQTWtWUXU4ZTlBbF95aW5wUWFiTkgybE1MZU5mbkFiejZ6ZHlveG1NV3lhZGQtMXd6TVlRbUkxN0pLT04xUnB3MVZLTFpSbVJsQnZ4LTdtZnJOOGRrZE1ZLU9GUndDSXBYdFd1TTBGX1E?oc=5",
-        "title": "Masz te śledzie w domu? Natychmiast wyrzuć: GIS ostrzega przed świętami",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T03:27:47.637Z"
+    "updatedAt": "2026-12-26T10:41:27.722Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-26T10:27:46.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Il Sole 24 ORE",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3NKTlg0bmhMeUN6TW14MExBU3FyRXdrSlg0MjZVSFNQQkZyaXdXMEhEU3ZmbWluaXhueUhLaVhVWURMNEVUS1NXVnlEYWpoc1UwVHNWNEJBQU9vdWdGdzI5ZkJuRmlrS0xXLVBxczYzVEk1SXlzZWNkOTB1bW8zN21uZEdPUHZUaWg3bEpGT21XLWtWVVhKM2xzNmVPWi1MM1U3Y084UzNhYUEwZjR3WXYtNm1hRVhMMHFfbXR2b3E3SktSQ3lCTmdUcm5SMk9x?oc=5",
+        "title": "Latest news on the war in Ukraine. Explosions in Kyiv following the end of the ceasefire: half the capital is without water",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T09:35:19.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T08:58:07.000Z",
+        "cat": "disaster",
+        "sev": 3,
+        "source": "GDACS",
+        "url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ",
+        "title": "Earthquake in China (Orange alert)",
+        "official": true,
+        "forYou": "If you have family in the area, check in. Review your own evacuation plan."
+      },
+      {
+        "at": "2026-12-26T08:04:49.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Kyiv Post",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91M2dVWnNGUzFrWFQxZ2E3a0ZNTFpBOE5tQVJlV3RwUW1BaElxQTM3eGZNM3ZjanFxZk11QXk1RUs1QmphRGpjMDBBcw?oc=5",
+        "title": "Russia Fired Missiles Via Belarus in Pre-Christmas Truce Strike, Advisor Says",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T07:18:28.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Caribbean National Weekly",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRV93aXBVSGhHUlZ4NFJaYkpFbFRERXRDSmhxOUpCZlA2MjJubkowTkJmTDJxQURXYXZUWjN5T2RzQk9MUXpfekU0SW00cGhjcnBjSWRTSEhzVExXYWtqWWtfd1FPalNZWnVubjF1dEUtY1BVUmRDYzROWE03UmcydHBMNGx5YllvV0N0RnJNYm9LM2p3OHZ5WmxFeDljX0lrVTFtNEtuVjFMcm5BZEtmODgxc2VqT2ZsZFFUVlNGU1lYS3U5VEZqYnd5dTlpUXh1b2MxNU9jS255NTQ?oc=5",
+        "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T06:27:51.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "WIC News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUFFVGhRNEhyQVlyY3NCZjU0VDRHTkZ2aHdSYmNZX3hkQWVMbk5XaHJnMnBvSHNoVElveVQ0TVdJcURjUl8xY3pHSGROVWFsTjZGTTNSZGdSQUJDWmtPUFozOThpa1hlTG15VkhGQ2tMTW0tMTRmVkw2RG5najF6cTYxR3Jza3B4M19yWGtVbFNfXzRONkhMUGUwWDBGVUN2UDZDalFyb3c?oc=5",
+        "title": "Fire at Guyana’s Anna Regina power station leaves thousands without electricity",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-26T03:14:40.000Z",
         "cat": "energy",
@@ -236,16 +300,6 @@
         "source": "BusinessToday Malaysia",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHl6dENtNDR1VHZvMlJrOWdDNlBOcTRLZGZROU44NTlSdHNib1hpblBJZVNRT1Etb29Bc1U1TDFheUZJRlhBWm9ObnVwOTVXa1VlbThwMTZ5QVg4ajVGdTRqQnlHT2FHbUlWRVZsbU16eUlGSGhrS2NVZjI1cmtBV3R3SGpwUzkxRFItTUZhcjV3V2duQktrTkdwSmhTU2VyY1FnWExvdzQtY0FST1BrLTRn?oc=5",
         "title": "US Navy Warship Spotted Off Cuba As Fears Of Military Strike Mounts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T01:30:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3k4ODFxZUZGMzNuTHZZOG5KdDZaNmNxVmxBNnA4NDczQXphZGJ2dFJsUkZ1dXk2WnJDbl9KTkJiN0I3ODdIOXZHRGctQnZjVmhGNVdDd2ZpQlpVSXZkaWZQNlcweklTSGtHY0IzdTkwNWUwaU9RM1VoU293RnI0R2ZmckhnUGVCczROODFJektXeEZxejN0elA3cjBDcS15MjBEMkxnWHI5akh4alo3b1Bn0gG3AUFVX3lxTE5SbTNrODZaaXh5c2kwTUQwWXpkY0pNVF9GME9jZ3ByYmdOT0JHYjRNWHNZeHZlX0dERnJSdHdGbkFHbEpNTGJfVy03VU9XUjFiVGUzMkZpSGJ1Y0pTNzdWNTluUlhFUFdaY3JsOGRpV2ozX1RNaDNtcDU0TXp3cGVDdmJPTDYybG9qOHZvTGI2NXZBSXBZOG96bHZkcGg0MFpldzhsTFBWYXhacmhGVm1MNncwQjFrYw?oc=5",
-        "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
         "official": false,
         "forYou": ""
       },
@@ -340,16 +394,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-25T02:23:04.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Orlando Sentinel",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
-        "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-24T19:16:31.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -388,48 +432,8 @@
         "title": "US missile seen hitting building near Iranian girls' school, experts say - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T10:49:16.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
-        "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T10:00:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGFJOHNveDNQc2ZjZ256Ml95Xzd0cUg3WV9vSjlrOXJ4QzNfVWF4eWxXSHFCVnp0dkxQeEJmdEFpOWlhMXZvMGpSTFQ1SnlrY2NyMVp3WXREUVQ1bGhZVzNDSnJaOF9oY0RIbkI2ZlZvWUd3SVpULTFEWTdNbjJJR2ViTkI0WFZ0djRQWWFNSVM5QzNKbVFzRld4b0NudUQ3dlZKajdfRjVEdw?oc=5",
-        "title": "Power Outage Warnings: How Long Every State Says Americans Should Prepare",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T07:47:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Metro.co.uk",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2FublBQR1NDZ3Rzc2x6Mmp2TGtaaUl6N2FXVVNUVXVvNVVYQy0wbG9JdXl2ZFZ0ZkVaWXZxRjdQR2VDaHlTMzJuTmoyWldFSGpMWURSR2FUNGlZOXd4NnlocGI2bHVEdUdVVTBxTUE3ejVJZFFlNWN4MFBmSnktaklyV2Y1WkpkaTZ3QjUtTmRTQm1pUTFvako5c0JwZzNNMzZoamJmUDBUNXhTUmUxV2JodFPSAboBQVVfeXFMTnYxRjFPWUpTREhMbFF4dWNlWHJ3MmhrMWNjLU1jaUpjUnNjdUVuWDFrUHRNdkl0R2FVTGV2UXJ2YXkybnhEbl8tcFo4MWt6dEw2TXlUZjhDcjdCMi15UkdxNS1LLU9WSGJuZ3JieEtqc0tWc3VzU2xXeVFXbU9TYzVubV9IbGFOd0JCVFVHVi1VWFZ3VjBtZWZaSmZmRWVNbVBtakJZTGxTdjJyNTllYV93d1lFSUFoRTZ3?oc=5",
-        "title": "Dashcam captures terrifying moment before impact of missile that struck packed bridge",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T07:18:45.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "varindia",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUNPM3d1ZFJzWmdCWTdKNm1UdjF2N1FOTzhiSTRGcHJVNmp6T2lrNWRpWmdoZVBlU21yQkpKakdJVUI0V19IUkJNcnVqdzhWekthVnVONHoySG5hWHIwMnFCc2ltUDEwWmxSNkNLWDJ6NTY4VHJjb1Q5RlNPdVN2Z1JvSGdzRnpHX3U1UzcyMGJOeWt5R0pPajhoaTJ0NVVJaGc?oc=5",
-        "title": "Cyberattack on UK Nuclear Agency Exposes Critical Infrastructure Risks",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T03:29:49.639Z"
+    "updatedAt": "2026-12-26T10:42:51.285Z"
   }
 }
