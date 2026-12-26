@@ -4,6 +4,62 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-26T20:21:08.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXpBYTNGM3B4TFFUN2pIbUNGRFREbVNPOU9MdFBnbzVJeVgwWTQ4N0lCd0pIRGFwWUNJYlpvdnllNXE0YkhQSlBWaTJKLXN1WFlMMzJSbTh1VHZmcVp0aU14UU9yUEtHT3FqaC1ENnJwNnNob1F2MmdDaExacG1FYUNSX05rVGZaMGw1OGlxQW4xRGpuMmluNFFzbm1VRGktcE9J?oc=5",
+        "title": "Odnaleziono drona, który wleciał do Polski. Szef MON ujawnia szczegóły",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T20:11:55.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUxuVHRWa194eU5iQ0k2QURkNl9Ua2F5ZWhJOWNPUGJsQVF4SDhndThaOV8zQzdYeTJiQUZCWmJGSEtLNHI2NWJmZUtNandwTERlMTVmNDVkYnBMOUF2RkMzc25oWVZNUUY1QlNFTDdoeWdNUDN4TjVHVHRwZGl0blB3cEZ6d2hzWmxfSmRvUUpjMWdTXzNCUFVXcGlEVFRlcmtNX0F0bHMxczdISjNN?oc=5",
+        "title": "Kolejny alert RCB na wschodzie Polski. Podniesiono gotowość obrony powietrznej",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-26T20:09:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFAzWm1mVEo1RTZucE5WOFRpd04wWGloRk5ibUpESFJMaEhOM0xELWNqQ2x4MVc5N1hUTWtJWElwczRSRUpLcjJIYzhDd29hNTRqYnZxYTRtNklpc29ENGdrbkktdV8yVDhyRzZaMHNwRW05NjNBU01KMzlyeGZvRVhvaEdUVEV6Q3o2S1dKYTdGUFd0NE85RQ?oc=5",
+        "title": "Znaleźli drona pod Hrubieszowem. Są nowe informacje",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T20:06:03.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0syS1R4bS1YdDZGSmxHeG81VG1DSERGNDlMQUhXU2ZWTFBEbDdwWk1CNzRqeVpjbzJnY0h0UUhIV3Y5WGQ3VVhQYkpYZHMxeUtwY1JzWjdPRHZGazc4NUlYV21GTm5UM0FFSGk1cHdYaWIyRkItRTFmdzVqUW11eGNLM09sZ2dSSElrVm5pSFRhRFB3VThmYnNYMllpeUl1MHFuZl9R?oc=5",
+        "title": "Rosyjski dron naruszył przestrzeń powietrzną Polski. Wojsko potwierdza",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-26T15:05:00.000Z",
         "cat": "health",
         "sev": 1,
@@ -136,20 +192,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-25T21:02:34.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVNjbVpPMWM2Z0dxMi1ORjlKZVVJOHJpb2RJZngwZ2lBUlllZ1pMWjBxMnpQTU9DMWpNQnhaQUNaMmJmemYxSmY2YTB0QkNLbVgtYUp4RnBhc0xzMXMyS1ZieXd2UnpGcXZyRzI1M09qNXYtcFpWa1p0RjI0TUw0ZFdfaWkxZHNQTmdHVFl2aHVhLVlqTElzcWY0LVdXVjEwVE5FdUV3?oc=5",
-        "title": "Kolejny incydent w Finlandii. Naruszona miała zostać przestrzeń powietrzna",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
         "at": "2026-12-25T19:57:13.000Z",
         "cat": "security",
         "sev": 2,
@@ -192,54 +234,60 @@
         "title": "Strzelanina w Świnoujściu. Policja przekazała nowe informacje",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-25T12:10:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-24T20:47:58.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2xKZWR6clVCMU0wRURjSXgwYlBmRnczVFlVZ2hfZ1N0N1RHNXJuRkRLeF9NOHY0MEhmYVJrclNSXzJnYzhrVFRpNWg0emJXekJxVmc3Z2k2TVBHNm9sSTJFbnI1WmJMQTQwODRybTBpUE15TEdfZnYxQU5KR1V2Y0ZRR2JOTXJTa0VoRzBIT1dCOFpjcC1yN0dKN0NaNXd0ZEJwU1AwQzRIWEE?oc=5",
-        "title": "Wigilijna ewakuacja szczecińskiego bloku z powodu wybuchu gazu. Są ranni",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-24T20:15:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNGxIdUhEdl8wd2I1OGlVM3ZicjBoM0JyZXBDZW1QN09US0N3QmhYQUVRWkVOUWlnaXZ3QmN6WFJ0Q3A2YmdUT0VQaUtOZC0teDh0WG1LSUpVQjlRWU96QlVRUkdzcVJkTFdWVHJOMWhlVVNvZWV6Z2ZBSnhadTdWVjFGdk40VDcxQUpzbThyc19ONkdZVmZiZHpiOENNUzVWWWZKcmRXdnUtcVJxNUg3azdyVjJ3cUNxekppS3YxdFE5RkNmMEpaSm9zX3JpZ0s5OEplUVZaRQ?oc=5",
-        "title": "Wybuch gazu w Wigilię. Eksplozja zniszczyła mieszkanie",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T16:42:43.997Z"
+    "updatedAt": "2026-12-26T20:32:23.332Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-26T16:09:37.000Z",
+        "at": "2026-12-26T18:50:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5",
+        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T18:41:26.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Havana Times",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWi1VQkh1U19DQUxqeGRrRkVzS24wWWpHOV92LUVoNVd1WVNCLVpMNGU0QWwteVNzLWZwLVNPc0pnNUEwWGh0R1A3WVRoR1VfZWFZeDNjcU5PSWFEamw3bkZXeU9KRm1uM1QxOU5zWXhfUGg3TTVtb3FFUzlmRFVHRWhROXdRSDM2SUF0UngyX2dRaGlsdTU2SlNZNnVUdVE?oc=5",
+        "title": "Six Year-End Things Cubans Won’t Have in 2026",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T17:35:47.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T17:31:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EU Perspectives",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
+        "title": "Finland air force halts first Russian attack in 82 years",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T16:55:09.000Z",
         "cat": "cyber",
         "sev": 2,
-        "source": "The Next Web",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WTmg0aG5ydksxdkhXQ2FQZUltZmxwd2NwcWZjM2RYNTUwTkVOU1RLLVFzTVgxWXdnN2dySWxpSUd5U0cyWUdrWEs5WDJfTldnbUhZRHpKblVZemZBcXdxdHVBekNEeVMwdWVqdE1VbmVTVXBmWE11TTRYV3FUUQ?oc=5",
-        "title": "Orlando Health cyberattack sent its hospitals back to paper records",
+        "source": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVRtOTBOdF9lY19HdmVSMW5LM3YydEc1SGNKaXNKTnBLQTR6Nkh2NV9yaTZNVlhwUFZ2eFpPZThWckZIcFJwbDdacnY3UWJTN0IySW94ejJWTFRIeW9PZnp3NjRtbi1SQTVKR1hiWUNMWXRTRTBzZUFKZjBjYVFNb3k3MHRkcjV0bVRERDhKekdNb0QzZUdmTi1ia3QxR1FhZFI1dHFZMlpYMjlTSFZmZFZDZzFRNUJGUER3LQ?oc=5",
+        "title": "Orlando Health confirms ARTEX cyberattack as AI-driven threats disrupt hospital systems and digital services",
         "official": false,
         "forYou": ""
       },
@@ -250,26 +298,6 @@
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWW1QS0pPUVltUE9WUzRzZTNITWVNSlNoMTBic1VuLXNpNkN0M3JqZzVhSlk2SGNrOXljRWV1QTcwN0RFOTVvWVdMXzJrazMybGV2dWVnd01tekhrdnVwVmtselhBQU9udGNBcUNaZG96Mi1XV3QxZDRvaFRNNDY2Qk04cEh2dmNQNU9uSmhINDA5NVVJZEQwZll5REpxcjhydEUyM1RkMWx5TWZCeElsaW9nQzlhVVN4SWs1Umgxb3Y5c1ZnZDR5M2p5MU8wSlVmalBNdmU5ZWtCd0dGTnhKRWg3Z0VKR3dYdF9DRHBDNnVuNUMzRURQY1FJSG5VOWhKRk9mTjRpOHFCQTc1YnFNejBIc01uMlRzTUJNUldMSTBaaUM3YXd0VVo1eDQtNG1GYVBOM0M0NTBUQdIBvwJBVV95cUxPamdNa0ktcTViRVViM2ZqczJrVUR5S2VoeEpLRUpweTdjN0xfQWxwSVNyeC1XaW85Q3hrQU9WNk1xZ0QzMzBRN2VwT0ZPUHBtYWtNRjFGR3o3M1dzdWYzVkNhZTJhb2EzT1cyeHdYdVFIWFRwQW9VVVZKa1R0RmlZanpseUl6Y08yaFY2NXh0MC1IRktYSnBYS3d2YnNvMUFoaW5ER3lJc2FnZXU3TXEtN2NfRldxMnFmaFlibUd2X1E5UzF1bjhvT2FLSFJuanJKWTBNS2g2UDRXTzFIU3pOaVF5anFxVWZlN1JReFhURXYxREVBSV9TVjljSDRhZWFTdXZrRk1uTUpWN2tNVDh1NUxPdDdlMnBWeGRVbllmc0Q0c2x4NThEQ2ZCa0pSX1hpNVFhbG54d2FmRnlpRF80?oc=5",
         "title": "25-second match: Italian football team ordered to travel over 400 kms round trip just to play final secon",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T14:44:42.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T14:30:47.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EU Perspectives",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
-        "title": "Finland air force halts first Russian attack in 82 years",
         "official": false,
         "forYou": ""
       },
@@ -374,16 +402,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-25T13:27:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUW4ycGIxWnUwa1NlYjlkYzNnM1lIcE5UZ3pTX2l4d1dRUUctYUJsMDlUS3FPMmlnMGpTNURYdTByME9QeWY5VmpuQ2p1R0lheDBRdlI3Z2VkR3VnR1lzQ0h1TEw1a21DamVVa3R5Y296VG9uSF9YZVFfSlo2RlpCXzBZVDRuUnR6U3ZVV0lIcUFsNTRHa3FrTlhndnhvdjhzbXdfMHlIcDRoS3BlTS1LV2lqTHFzZ1AzYzZnam5jc1NaT01TbldvRmRhamdTa0xDS2VXRU9Zd9IBzAFBVV95cUxOQi1Jb1hBTUlSYnhRMGVRS0hQQkxyWjdWcXNpYWlhRlcxOTJnYmhYejdhdXB4ZGNjSm5qZlNIZUZGZlh3QVM3d3h3YU0waHhkUVluWTZ2T0VyRTd6VTM1Mk9ZR3hiNVhSSWgzX19aY1Q4aTFFQUEtaERrOFMtNmRWM1Rtc2kzZXVGa2RTbmczemVOekVWekV1Yk9jcDVuNXdNWnVIQVBYN011SjBRaFhPNmNQSXZqdmdzNC1ZdEluV0R4b0RPSEpTVFZHV3U?oc=5",
-        "title": "Satellite images reveal damage from Ukrainian Flamingo missile strike on Perm Gunpowder Plant",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-25T09:54:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -422,18 +440,8 @@
         "title": "Do you get money for a power outage in Michigan? $44 a day, but only after 16 to 96 hours",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T16:50:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "SILive.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYU9WWE1GR1ZyZDBrVTEzdFVjbmFvSmFHN1dYUGVnc0szNWhzQUdCNno5TXFLY0Itc0VLa1VqZklMaG1ZaXZtbkNITXJURDNYazVBc2d5ZkdJcmZBV3JjY3NZTFRmZWMzTGY2bjc3bVlxMjBMdmRoUzRnNjFFZ0E1am5JUm9tRGZ0UGZsWmJqbU1iN2ZteHpFUllFckFGZ3g3YkFtY0tvUHdZc0h1UnlRVmd0Y1pFcVJmUVpoaUYzSQ?oc=5",
-        "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T16:44:50.803Z"
+    "updatedAt": "2026-12-26T20:34:38.085Z"
   }
 }
