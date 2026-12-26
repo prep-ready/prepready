@@ -4,6 +4,70 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-26T15:05:00.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMzNJRTVjU1VqNm1SS2dqUEhOTXdTMmlRVFZRNWRvQW51RVpPSjZGdElDenQ2eDJEMzdXaWV1RGFaZk5keW8xc1JNaHRESmdhUENfX09zc3B4RUZaQzVzeTlKT01oWGx0dG45XzgtM2NNQnFTcmc5djBNRHpVVmVPQzdSdU03dWFfSGJpRE1OM3l0eGNranBiWDJFTnlCWlNkb1NJY052ZFhRcjI1czBQSjlnb1ZTSmsxX1E?oc=5",
+        "title": "Epidemia zbiera śmiertelne żniwo. Wirus rozprzestrzenia się coraz szybciej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T13:24:11.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjhFVlhLQVJyamlITzVVRDNybXBGRUg3SnIyTGk0R0tNTlpSYXZOT19rNVk0UlU1b2k5dzBmSnRZNXVockt5ekhGWFJZVi12Z21GSGpCMW9ibmVjd0lPUXJKUzhsZFlWbXpZZ1ZxZ2VzVHZaUjFQa2hESkQ2YmNJODBzbDVKMV9YclNiRzcxMkZzYkZHVXJ1enJsYW0zeGR4dVNsYnZQeXJBQXZ1VnJOa0pFdEtXQVpqZmV2VQ?oc=5",
+        "title": "Polskie myśliwce przechwyciły rosyjski samolot nad Bałtykiem. Komunikat szefa MON",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T13:08:09.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polska Zbrojna",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iclB1VWxvSkFweVpvRkJ6dXJMaGI4akJGSm1nWEh0M1RXcm03NldTRUs0WkJvODBtLWNBVE1jaDZVeVNPeTVSU2Zta0VRV3VJbG0zX2o3WVVLNHJUc2NrUEFGS2c0NUtIZ0k2blhZTEM1eEtZZVdxc3N3?oc=5",
+        "title": "Polska Zbrojna",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T13:07:55.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUhwMWJPUUVWeVRETjMwcTBPQUNfN01UQkVkNlUzeW5yMjlGOU9oQUE2TUVUVmFEb0JHT1lMV01rQjZ4UXAzM2IyUEN1M25ZVDlfNU1JaGd5SnpjR3pabEVpNXYyZEs1dThCNmFwTXJlNURfSVowT08wOVBXTDhrV3B6eGFfRDRzNWVnUlRvZEJQd045dU9oOXNteUZibTEwc1dCN2xhUG96OE1Rb0xFSFVNek90eC1rNURyMFlBTHRPbzU0RkMwalBMMnZqRUNDWTEtVmtB?oc=5",
+        "title": "\"Rosjanie po raz kolejny prowokują\". Samolot przechwycony",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T12:28:01.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVQzMzU3UmN5am5IRm9HSHVfUktFb3BOMFAwdmgwWFVydlN3RFFsazFYMlEtX0o3M2VaVndRd3pTa29UeV9kWXpUMWlyYlV2NVVfdExnck1VemhoN3ZtRzUzbExEbTNrdV85VndKUFBlcFBuUS1FRDNFcHVfa2JFcEZCMXNuVTk4SURwNFlWN3o2SE9mR1pBam9FYnBpX1FzQ3VIelZfVGwwcC1IYXFZeg?oc=5",
+        "title": "Drogi w Polsce. 119 wypadków, 568 pijanych kierowców. Święta na polskich drogach",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T11:55:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2026-12-26T07:24:16.000Z",
         "cat": "safety",
         "sev": 2,
@@ -135,16 +199,6 @@
         "sev": 2,
         "source": "IMGW",
         "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-25T12:10:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
         "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
@@ -172,67 +226,53 @@
         "title": "Wybuch gazu w Wigilię. Eksplozja zniszczyła mieszkanie",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T19:27:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTkVlNkFCcncyTFdGaGF1MDhWUzBVRkYwUUlYSnYyYjU4MHdteVExNFp0cDVIb2NsVjVsYnRhWmthaTlYcFhqck1jVGgwVllYSGdYUGhjZ3g2UndPa1QyS3A4N3Y3d3BwZzhNMFlTbVIwbUNmanVkVmVXOHJKNTllYWFVZHN6dzFYVVVHSTBjRVpVWDZrMFI2dERQeS1VY3lxZjVYTndvSzFCNmxBd0ItZ0szUFByVVg0UGwxbFFlWUxWamdHTkhFT2Q0bnJkaTg4dXhVVzZ5c0tqZw?oc=5",
-        "title": "Strzelanina przed siłownią. 33-latek walczy o życie",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T19:00:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1NwME4xaXBla3huOXRvQ3k5amFDQzJWZ3pBa2dud0dwdi12a1pUSGxBanhSbm9JWVVVYUdSOTVLT0NDT2U0UDdDRUI4VlBESzdDY09VTW41Y3BpaGVGMUxaSmJKOTAzV2FmX1NXRm41RDlJdmp3VFk5Zkh2UF9SeGc2d1RCd2xXUWdDdHNSZjFueEhzVWJEZURSanhDdkNYVzBucQ?oc=5",
-        "title": "Polska rakieta modułowa Artemida. Technologia z Politechniki Warszawskiej",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-24T17:46:51.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDRjdUJ5OXJNMVRnendkc0stMzlkY2h2TzNncXJORGFuQkpuN2RsalJ0Ql9jR0xBTllpdW1LMEs0TFlDNWtacGF0MFYwWGpTaXVYNDBaUHRIZkpLMDIwWmM2OTNCS0FiV1BLQVhFMmplcFJ3dEF4M2FTUWN5TTkxN20wUkd2bS1oQXc2ZkpGZnRRcU54UmVEWk1jSEdjU3FaSXAyNXh0d181U041?oc=5",
-        "title": "Gwałtowny wzrost zakażeń COVID-19. Na Lubelszczyźnie zwołano sztab kryzysowy",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T14:04:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc21MUDZDVTdFLWkwMTJnVEJ0MXh4UDRfVUx0b3I4QTM2ek12NTBEN2dRbHJEY19rNlkwVU5XeVBDX3FUZWRWZkdUR2xUNThrRHRneklobTRVZlZCaFVxbWpNV09XQnZWbWdwZUZGMU9rZ2lsS2FxZHBhR1VtMFoxV0VkdmxBdS15Zm1LYnR3?oc=5",
-        "title": "Jedna osoba ranna w Świnoujściu",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T13:00:01.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjRoUXhkMWNIRVhyZENHRko0cVh6MDBkSS1HQjlEX3F4cWlVUWtPY3hnOWxXQmVROWw4bWxWcnBYTzZSS1p3UVVVcWtTbmpnNW9TeHk4ZUI1ajlhOUVYTGdSUlBNck9kRTNYTkN5TlBqQzZOdkR3VV9RQWRDaGdIbGVkNXBhLVJDMVlzMkxMdlc1TmlvNERpWVdKS20zMmc?oc=5",
-        "title": "Oficer CIA ostrzega: Rosja nasili sabotaż, Polska jest na linii frontu",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T10:41:27.722Z"
+    "updatedAt": "2026-12-26T16:42:43.997Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-26T16:09:37.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The Next Web",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WTmg0aG5ydksxdkhXQ2FQZUltZmxwd2NwcWZjM2RYNTUwTkVOU1RLLVFzTVgxWXdnN2dySWxpSUd5U0cyWUdrWEs5WDJfTldnbUhZRHpKblVZemZBcXdxdHVBekNEeVMwdWVqdE1VbmVTVXBmWE11TTRYV3FUUQ?oc=5",
+        "title": "Orlando Health cyberattack sent its hospitals back to paper records",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T16:03:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWW1QS0pPUVltUE9WUzRzZTNITWVNSlNoMTBic1VuLXNpNkN0M3JqZzVhSlk2SGNrOXljRWV1QTcwN0RFOTVvWVdMXzJrazMybGV2dWVnd01tekhrdnVwVmtselhBQU9udGNBcUNaZG96Mi1XV3QxZDRvaFRNNDY2Qk04cEh2dmNQNU9uSmhINDA5NVVJZEQwZll5REpxcjhydEUyM1RkMWx5TWZCeElsaW9nQzlhVVN4SWs1Umgxb3Y5c1ZnZDR5M2p5MU8wSlVmalBNdmU5ZWtCd0dGTnhKRWg3Z0VKR3dYdF9DRHBDNnVuNUMzRURQY1FJSG5VOWhKRk9mTjRpOHFCQTc1YnFNejBIc01uMlRzTUJNUldMSTBaaUM3YXd0VVo1eDQtNG1GYVBOM0M0NTBUQdIBvwJBVV95cUxPamdNa0ktcTViRVViM2ZqczJrVUR5S2VoeEpLRUpweTdjN0xfQWxwSVNyeC1XaW85Q3hrQU9WNk1xZ0QzMzBRN2VwT0ZPUHBtYWtNRjFGR3o3M1dzdWYzVkNhZTJhb2EzT1cyeHdYdVFIWFRwQW9VVVZKa1R0RmlZanpseUl6Y08yaFY2NXh0MC1IRktYSnBYS3d2YnNvMUFoaW5ER3lJc2FnZXU3TXEtN2NfRldxMnFmaFlibUd2X1E5UzF1bjhvT2FLSFJuanJKWTBNS2g2UDRXTzFIU3pOaVF5anFxVWZlN1JReFhURXYxREVBSV9TVjljSDRhZWFTdXZrRk1uTUpWN2tNVDh1NUxPdDdlMnBWeGRVbllmc0Q0c2x4NThEQ2ZCa0pSX1hpNVFhbG54d2FmRnlpRF80?oc=5",
+        "title": "25-second match: Italian football team ordered to travel over 400 kms round trip just to play final secon",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T14:44:42.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T14:30:47.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EU Perspectives",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
+        "title": "Finland air force halts first Russian attack in 82 years",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-26T10:27:46.000Z",
         "cat": "security",
@@ -240,16 +280,6 @@
         "source": "Il Sole 24 ORE",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3NKTlg0bmhMeUN6TW14MExBU3FyRXdrSlg0MjZVSFNQQkZyaXdXMEhEU3ZmbWluaXhueUhLaVhVWURMNEVUS1NXVnlEYWpoc1UwVHNWNEJBQU9vdWdGdzI5ZkJuRmlrS0xXLVBxczYzVEk1SXlzZWNkOTB1bW8zN21uZEdPUHZUaWg3bEpGT21XLWtWVVhKM2xzNmVPWi1MM1U3Y084UzNhYUEwZjR3WXYtNm1hRVhMMHFfbXR2b3E3SktSQ3lCTmdUcm5SMk9x?oc=5",
         "title": "Latest news on the war in Ukraine. Explosions in Kyiv following the end of the ceasefire: half the capital is without water",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T09:35:19.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
         "official": false,
         "forYou": ""
       },
@@ -262,26 +292,6 @@
         "title": "Earthquake in China (Orange alert)",
         "official": true,
         "forYou": "If you have family in the area, check in. Review your own evacuation plan."
-      },
-      {
-        "at": "2026-12-26T08:04:49.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Kyiv Post",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91M2dVWnNGUzFrWFQxZ2E3a0ZNTFpBOE5tQVJlV3RwUW1BaElxQTM3eGZNM3ZjanFxZk11QXk1RUs1QmphRGpjMDBBcw?oc=5",
-        "title": "Russia Fired Missiles Via Belarus in Pre-Christmas Truce Strike, Advisor Says",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T07:18:28.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Caribbean National Weekly",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRV93aXBVSGhHUlZ4NFJaYkpFbFRERXRDSmhxOUpCZlA2MjJubkowTkJmTDJxQURXYXZUWjN5T2RzQk9MUXpfekU0SW00cGhjcnBjSWRTSEhzVExXYWtqWWtfd1FPalNZWnVubjF1dEUtY1BVUmRDYzROWE03UmcydHBMNGx5YllvV0N0RnJNYm9LM2p3OHZ5WmxFeDljX0lrVTFtNEtuVjFMcm5BZEtmODgxc2VqT2ZsZFFUVlNGU1lYS3U5VEZqYnd5dTlpUXh1b2MxNU9jS255NTQ?oc=5",
-        "title": "Orlando Health cyberattack disrupts patient services as hospital system battles AI-enabled threat",
-        "official": false,
-        "forYou": ""
       },
       {
         "at": "2026-12-26T06:27:51.000Z",
@@ -422,18 +432,8 @@
         "title": "Fearing cyberattack, congressman admits his family is stocking up on this item",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T12:17:13.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDlHRmd2UzVIcC02dS1GZ0JVMGZGME8zVlpBNF84TXZaWGpmU1RMdXBuVlFjRzFJS1NyandyTE1UQ2NmdmNYTUFCbDN4OTlKUlJfaWtVa3hTQTJ1TzM2R1NLb0c3UEVjbTl2YkwxUUJCYnp6cjNzZG1jem9hajhNQzRkWTd1dmwtdVZlaXFPTm1tclVhWmNPWWxNaUZOcVnSAaQBQVVfeXFMUG1CZktpZXBQRGNON3hBQXR4N2hnTkV3c2o2MC1UdnlSNVpIaHNtMWRtYVhPc1dadnNNdXpUWjRFaGJMS1BKb3puUUQyOC00akRwR2YzM1AxLXUyNTZwYm9NTHVfeEh3Y2JLenNab1BCcHNnRWVlWFF4OEtISUZ6bURjNTl6c0F0N2dJeEExbm1PemJLU1VUcmpJcHZJd21CMExBVW0?oc=5",
-        "title": "US missile seen hitting building near Iranian girls' school, experts say - ABC News",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T10:42:51.285Z"
+    "updatedAt": "2026-12-26T16:44:50.803Z"
   }
 }
