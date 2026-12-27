@@ -4,12 +4,46 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-27T13:56:40.000Z",
-        "cat": "safety",
+        "at": "2026-12-27T18:56:50.000Z",
+        "cat": "security",
         "sev": 2,
         "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHpVYUp3Zm91MnhGMTlzcnc5dDlJbVdybzVyUDQ3THJaNWZKZHZDbXFmV0N0T0ZHdGZPeWdRREVSM3Ewend4MkdxVmI3M2hXbGR1c2ktNW5mb0l2TmZtYWYwZ1JRQ0ZHTDdVQWJlczNkeFFyNm9aVWlyemJjdFlJSG1WZDNpT2Q2bmxYZ1lvU2wzaEVmem9yUQ?oc=5",
-        "title": "Alert RCB dla części dwóch województw",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVJ1RFpfMHlWSGowTkhvS24zMnpMc01mM21iam5rRWlfVjN1SkFOb1I3SkVvQ215TURWS0x5Q1prTXl4NHROUjMtMHM5NXJIeHZiU095ZDZmUlg3bDctOEY3bkpTX0hrajdiX2pVci12UWMxd0NBYjEzc1lCUFlNOTJlSVpLMVozS1BmMjhTUmxOU3E0WUREeUxvcFRmZC1RYm5mSXNWTmFpME15RFlWNjdFNG4?oc=5",
+        "title": "Paweł Kowal, Mykoła Kniażycki, Jerzy Marek Nowakowski",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T18:12:20.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "OKO.press",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVnlaNnRuYkZ5NkVWTVlFLUc1OVlPRUphM09PQnhFdFUySlVydEdFZXA3eGhmdUpoRGxxWHhha3BSSlNpdW9ka0pBYjIyYnBDam1kTkV6Q2FtRVdNaFR6UmNTcWRmbG1seVVmQzE0RzlacXF2OGc?oc=5",
+        "title": "Rosyjski dron nad Polską: przypadek czy prowokacja? Śledczy badają miejsce upadku",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-27T17:28:11.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm1PUVBRbXk2UVp4U0NLemlObzZTd3ZUY0NxMnl4R3BTVXpoQW1fTml4UFdZNGd6b3BwTFRyYjlFeVlkdWtTWUJnMWF1R0g1d1U4bVlZYi1yMjhZT3JOT2Myal9Yb2NRVzh1QW1lTTlEVkVybUVCazE3UndhOVJURk90ZVNQTVRKT2RPTVlITFJualgtdi0zSkFCTXpRYUc3MUlWd2pNOVFpblFZRGtRQ1VPVWQ?oc=5",
+        "title": "\"Fala uderzeń\" bezpośrednio przy granicy z Polską. Dowództwo uzasadnia serię alertów",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T15:44:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1F1VE9kWWpVbHR2VW8zZXNkc3hyd0JBOHNLVTgwTmhmeEJ5SVZVb2ZFY3d6cjlOVVctb2FveU9UeWNOZEx5S09leXZSUXVWdkd2ZXNEWXJhaHhxME1HZVhNbHZYQ19XX0JsWFE2Nlp6OFFCaDNvVGVUdG1MSTJQaERGM0JRdFZrNXpKSmxJTWRJQkpmWTREYm1mOXRHTC1lNkl3Wlhkbnp1MHVnQWRzUXlIeTJ1UVBhR3c?oc=5",
+        "title": "„Zagrożenie atakiem z powietrza”. Alert RCB dla mieszkańców dwóch województw",
         "official": false,
         "forYou": "",
         "guide": {
@@ -128,16 +162,6 @@
         }
       },
       {
-        "at": "2026-12-26T22:36:44.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3MzU0h2SEZGc1BIbzlPdGtuc1oyVUtUQy01X25UU0ZuUEx4NV9PQ05JQjNMUkVZYWxUYlBRRGtFRWFZdm9lTl9oV0tnRjNMY3FLT2s4TjBjZDlBb20wbFJTenZDVTFQTWR2WnhpWVV0N3ZSTGFpek8tYzRxVjBfTnJRNzVVZlp1TGI0RW81aDhQaG9lLThZWkZEbm5PWFVmM2NaMUQwMGVFZXJlTVh0YlJObGJSQQ?oc=5",
-        "title": "RCB: Odwołano zagrożenie atakiem z powietrza. Brak zagrożenia na terenie Polski",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-26T20:21:08.000Z",
         "cat": "security",
         "sev": 2,
@@ -222,50 +246,50 @@
         "title": "\"Rosjanie po raz kolejny prowokują\". Samolot przechwycony",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-26T12:28:01.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVQzMzU3UmN5am5IRm9HSHVfUktFb3BOMFAwdmgwWFVydlN3RFFsazFYMlEtX0o3M2VaVndRd3pTa29UeV9kWXpUMWlyYlV2NVVfdExnck1VemhoN3ZtRzUzbExEbTNrdV85VndKUFBlcFBuUS1FRDNFcHVfa2JFcEZCMXNuVTk4SURwNFlWN3o2SE9mR1pBam9FYnBpX1FzQ3VIelZfVGwwcC1IYXFZeg?oc=5",
-        "title": "Drogi w Polsce. 119 wypadków, 568 pijanych kierowców. Święta na polskich drogach",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T11:55:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2026-12-27T14:04:15.727Z"
+    "updatedAt": "2026-12-27T19:14:37.613Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-27T13:44:58.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUzdRYXFMUFpia0E2WTg1TkxOUjJYaWxvQk52WXY0LTJtTWxsZEQtYzVFWUhaRzVxbm8tOEM4LVF3aS0zeWtDM2ZYZDBkUElzT2ZxdHk2bnlselZnLXVfWUxwTUh4OFFtU0dNVjJhNzRpbmR2MFBEQXBTVHMyVXAyeGxkX2NaYTRYaVNDVXZFY19TRzBlOEJkQTNKWW5MTUhvTTk4b3Bwemk2R2RMYUlNVjRMcFBlWHJkeE5hdG81Vjd6YTVucWdkOU82NW82elJZVDhqM2JxZw?oc=5",
-        "title": "Flamingo, Neptune, Sapsan, FP-7: Ukraine Confirms Unprecedented Combined Missile Strike on Russia",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T13:42:31.000Z",
+        "at": "2026-12-27T18:31:04.000Z",
         "cat": "security",
         "sev": 2,
         "source": "Il Sole 24 ORE",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcUlZMzhVOHlPWDZWYU0wYkVOS21URTlpeFM0ZW5rSDd2aTVrbE5LSU4xdTVuLTlRd2Y0NkRWUHFTS2FjQlRJQ3FLb2ZhRDVpb0tjZkFIVHFUSnh3c2ZWV0NOcUVCbDN2WjdlcVNfZkM3QzlmYTBSQ3JScXdtZFlHYnVyYnpFTmpUZWN4YklBNXpWS0JyZW5QeXpTOWhTMExEUjNEM09TdGtEWG12OGYtQXJCandJamdPVmFwVWVMdmpaU2pVaU53c3lLY0xwY2N4YnBpR2NoSU9vRDgxRDE3Nlp5R2FjTkJzcFZmR3NFN080NEJ1MGdHQ3hn?oc=5",
-        "title": "Latest news on the war in Ukraine. Putin: ‘I hope peace will be achieved in Ukraine; the sooner it happens, the better’",
+        "title": "Latest news on the war in Ukraine. Poland: alert in the east (later lifted) following an air strike. Putin: ‘The sooner we achieve peace, the better’",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T18:23:48.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The 420.in",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnJKdTNYWU9YMENaTlJEOXF4YUtqbHY1SnJrS0dXWWlncW9IbnVxb0VZd3BGYzVvNXQzdmY0VXFYSDZlbGdQalZIZ3ZHWVpTTHI0YjR5ZWlSdUZiMWhGNkVXVW9NaUpaMU44ZnlrQm1udG11Q09ZVlNobThVa3JMSXZycE0wdw?oc=5",
+        "title": "Orlando Health Moves Towards Recovery After AI-Powered Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T18:07:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDFPN1g1QnpmNHhKUlNaRE8xZ0NDUXpjZ2F3T1dkWlBXVllFZ1BkNlBsUmNwdFJ4Z29tSU5keU1XemNCV1J0VXdlRUpjTHBmT0JHVGQ2V1dSQkdOdVVYdHBPcDUwbGQyVXZ5Q0V0TWtMOEJPTVQ2WDIwTFl0RFJVTWM5dkd0dw?oc=5",
+        "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T17:11:57.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "NCRI",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX0xONlVNb0xxZG9LUV9QejVlWndNb1ZiV3hxMGFLdUFTdmFKZWlaLTlhanRSVzFmZ2p1LVZ4NDMyaGhOcm41aEJLS1h5aWNuM0dLQmhaRDliUEJTWll0V09OdHMtVEJaOEhLU3F5Nm55S0RLdGR4b09MbkRXbWZMNzVSNWVNRW5xYnF6dlZRb0huS0pTeTVMTXhVQko2T2tGQmpXSmZEUFVnaVhNcGlHWU1oeHBPNkw1SDhpcXJ6THJrUlpzZkJuZzh5S2JGN2tDajY4MVU0cTNqd09KUktVWm0xSQ?oc=5",
+        "title": "Iran’s January Uprising: How a Nationwide Revolt Grew, and How Khamenei Found His Pretext for a Massacre - National Council of Resistance of Iran",
         "official": false,
         "forYou": ""
       },
@@ -306,16 +330,6 @@
         "source": "Kashmir Dot Com",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWNCMFEzeFdycWZtSElxZ182czRreXJZSVZaRk9jWXpiZUtDSmhiRXBaRHZrRDd1Q0NmS0pJTlNVcmJ3cEpONzhXTmhWQ2hIRE1iQ2lwWXBfUVFLVVIyaWZad1VkUmQ2b1B6d0tkbFluVFo3V3piQlA5ZktQZUlDWmU1NGU1dzktblJxS3pYSVoyS29JTkVnZWpkaktqOTdTQTVMNUpGcldpSlA3ak8zOHBqM3dvQ05lMllJZm1mYw?oc=5",
         "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T01:42:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WVTM Channel 13",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWQ5bGtPcjFIOE42TEI1cjZfOGZpT2t4OUVjTzlrRWY5YXJVSWtKZlViOXMzc0wtc1dTMTU2UnJVNW5pQTlyRXpVMmt6YlNIOVdtVFBWUkU0Q2NJZkpnY0FoZ1pvQUxoUDJGajlScDVrUFNhQjhBV2dnY04xbU9QNHZyTkFkX19rVVYzUmFReUJhakJYa0lKdUVhWEFsa3FhampnZ2xpYkl3TUJHaHc?oc=5",
-        "title": "'Cyberattack' contained at Orlando Health, Baptist Health",
         "official": false,
         "forYou": ""
       },
@@ -380,16 +394,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-26T10:27:46.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Il Sole 24 ORE",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ3NKTlg0bmhMeUN6TW14MExBU3FyRXdrSlg0MjZVSFNQQkZyaXdXMEhEU3ZmbWluaXhueUhLaVhVWURMNEVUS1NXVnlEYWpoc1UwVHNWNEJBQU9vdWdGdzI5ZkJuRmlrS0xXLVBxczYzVEk1SXlzZWNkOTB1bW8zN21uZEdPUHZUaWg3bEpGT21XLWtWVVhKM2xzNmVPWi1MM1U3Y084UzNhYUEwZjR3WXYtNm1hRVhMMHFfbXR2b3E3SktSQ3lCTmdUcm5SMk9x?oc=5",
-        "title": "Latest news on the war in Ukraine. Explosions in Kyiv following the end of the ceasefire: half the capital is without water",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-26T08:58:07.000Z",
         "cat": "disaster",
         "sev": 3,
@@ -450,6 +454,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T14:06:26.351Z"
+    "updatedAt": "2026-12-27T19:16:55.086Z"
   }
 }
