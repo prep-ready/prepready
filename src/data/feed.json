@@ -4,6 +4,58 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-27T00:05:37.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFN1MmVOc011ekUtZVFoaWN4YTYtYkNhNUREcHozTFR4YjdoMFlwb3AyY1MxWWNxMjBJQjhiWmd6WW5zX1ZadGkzTEd4S3J5WnZZU1dqZ05fVzhtakh5OUNpZHRjSDZUZHN0YmZVNmJUUWI5YkVPNGdSSklybVpTQTFkcEpNVDgyeFViTXFzak05MGI2MDJreg?oc=5",
+        "title": "Rosyjski dron spadł w Polsce. Jest komunikat wojska",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T23:19:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "OKO.press",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmk3alBIOVl3WG53MGh0aGMxYWJfZGZ1eWdsZDlpNU81ZkFsQ0FleVllZzdoSzRuOEI0Y1huRFJwUlYySHo5bTRBbFdaeVNsVVFvdTNMTUV4OUg5bzhnRU8weTM3emV3bk5pZV9uZ0VHbmtkUEE4dXhRRkMtd04tOXF2MjVJeGhNcVRmR3pQVFNYRGVIb3dseWRLa25zTTVUdUJ6ZGFoeDJtMDZkUFNJ?oc=5",
+        "title": "Rosyjski dron naruszył polską przestrzeń powietrzną koło Hrubieszowa",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T23:14:10.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjNKSTdSS21FQ0liVTJ3MUFZODRKekhOelQ5T21xbkNrLUVCNWRoZ01rZkdpN3Jwai1JajFHVFBCWjVJTGR5VnZxWHNlQndOWnJNaUQ1b1BZYWRaOVpPRTd5Qm1NcUc2VmtSMXFlRUM0SzBjV1g1SW1xQ0Y4QW95NXRoejk4RGJXTGJvcFRmTmV6NS1fYzZjOExxTWFfaHFRVjZXWHhVSTVRZjB5QVhkMEZn?oc=5",
+        "title": "W Polsce spadł dron. Służby sprawdzają teren pod kątem zagrożeń",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-26T20:26:36.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQk9Bb190Z3Zrc3F3RmlNTHYzSGw2c2tBWjJZVHEwSVBjOGtiVU1kYU9uWjJJd25xSXJ1R2FuelRSbV9GbWt4UHlXMHZjYjlYRVFLU2E0YjE3RkV6RnZFb0dESW80aVpQSkIzSU05TE1SVnF5Q1BlNnB1VE1nYllSVGd0eHcxbjI5Q0FoZjlISHpTOXVtRHh6WUZGckpOU0ZkTjBMOGNn?oc=5",
+        "title": "Drugi alert na Lubelszczyźnie. \"Zagrożenie atakiem z powietrza\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-26T20:21:08.000Z",
         "cat": "security",
         "sev": 2,
@@ -38,20 +90,6 @@
         "source": "WP Wiadomości",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFAzWm1mVEo1RTZucE5WOFRpd04wWGloRk5ibUpESFJMaEhOM0xELWNqQ2x4MVc5N1hUTWtJWElwczRSRUpLcjJIYzhDd29hNTRqYnZxYTRtNklpc29ENGdrbkktdV8yVDhyRzZaMHNwRW05NjNBU01KMzlyeGZvRVhvaEdUVEV6Q3o2S1dKYTdGUFd0NE85RQ?oc=5",
         "title": "Znaleźli drona pod Hrubieszowem. Są nowe informacje",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-26T20:06:03.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0syS1R4bS1YdDZGSmxHeG81VG1DSERGNDlMQUhXU2ZWTFBEbDdwWk1CNzRqeVpjbzJnY0h0UUhIV3Y5WGQ3VVhQYkpYZHMxeUtwY1JzWjdPRHZGazc4NUlYV21GTm5UM0FFSGk1cHdYaWIyRkItRTFmdzVqUW11eGNLM09sZ2dSSElrVm5pSFRhRFB3VThmYnNYMllpeUl1MHFuZl9R?oc=5",
-        "title": "Rosyjski dron naruszył przestrzeń powietrzną Polski. Wojsko potwierdza",
         "official": false,
         "forYou": "",
         "guide": {
@@ -200,47 +238,63 @@
         "title": "Rosyjski pocisk nad Finlandią. Nawrocki zwrócił się do sojuszników",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-25T19:56:22.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLVNDWF9rT0dwOUhvZ3drTWszOTBiM0gwaWpTNlhvZEYyZVVhMUtEdks5V2JwRC1CVWJIeUpjS3NxTXZXSXRyNDJEUzJvX3hVTkJiSlotMkRjeTdZTGlhd2wtTDA4cjZtNDg0endHeWxMOE5sWmVzX1JDMEdTSVp3MTZOWjlLTHRBV04weXF1ZXRvSENHNlIteW0zNm1PbVpjSFdIeGZnXzZpV2hjN2x3?oc=5",
-        "title": "Ogromny pożar hali produkcyjnej w Bochni. Zarząd Contimax zabrał głos",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T17:36:45.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW5GNHZTd3I1YUdIbnltWmRaWUlsMWFUQ3NlR1dBYnB3Vm12Rmd5Mkhqd2kzWnd6bFNxWTM4ekVWV2ZielVVbnFzU0s3WlJZbGlXSGJjN1hQNFFNV3pielFKeXdJOUNaN01VX2o5SjlqMWEzV0NmZUdKbGYtZGVEaElIQjdNWW5CakFNQmdwZmdveG5yd1dJTkRkN3FHUmhrVGJzTWljaElHa3Npc1JaQmZFdGxNNDhQcUFMTg?oc=5",
-        "title": "Polska nie mogła strzelać do rakiety, która spadła w województwie lubelskim. Powód był oczywisty",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-25T17:23:16.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOazdPQzg5NjNrOVZ1YTFmQktKQzFIdF9xUDRuUXIzTkJXMkJFeTRSUkx6QUpJMVhJVHExU2c5TldZLWM3dnk3SlZaTDRhdGVwNG54WHNJay15MGdvdWdSaVlMMkhlZ0ZUd0xlZ0NDRkpMUTdyZF9NM2JIdkJGUnkzQ1FPbVhwc01rb1Q3QXdfZXpMXzlJXzdNdlVZazdGdnpiTXdpaWJJYw?oc=5",
-        "title": "Strzelanina w Świnoujściu. Policja przekazała nowe informacje",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T20:32:23.332Z"
+    "updatedAt": "2026-12-27T00:11:06.229Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-26T22:28:17.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWRwWUFNMVhhLUpRSEhFRTZKeGpyQmxUM255OWwzbEtkaWZHU3pRSHhTSGx4ZFZnTHhQcm55NlJHR3JYay1qLVg3Skp0RTd3ZFdFSU83N1RfMkJGWDY5TnBtenJoX1k5d2tyY3pNV2l1amg5NGhtZ21XX3dLWEpLeFFJU3RONV9xa09hYV9zWmoyWUlqMmJtSjJfLWhYQWNTU1llQWtmbTlqUGFLYzRvTnV3?oc=5",
+        "title": "What the Nor’easter Means for Inland Residents: Heavy Snow, High Winds and Power Outage Risk",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T21:54:13.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WKMG",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDFmZzBGOHFMS1ZWMHJZUGtaeVUxVlozQTVPd19jbmlCQXBnbTJLaGZSS2V6RGJ5QkVTVGNWa25uTzE1TlR0Rm5tT3dDVXpQTjJScGh4bVFzUEdTSmUwUDk1WTB1bmFTWGlGTTZFMjlmUWdoQXVGTGpWUmtWOEREbDF3VjFIcENvZ0syWjh3Q1JJdFRrNVZjXw?oc=5",
+        "title": "Orlando Health says cyberattack contained",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T21:26:51.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Australian",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnJ2WF96TGNKY1B1WEpTMDNEM2Yzb3Y3b3RFQW9ST0JNTFRFOXVvWVpFb0xORXl6Z2JiQk1RQW9taUo4Y2g5YkZFVUFmbkVWa0ZGOEQwYnBQX3BMMjhFSlRpQlFGYlRMcW9oVFk4Rk14VFl1UHhEUEZXdDk4VmdJeU5HNE5LeGM0RE1OR1RwZ3NFTE1FdFdKRE45cmRENk5VV3NpdnlUeFhDTFFnamJrYnZOa2h1VFlBN1NiSHNOT083dw?oc=5",
+        "title": "Houthi missile strike kills two in Saudi capital",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T20:31:16.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EU Perspectives",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
+        "title": "Finland air force halts first Russian attack in 82 years",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-26T19:42:19.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-26T18:50:04.000Z",
         "cat": "security",
@@ -258,36 +312,6 @@
         "source": "Havana Times",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWi1VQkh1U19DQUxqeGRrRkVzS24wWWpHOV92LUVoNVd1WVNCLVpMNGU0QWwteVNzLWZwLVNPc0pnNUEwWGh0R1A3WVRoR1VfZWFZeDNjcU5PSWFEamw3bkZXeU9KRm1uM1QxOU5zWXhfUGg3TTVtb3FFUzlmRFVHRWhROXdRSDM2SUF0UngyX2dRaGlsdTU2SlNZNnVUdVE?oc=5",
         "title": "Six Year-End Things Cubans Won’t Have in 2026",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T17:35:47.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T17:31:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EU Perspectives",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
-        "title": "Finland air force halts first Russian attack in 82 years",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T16:55:09.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVRtOTBOdF9lY19HdmVSMW5LM3YydEc1SGNKaXNKTnBLQTR6Nkh2NV9yaTZNVlhwUFZ2eFpPZThWckZIcFJwbDdacnY3UWJTN0IySW94ejJWTFRIeW9PZnp3NjRtbi1SQTVKR1hiWUNMWXRTRTBzZUFKZjBjYVFNb3k3MHRkcjV0bVRERDhKekdNb0QzZUdmTi1ia3QxR1FhZFI1dHFZMlpYMjlTSFZmZFZDZzFRNUJGUER3LQ?oc=5",
-        "title": "Orlando Health confirms ARTEX cyberattack as AI-driven threats disrupt hospital systems and digital services",
         "official": false,
         "forYou": ""
       },
@@ -420,28 +444,8 @@
         "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-24T19:16:31.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The Defiant",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWENTaGhhUVlQM2FrVlZGdzVtNlJ5Z3o2dUxkdTlNT2pUcndoZ0ZjeG1ZMUhnX0plRk5zbURTbGlraGRod3dlRlAzeEdzbHE5OVNCSXpNQldzS2gwemJmSnBVWDN2UlBDVjZnbnFjSFVzbTM1UmtMYWlZMzdMd3hROUtVOEhYMDZsdS1fanRVR0Q?oc=5",
-        "title": "Gunzilla Games Pauses GUNZ Chain, Citing Cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-24T17:48:54.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Nacionale",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazhIQnRDRFRkb2V5VnVUVWdoRXBsZE9ZQVB3anozTTAyMHhfOTB1dGg2S3I0d1VyeFVqa2F6OW1oYXpkRWwySXRYT1V2UjRKcnBralhSczlGR0lQSVdLX3BsRzlQQmdfekRxQndUbHR3V1lxMXBlT1hHbGhCZksyWm5YZE4wdlFSeWc1Y2R3QlZXcXJqdFNXNGRsWmd2ZGFDTlRiYUN5MnhZV01yQW5R?oc=5",
-        "title": "Do you get money for a power outage in Michigan? $44 a day, but only after 16 to 96 hours",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-26T20:34:38.085Z"
+    "updatedAt": "2026-12-27T00:12:54.803Z"
   }
 }
