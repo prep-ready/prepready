@@ -4,12 +4,12 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-27T00:05:37.000Z",
+        "at": "2026-12-27T06:34:00.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVFN1MmVOc011ekUtZVFoaWN4YTYtYkNhNUREcHozTFR4YjdoMFlwb3AyY1MxWWNxMjBJQjhiWmd6WW5zX1ZadGkzTEd4S3J5WnZZU1dqZ05fVzhtakh5OUNpZHRjSDZUZHN0YmZVNmJUUWI5YkVPNGdSSklybVpTQTFkcEpNVDgyeFViTXFzak05MGI2MDJreg?oc=5",
-        "title": "Rosyjski dron spadł w Polsce. Jest komunikat wojska",
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE9ocEk3eDRLcEpzOVVBVmo0UWVpX2tlTkczeDlJUmx1UE85R1pMcWtWNVJoakJNQVIyQ2V4ejFOQUJUSUpmSFZaM1ZFTU9vSFZEZ0VuR2RWT0Z6T3JvN1pVd1pPRGtnVVk0VUk4MndFSmo0ZlpEaFlid1Z3ZzZmTlo2T2lxbVZqX1hZbjVtbG5wclhNMWlIYlg1Z2hyOWFUNGdUTTU4eFdUN050a0JnUEl1Mlc?oc=5",
+        "title": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu",
         "official": false,
         "forYou": "",
         "guide": {
@@ -18,12 +18,12 @@
         }
       },
       {
-        "at": "2026-12-26T23:19:56.000Z",
+        "at": "2026-12-27T06:26:47.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "OKO.press",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmk3alBIOVl3WG53MGh0aGMxYWJfZGZ1eWdsZDlpNU81ZkFsQ0FleVllZzdoSzRuOEI0Y1huRFJwUlYySHo5bTRBbFdaeVNsVVFvdTNMTUV4OUg5bzhnRU8weTM3emV3bk5pZV9uZ0VHbmtkUEE4dXhRRkMtd04tOXF2MjVJeGhNcVRmR3pQVFNYRGVIb3dseWRLa25zTTVUdUJ6ZGFoeDJtMDZkUFNJ?oc=5",
-        "title": "Rosyjski dron naruszył polską przestrzeń powietrzną koło Hrubieszowa",
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDQ0UnR4cWQ1YlVHNVMyV0NRNkFoVDluZHpybGVKaXBMNzd2M3hDbkIyZS1WcnhNQTlyRV9fMFZaXzV3Q0tWU3FLNTZmd2E0bGx5ZHdGVHFpYUtUYjFLVTdvNm1GTXE2WkNTUThWVFd6TXd2Slg5NDBJV2NpNGRrWTNIbE9xMHNJeWV2eERwUlFPbTRnQ2xrWk1jTUZVZ0ZvRDlJ?oc=5",
+        "title": "Rosyjski dron spadł w Polsce. Nowe informacje od prokuratury",
         "official": false,
         "forYou": "",
         "guide": {
@@ -46,12 +46,12 @@
         }
       },
       {
-        "at": "2026-12-26T20:26:36.000Z",
+        "at": "2026-12-26T22:36:44.000Z",
         "cat": "safety",
         "sev": 3,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQk9Bb190Z3Zrc3F3RmlNTHYzSGw2c2tBWjJZVHEwSVBjOGtiVU1kYU9uWjJJd25xSXJ1R2FuelRSbV9GbWt4UHlXMHZjYjlYRVFLU2E0YjE3RkV6RnZFb0dESW80aVpQSkIzSU05TE1SVnF5Q1BlNnB1VE1nYllSVGd0eHcxbjI5Q0FoZjlISHpTOXVtRHh6WUZGckpOU0ZkTjBMOGNn?oc=5",
-        "title": "Drugi alert na Lubelszczyźnie. \"Zagrożenie atakiem z powietrza\"",
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ3MzU0h2SEZGc1BIbzlPdGtuc1oyVUtUQy01X25UU0ZuUEx4NV9PQ05JQjNMUkVZYWxUYlBRRGtFRWFZdm9lTl9oV0tnRjNMY3FLT2s4TjBjZDlBb20wbFJTenZDVTFQTWR2WnhpWVV0N3ZSTGFpek8tYzRxVjBfTnJRNzVVZlp1TGI0RW81aDhQaG9lLThZWkZEbm5PWFVmM2NaMUQwMGVFZXJlTVh0YlJObGJSQQ?oc=5",
+        "title": "RCB: Odwołano zagrożenie atakiem z powietrza. Brak zagrożenia na terenie Polski",
         "official": false,
         "forYou": ""
       },
@@ -240,11 +240,41 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T00:11:06.229Z"
+    "updatedAt": "2026-12-27T06:40:43.255Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-27T06:24:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UkrMedia News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWE5vSjFnd3VmNXlqaU9vSmJUU3doclJwaDhMZ1ZqV1Q0QmpDOXRISi15Vlk1MGdrNmtoZ0w0NEpVQkFJV3BTbHRvX2MxZUVleEtENVE3X0JEZ2R1VVRHV0FkN0o5S2QyZlVGWmJ6d0l6Vk81ZFdWLTdFRGs0b2NhQlZ3NEhuX01vWGc?oc=5",
+        "title": "Ukrainian FP-7, Flamingo, and Neptune missiles strike Elektrodetal plant in Karachev",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T06:20:39.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Kashmir Dot Com",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWNCMFEzeFdycWZtSElxZ182czRreXJZSVZaRk9jWXpiZUtDSmhiRXBaRHZrRDd1Q0NmS0pJTlNVcmJ3cEpONzhXTmhWQ2hIRE1iQ2lwWXBfUVFLVVIyaWZad1VkUmQ2b1B6d0tkbFluVFo3V3piQlA5ZktQZUlDWmU1NGU1dzktblJxS3pYSVoyS29JTkVnZWpkaktqOTdTQTVMNUpGcldpSlA3ak8zOHBqM3dvQ05lMllJZm1mYw?oc=5",
+        "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T01:42:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WVTM Channel 13",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWQ5bGtPcjFIOE42TEI1cjZfOGZpT2t4OUVjTzlrRWY5YXJVSWtKZlViOXMzc0wtc1dTMTU2UnJVNW5pQTlyRXpVMmt6YlNIOVdtVFBWUkU0Q2NJZkpnY0FoZ1pvQUxoUDJGajlScDVrUFNhQjhBV2dnY04xbU9QNHZyTkFkX19rVVYzUmFReUJhakJYa0lKdUVhWEFsa3FhampnZ2xpYkl3TUJHaHc?oc=5",
+        "title": "'Cyberattack' contained at Orlando Health, Baptist Health",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-26T22:28:17.000Z",
         "cat": "energy",
@@ -252,16 +282,6 @@
         "source": "Around Prague",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWRwWUFNMVhhLUpRSEhFRTZKeGpyQmxUM255OWwzbEtkaWZHU3pRSHhTSGx4ZFZnTHhQcm55NlJHR3JYay1qLVg3Skp0RTd3ZFdFSU83N1RfMkJGWDY5TnBtenJoX1k5d2tyY3pNV2l1amg5NGhtZ21XX3dLWEpLeFFJU3RONV9xa09hYV9zWmoyWUlqMmJtSjJfLWhYQWNTU1llQWtmbTlqUGFLYzRvTnV3?oc=5",
         "title": "What the Nor’easter Means for Inland Residents: Heavy Snow, High Winds and Power Outage Risk",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T21:54:13.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WKMG",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDFmZzBGOHFMS1ZWMHJZUGtaeVUxVlozQTVPd19jbmlCQXBnbTJLaGZSS2V6RGJ5QkVTVGNWa25uTzE1TlR0Rm5tT3dDVXpQTjJScGh4bVFzUEdTSmUwUDk1WTB1bmFTWGlGTTZFMjlmUWdoQXVGTGpWUmtWOEREbDF3VjFIcENvZ0syWjh3Q1JJdFRrNVZjXw?oc=5",
-        "title": "Orlando Health says cyberattack contained",
         "official": false,
         "forYou": ""
       },
@@ -292,16 +312,6 @@
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
         "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T18:50:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2prcUtwQVJXRVRMbHBPbGVxSkw5a2FrSUJWQ2ZRNTZ2WF8ybFo3S19sM1IzZUxXTFNjZFFjVi0ybDctVC1UZ3p4dHZBMFNteGVkb25kdFpteWpodG4xT0NGXzdySHJXcUhVMmlvczZpOXdKRnhoUXZLSWtKSld2YzB1TnRsOFEzQ3NzcmNBWXZMRGxWckhJT1ZlLW13SUJpckdsczVHcm5vQ3g4VjFxclRhMjRuRjDSAbwBQVVfeXFMUExlOFE5cHFmd3lYaUNER1VzTlYyUEQ5VU13a1FseU5mQVNmcHhPMmVEc0NDdHJpbFBhTlQ1OVpfLUh2bWpsNjR5ajZrdW96aGZLRkNwVXBTS1ppU1c1YmM3TkM3S0wyaVBJckxiVGhpd2Rqd2ZyNUNiTjNCS2gyZHpiYmI5OU52NW5IUFc0cU95VTljV2tkRWp0RVZMd0kxY3Bla292NzRLNnAyX3JzRzVCdTZGTU5Qb2JjOXM?oc=5",
-        "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
         "official": false,
         "forYou": ""
       },
@@ -416,16 +426,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-25T15:38:19.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "arabcanadanews.ca",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0VBX3IxOHdkZ2JiUjFRMXVMbXZRdjFnZXk5U3M5NGRmbDROc0JhSElJNXJHdEZUZVR1WmxzeHhueklQLTl6N0NaV3RNNkpIUGRac1RfdFQ2T1duWVNvRzB3S3Blc3pOR0xoSnpuUHN5VmJMVVFqT1dMdTR6cGlaaW5QWktDV2V2ZGwzV3VpZy1YY1BuRkNrZ0tVM1UtWFY0eng3X185S3BnbVp3TDFPTXlPQUUxQ3dQb2c?oc=5",
-        "title": "Power outage in Canada due to Christmas storm affects more than 70,000 subscribers",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-25T09:54:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -446,6 +446,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T00:12:54.803Z"
+    "updatedAt": "2026-12-27T06:42:52.346Z"
   }
 }
