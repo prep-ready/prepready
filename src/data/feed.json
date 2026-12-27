@@ -4,6 +4,88 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-27T13:56:40.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHpVYUp3Zm91MnhGMTlzcnc5dDlJbVdybzVyUDQ3THJaNWZKZHZDbXFmV0N0T0ZHdGZPeWdRREVSM3Ewend4MkdxVmI3M2hXbGR1c2ktNW5mb0l2TmZtYWYwZ1JRQ0ZHTDdVQWJlczNkeFFyNm9aVWlyemJjdFlJSG1WZDNpT2Q2bmxYZ1lvU2wzaEVmem9yUQ?oc=5",
+        "title": "Alert RCB dla części dwóch województw",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-27T13:26:38.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzVOUkZFOHlIQVVKQTRVVGF1LXZpZmc5N05NMkpZX2Q3SkQ0eFlfRnl4VmpwMmxpaVBjeXdXSU85U2ROLTRBc0lOVllzS0pGV2s3VlMxVktCME9lSHR1cVNEWkxpbHM3OV9NLXhBb203RTdFeXlhbF8yX0NPMVNzY0plYTVMa1hsUDdiX0pSUjFldkFKcWxIdElGalRvNk0wT2hRdlpmN3pCeGVBcXNLeEJlSkRsYU5Da1BvU3lFSEk?oc=5",
+        "title": "Sieć zalały plotki o skażeniu pod Hrubieszowem. Prokuratura mówi, jak jest naprawdę",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T12:27:18.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV09xTDNmbGZ1TGd2dW9MRnBYeU9VQ3BJQVJUeHFfQWdPeEU2VTZqdllKUlBsUjItLUIyZ2VZSVRQTG9NTC1sQlRSQ1dzWVFCN3pObUVFbENhRkd2NDc3TF9PV0NNenA4cUIzaExIUjhoRDVTeHVmRHBlNGlDV2lnenktU1I0N1dFOE1ZR0hlWlhPY1NyX3VKaG9EMk5GRDhTUGIyMkc3YlhQYXZMb3FB?oc=5",
+        "title": "Mieszka kilka kilometrów od miejsca upadku drona. Świadek nie kryje strachu. \"Nie jesteśmy przygotowani\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-27T12:11:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzN0d2FUaEdRUDBXbndaU09HRnh5SFZNYVBzd1RjRGw5NHdYbVdzNjNlMWZfZG9VRHhCS2ZWVU5OM2l4dXpuekhYU1ZNQU9QNWdnRVRmWTNsS1NzNUliYm5RbFpsekNobnhzMDFEampvbVEwMGlSd29ydklfeTFSb0dUQzhxZ1p3X1F0R3k5ZUVuNnpsUEdoTmdVMVR2WjJzX01vMDM2X21ieUFCZWpiMXBB?oc=5",
+        "title": "Niebezpieczne znalezisko w garażach w Toruniu. Ewakuacja mieszkańców i akcja saperów",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-27T11:46:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Oblodzenie",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-27T11:42:03.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUhfS3hrWF9PZjYxWFpYUzA5RnU4LWdXdTRCV0h2cXZiMl9yZE81M0VGVWxJOVpuNFByQkpzWHI1VWgwbXZ4WFl6Vm1QZlQ4bExyaHVIblhoYmJOQ21Dd3VnQzVNMUk1dEsyaFN1R2NZQjJkN1FWaDJGTmJ1ZGRDNURGSGVUR3BJSjFudE5oR25FLS1kc1pqOVpkWFF3dXVNNDdnWVdMUzJLUHdDMVJEempoRU1BS2FNWjY5RkM5eXlMWmc?oc=5",
+        "title": "Wojewoda lubelski apeluje przed sylwestrem. \"Świadomość powagi sytuacji mamy wszyscy\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T11:41:47.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPalBfUWcyZy0ta2xpNUhVOXJsVmhWZFNEbjJBeVpXSXNEd0lVdDhsQ3YyeWJGUjJvQ0Y1MXJ5clNRQlJYNE9HOGZaTmF3VHBFQVVkVFpVYWpSVTNCSFhtWVluUERWT2lQc2ZTQ2xtR21MdGZMZDVUaVk5VUxJQkJoWDNmc19QU0ZtUjFTdFJRX2VJdVJmVy1PTU42OXNhNm4yMnlLeEZoYVdyM1k2SFUwS2JoTm5xMmszN280bno0clUxejJMZ3pGRmJ3?oc=5",
+        "title": "Niemal tona materiałów wybuchowych odkryta w Toruniu. Wcześniej doszło tam do tragedii",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-27T06:34:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -160,98 +242,60 @@
         "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Gęsta mgła",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-26T07:24:16.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTDVxYzhEQ25kVkNEelg2NnB2V2tJRXpDOGk0VlRaYmQ1TnpEQWdFcFBxbDl5Zy1FVW10ZHVYNjJNZkdOU2hTczd1WnFGTzFvenJLZ3BjSF92MWdFNkYwWGU3c0w5NDgxU2JZMk1lQmp1OWxBcThwZU5PS2VRZVl5Zkk5NS1YZFdzdFQ3TTRfVWxxNkZsWFgwMEFCNGRPWTFYcmpQV3hvZGhZdU01N29kaHZTYTJBVlBFOF9LWEdwdUtCdw?oc=5",
-        "title": "Akcja ratunkowa Polaka w Alpach. \"Nie przetrwałby kolejnej nocy na tej wysokości\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T06:13:42.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOU1zSlRXdkRMVVExdkJqYVpqajdvSDJtMmpyR21BRTFJdFYxeW5PeHJhYUlBeDY1UDNTS0hHcjg4MVJtOVFkWlM1SUxFZE9vcFZGUWNkQ1RpNnNnejVYODdpQ2I3Z0NWUjlrQm1xaGdhNWJxd0E3UDFRQm9vWm5vX2JHcXg4SUlNRV9kcXNNM0EzQk40bmNoUWxaZW1kMGJOaXppS1JPYXc?oc=5",
-        "title": "Straż pożarna ewakuowała ludzi z wyciągu krzesełkowego w Białce Tatrzańskiej",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T06:00:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Onet",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTTBCdlVOWTZxc1Jtc0hxYVFwNGVrcEpCaUV4OFRadU1MdzlCMldtZ05reTRldW10U2RvMC1JY2ZmbnBoRW92VGh2cGF6MlFUS2tMLWdpVE1nSUdBckxEdm1Pc2FBdDFjcDc2U0ZzVHlKUmZPUnZWY2lKa0hIZWRUZk5mbUZuaV9OQV9VXzB3N1VmRGh5N19ISVNoTjFCNGJhakllWWV5ODFoTFBUMHVkaXVHbUp6b2p4bllqWUpKaWZldzZsOW1xUUExdEgwMkpiZG9MWjJ4TFRyZ1NOVXY5NDFZaEROc0ZKcms0?oc=5",
-        "title": "Główny Inspektor Sanitarny: od czterech lat obserwujemy wzrost zagrożeń biologicznych -",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T22:54:57.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUjcyTEVmMjEzNzl3QnFhdmwwTlh2QnM2ZnB0OWcya0x2SmZYbkJZc2RmOFVOaEllcmFyYlg3bWs5Z1JjMkxva0R3OTV2eGpVQm9iak5hbkk0M2JsNURvaElYYnhxV21XendYVlNjcmtwQWtOa0pmYmptLXVMWUR3M0JwR3llM29WWWdWalFnRDYyWkZEWS1aTE1YUG1rWlZNOGNiVHdvWUZNb0ZlM2Y5cEpn?oc=5",
-        "title": "Incydent z rosyjską rakietą nad Finlandią. Polski minister obrony reaguje",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-25T21:38:24.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Portal Samorządowy",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWtUcUdncFdybTZKQXh5Q29PTVVWX0VsMnB0OWIzWmNPVlBQcEpNYS1xYzJlU2xQblpyTUJ3REluTHFpMDJsVnJCMS1OVm1ZcGpOcEZpcUtVbmhvY0NUd0RkNXhTUlV0TE1yd3UxNUNSTFNMSHJFSEVVZkkwZElLYk05MkEwXzMxUnR0SzBveDZEbmp4aXVGS1NXN1ZqZ1l6a1VPeGNuNTBIdS1iVkZQVlIwWjMxYXhFLTJ6eFZ6Zzc?oc=5",
-        "title": "24 osoby utknęły na wyciągu, ewakuacja zakończona po godz. 22",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-25T21:37:52.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVk5RENKakVCUlVBS3ZNWEQ0UXpmMEJBMjVnQm5kZTJOZ2ZIbmdCRkI3dS1vRUFqblBFRmg4N3pjNFI3ZFAwVVliV2EtdGdNNk0xZnJfSFgzT25WQU9qclIydWMtdGhfSWxQRk54cW93QmlnOXZuMEpvOHpqbnNRYlU4bmpYS2FHcnN5NHBZQ0VYNTJnc3JYelRZdTM?oc=5",
-        "title": "Chwile grozy na wyciągu. 24 osoby były uwięzione na kolejce linowej",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T19:57:13.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzZzT255RmdxTm95anlNbm1KdTRpNF9KeGl6elhQRk5zRzdpRG5QbGp4b2FZS0ZjNTV1ellfT0NQZFNyWVRpUGRDYmN5a0h2VzNXMzFibkRwRElhUXdmdzV0TURSRkpiN3lsZXpQRUJMYngyS1lCNFAtNnZSRXpySXN3OWtwRnV6cFh1YnA5TDJudjh5Z0pEZF9ySEZiM3NsWTdlMnFtUF9Lc3Rh?oc=5",
-        "title": "Rosyjski pocisk nad Finlandią. Nawrocki zwrócił się do sojuszników",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T06:40:43.255Z"
+    "updatedAt": "2026-12-27T14:04:15.727Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-27T06:24:40.000Z",
+        "at": "2026-12-27T13:44:58.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "UkrMedia News",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWE5vSjFnd3VmNXlqaU9vSmJUU3doclJwaDhMZ1ZqV1Q0QmpDOXRISi15Vlk1MGdrNmtoZ0w0NEpVQkFJV3BTbHRvX2MxZUVleEtENVE3X0JEZ2R1VVRHV0FkN0o5S2QyZlVGWmJ6d0l6Vk81ZFdWLTdFRGs0b2NhQlZ3NEhuX01vWGc?oc=5",
-        "title": "Ukrainian FP-7, Flamingo, and Neptune missiles strike Elektrodetal plant in Karachev",
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUzdRYXFMUFpia0E2WTg1TkxOUjJYaWxvQk52WXY0LTJtTWxsZEQtYzVFWUhaRzVxbm8tOEM4LVF3aS0zeWtDM2ZYZDBkUElzT2ZxdHk2bnlselZnLXVfWUxwTUh4OFFtU0dNVjJhNzRpbmR2MFBEQXBTVHMyVXAyeGxkX2NaYTRYaVNDVXZFY19TRzBlOEJkQTNKWW5MTUhvTTk4b3Bwemk2R2RMYUlNVjRMcFBlWHJkeE5hdG81Vjd6YTVucWdkOU82NW82elJZVDhqM2JxZw?oc=5",
+        "title": "Flamingo, Neptune, Sapsan, FP-7: Ukraine Confirms Unprecedented Combined Missile Strike on Russia",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T13:42:31.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Il Sole 24 ORE",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcUlZMzhVOHlPWDZWYU0wYkVOS21URTlpeFM0ZW5rSDd2aTVrbE5LSU4xdTVuLTlRd2Y0NkRWUHFTS2FjQlRJQ3FLb2ZhRDVpb0tjZkFIVHFUSnh3c2ZWV0NOcUVCbDN2WjdlcVNfZkM3QzlmYTBSQ3JScXdtZFlHYnVyYnpFTmpUZWN4YklBNXpWS0JyZW5QeXpTOWhTMExEUjNEM09TdGtEWG12OGYtQXJCandJamdPVmFwVWVMdmpaU2pVaU53c3lLY0xwY2N4YnBpR2NoSU9vRDgxRDE3Nlp5R2FjTkJzcFZmR3NFN080NEJ1MGdHQ3hn?oc=5",
+        "title": "Latest news on the war in Ukraine. Putin: ‘I hope peace will be achieved in Ukraine; the sooner it happens, the better’",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T13:24:45.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3daWHZRMTROOUdpUlJaV0VRNlh6cmFEMjFtSWNMVmstWVdFdWp0anYxQUZ5bU5wRFk3YW82dWExM244ekFhZG9JbWM1LTBCdU9WOWM1MG9ucUFzSm01SHJHTWlSNU5DNFItcFFqOENSSG82bkxDbzRqZVpfcHZwdlVVZ3hMZjdHQ3NNM1dGb0hfS21JUkQ1TUVfUnZEU2M3RU1HbzlCNG8yRkRiZUZyMkRjNFpvMnNo?oc=5",
+        "title": "Nice Airport Data Breach: Is Your Personal Data at Risk?",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T12:23:01.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "RTE.ie",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdjdhTElwN2QtMXdiMFBWLTNqQ25DMDd1aG1XZ1F6YXVETW5NNXp0RFlpZHFLSXBaTU53cUt2MGpuRzJka2xLdEhiN08taHFJNkVqMkZqVXdaWDN3bzFUWnBaM2V2TkhKU2hjcnp0akdwT2hJ?oc=5",
+        "title": "Will increased cyber attacks encourage more use of cash?",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T11:40:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "ClashReport",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHBUOFB1czBPOVJ3aEJ6N2REVFE5UDZqRm1Gd2JRLUNhbE14R1FQaE5ZQ0ZUeHdyMjJhcUZqTDctRjB6bWs1cDROSEtJQUVvdzFXcDJmZUFjelNCelMzck1WNXpkSFpSV1ppMy1tcWxEcjI1TFdZSkRZZ2h6NFdHZC16LWhFWVZub2dNT2RQeHp2cEZDVlFsX044RHlVdk1wUmt1MFpIMUF5cTlYbkFjNkVhbDRBRERqcjJLOThrcmF1WUxiQ2xr?oc=5",
+        "title": "Ukraine FP-7 Strike Hits Iskander Parts Plant in Karachev, Bryansk",
         "official": false,
         "forYou": ""
       },
@@ -404,48 +448,8 @@
         "title": "Russian cruise missile shot down over NATO member Finland; alliance warns of dangerous escalation",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-25T17:47:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmtuMHpySUNVMjFxTTJJMkdFbVdSdU1rZy13NU1GNUdFaVZQUF92SkprdXBQLWVxb2tIc2tHVDlQYVhqUjV0ZTZ1Q1hBTFM1VzJYOE95Z2NGOFNPQzJ5OTVtbDhTdWt1emJqNTVTYmJIWXUxQy1GcERvSWFvbnpUdTR0d18zQVlsdmhVR0dzc2VpTVJZVTR0TFZqei0yNmFkNTF1dm02dERmRTB6UmVUTFM5M2hZSjVWNl81dDZSLXNmcmFzeXBPWkJvNA?oc=5",
-        "title": "Russia’s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T16:39:43.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "TechStory",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnlKMU4yWWRyVi1zdFoyNWlKUmF2UjRoYzFvYmNLVzNaNmhDX25hd3ZTakpwTk90MjI0dDJMQ1prTERfSVZSVGpNYV9NdTNSNkxkLTg4bnIzZGFlcU15NWVPYXpVTFp2dFpKSTlzeW5tWGpQRUFRcWM5bXJIckoxR0VwWTNSd2VNOE8xQzRjR29kSXZTdEZmRURvX2xGbHV2ZkFmOFNFZWVqXzd6?oc=5",
-        "title": "Rajasthan Government Takes Official Websites Offline After Suspected Ransomware Attack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T09:54:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "French Breaches",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSV9FNEpqSWRtNWxLSUl4cC1qZS1aa1pLS2FPSE1ETC1rWndvcEx4R1o3UmZZMEh3SHJPS3EybzZkOURDOEo0VGRlQnVoZ1ozSnZZZHBfSi16bnZtNWNlZ1JhLW94VlRnMTVVeElVNThkU1RIbmgydnV1N1VJaU9WX0k3emNkOG8?oc=5",
-        "title": "Nice Airport: data leak after Isoskèle hack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T03:12:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "bdnews24.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sSkZsSUdCQzV0T2RFT2VWaGVUZ2R2QmVOYnVtLVBpNXA5NVk2VjBZcFZkeUpFcEhUelpyT0tzd2hfLVpRZEZQdHJxczdmc2NiM3JHcGphdkdoQQ?oc=5",
-        "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T06:42:52.346Z"
+    "updatedAt": "2026-12-27T14:06:26.351Z"
   }
 }
