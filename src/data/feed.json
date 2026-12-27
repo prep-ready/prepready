@@ -4,6 +4,30 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-27T21:04:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZi1GMExlNHlzU3JKd0ZMQVlTOEd0bmstZ0RrdklPcW9mRWhyNTNqUnN5SHBELXJYQ29wMEJqeDVud0twRTdiQk16T1JIV1h3NmhOaEM4R1g1bzJwVDBtRW9qUFFKTHd6ZHl6NlRHdFJjSjI4SGlma0VPa1RyYm1MOENST0U2cXZkUDZaTC1WWWlORk1QSVplbEF0ZzhYRENIOGtSWWNNY1o2OFRWaHo4a1ctM045LU42ZFM4WXBBUjhEQQ?oc=5",
+        "title": "Rosjanie zauważyli samolot NATO na granicy Polski z Ukrainą. Przyznają, że to rzadkie",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T20:31:50.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHJBckxkM3lWXzVLcFJXTm5Mb0VMN1ZuRjA1YjlReHRIVExlbUpMazRoWlZLRFlfVklyako5b09JLVFQMVF0bnNwb1BPdTdydEQ0Y0tYWlZ0S1JocUs0RFpnM2ZkeHpWZFB4Ukg1a3p2U2hBV2Rxck5mZGtJNThOVEJseHAzSzkzcXhPNHFIYWNKMmlWU25GLTBpRUg4OGZrcGE3U3E3OXV6aGVwSlE?oc=5",
+        "title": "\"Nie pozostanie bez odpowiedzi\". Radosław Sikorski zapowiada po incydencie z dronem",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-27T18:56:50.000Z",
         "cat": "security",
         "sev": 2,
@@ -36,6 +60,30 @@
         "title": "\"Fala uderzeń\" bezpośrednio przy granicy z Polską. Dowództwo uzasadnia serię alertów",
         "official": false,
         "forYou": ""
+      },
+      {
+        "at": "2026-12-27T16:50:51.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHNZVnJORklRUEpoWXNhXzNwTHFsd0thcGpzWG5MWmNiczRoVkhRZmRXZnRTTnFVRmtPNWVtVE5hLXBndWk5Vkk5ekw5NkxjN3ZBVmZYZUNtQmEzaGFGRXJJeWpvUjJTWVBWRW1od09PSHdEcVhOaU9HYi05cDh0eG9NUnlLeWdoTHlHNUprZ3hlN1B5b3hGMkk0ZXhGdjdTcXV4d3B2NFlpZjNXeThndk9hdw?oc=5",
+        "title": "Tragedia na trasie Gdynia-Hel. Nie żyje mężczyzna, ewakuowano 80 pasażerów pociągu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T15:56:16.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzBwSzZsRkxzeGdKaDBFRkVzTGZaUTZyWUJTTF9UTXFTZEVVTkphbHcxaTRfYzFpZ1NWTXZ0UFczNVNXejZqZHc3MnM4YktKMXZ1UG5MOEtkV0pjS3JLeEt5NEt4WnVKVE9Ja01xQ241UERlZ0FNU25XMGtucUEtN2VOdGJTOF9FRnNjc1ZVM21hd09vVGllenlWMFBBS2RBbmZneQ?oc=5",
+        "title": "Śmiertelne potrącenie na trasie do Helu. Ewakuacja pasażerów",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
       },
       {
         "at": "2026-12-27T15:44:00.000Z",
@@ -202,57 +250,63 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-26T15:05:00.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMzNJRTVjU1VqNm1SS2dqUEhOTXdTMmlRVFZRNWRvQW51RVpPSjZGdElDenQ2eDJEMzdXaWV1RGFaZk5keW8xc1JNaHRESmdhUENfX09zc3B4RUZaQzVzeTlKT01oWGx0dG45XzgtM2NNQnFTcmc5djBNRHpVVmVPQzdSdU03dWFfSGJpRE1OM3l0eGNranBiWDJFTnlCWlNkb1NJY052ZFhRcjI1czBQSjlnb1ZTSmsxX1E?oc=5",
-        "title": "Epidemia zbiera śmiertelne żniwo. Wirus rozprzestrzenia się coraz szybciej",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T13:24:11.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNjhFVlhLQVJyamlITzVVRDNybXBGRUg3SnIyTGk0R0tNTlpSYXZOT19rNVk0UlU1b2k5dzBmSnRZNXVockt5ekhGWFJZVi12Z21GSGpCMW9ibmVjd0lPUXJKUzhsZFlWbXpZZ1ZxZ2VzVHZaUjFQa2hESkQ2YmNJODBzbDVKMV9YclNiRzcxMkZzYkZHVXJ1enJsYW0zeGR4dVNsYnZQeXJBQXZ1VnJOa0pFdEtXQVpqZmV2VQ?oc=5",
-        "title": "Polskie myśliwce przechwyciły rosyjski samolot nad Bałtykiem. Komunikat szefa MON",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-26T13:08:09.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polska Zbrojna",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iclB1VWxvSkFweVpvRkJ6dXJMaGI4akJGSm1nWEh0M1RXcm03NldTRUs0WkJvODBtLWNBVE1jaDZVeVNPeTVSU2Zta0VRV3VJbG0zX2o3WVVLNHJUc2NrUEFGS2c0NUtIZ0k2blhZTEM1eEtZZVdxc3N3?oc=5",
-        "title": "Polska Zbrojna",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T13:07:55.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTUhwMWJPUUVWeVRETjMwcTBPQUNfN01UQkVkNlUzeW5yMjlGOU9oQUE2TUVUVmFEb0JHT1lMV01rQjZ4UXAzM2IyUEN1M25ZVDlfNU1JaGd5SnpjR3pabEVpNXYyZEs1dThCNmFwTXJlNURfSVowT08wOVBXTDhrV3B6eGFfRDRzNWVnUlRvZEJQd045dU9oOXNteUZibTEwc1dCN2xhUG96OE1Rb0xFSFVNek90eC1rNURyMFlBTHRPbzU0RkMwalBMMnZqRUNDWTEtVmtB?oc=5",
-        "title": "\"Rosjanie po raz kolejny prowokują\". Samolot przechwycony",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T19:14:37.613Z"
+    "updatedAt": "2026-12-27T23:20:52.884Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-27T22:05:58.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UkrMedia News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUEtZlJvWEVwNkp1UzZqeFlwSEdOVDN5dUZsS0lOSDhDR2xaX0FHeUd2RlZJMHhIQ3hmM3Y5RExhR2g3bXFKR3Vhcm1PcW5NQ2NmNkRiMW83YjdUMF91UDl0R0tKZEtfNnh2NHVCQkRUNlU5YWtKdmZnWmJobmZMcU5xQ1JCT2dCTTlobw?oc=5",
+        "title": "Fire breaks out at Russian defense plant producing Kh-59 missiles in Smolensk",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T22:04:49.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Полтавська Хвиля | Новини Полтави",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTE9YZF91OExmUnNYZHoxNTRyY2d3RzN4MXJib0RtX0R2emhLRXNvTkRDaF93SmVFVVZUNFE0dkRESWh5TDNHV2dfM1c1NTFyV3YzMloyXzZIVlZnUUlkR2Q1MVVpakNpczM1SU9JbGhFMjlTUGVEVXNUTUs4OWZLaU05NjdudzRVdW5r?oc=5",
+        "title": "Poltava Power Outage Schedule, Dec 28",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T21:39:19.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "EU Perspectives",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
+        "title": "Finland air force halts first Russian attack in 82 years",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T20:20:33.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "ProtoThema English",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUU1abFdjOXlYcWpDM1Y0MDhObXYwUlJjVzFGakRJbU4yblQybjVlekh1V0hFUW9vNnA2NG1fZ1lNbV9aTGZ4WlVZa2hBcHRnOUdiQlF3U21RbXA1a0dWdTJlNUhQdzU0THI3SkIwYkc4TnNvbmFkOTBsRlp5MlFYR0NCbzJFUzV6RDdNR1Q2MUhxZy1LMHBlbWpOa0lscjI5RmRQTXdpaFVjRHFrSllRaFhFbV9oTncwRzZKUmUtZUoxajlVZVhoUkJ2QmloTUFQdG4xWDRwMA?oc=5",
+        "title": "Ukraine strikes Russia with home-grown ballistic missiles as Kyiv seeks to shift the balance of the war",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T19:55:29.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Chief Healthcare Executive",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXR1MHU3QjdieXYxc0hBenB3ZGM3QXZvRnJRZUNWRGxkLTJZX0c4X2hUWGN4Rm5GYl90V3NBek1PazFoM0hnQ0FWUjliLUJrRUtlX0dzRE12TWtWcHpseHZIcFVuSmMxMWlkbngtQVBnMEE5NmdBVkZZQUhWRDRGOF9zcEYyZVJVUDVjd0gtYw?oc=5",
+        "title": "Orlando Health wrestles with cyberattack",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-27T18:31:04.000Z",
         "cat": "security",
@@ -260,26 +314,6 @@
         "source": "Il Sole 24 ORE",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcUlZMzhVOHlPWDZWYU0wYkVOS21URTlpeFM0ZW5rSDd2aTVrbE5LSU4xdTVuLTlRd2Y0NkRWUHFTS2FjQlRJQ3FLb2ZhRDVpb0tjZkFIVHFUSnh3c2ZWV0NOcUVCbDN2WjdlcVNfZkM3QzlmYTBSQ3JScXdtZFlHYnVyYnpFTmpUZWN4YklBNXpWS0JyZW5QeXpTOWhTMExEUjNEM09TdGtEWG12OGYtQXJCandJamdPVmFwVWVMdmpaU2pVaU53c3lLY0xwY2N4YnBpR2NoSU9vRDgxRDE3Nlp5R2FjTkJzcFZmR3NFN080NEJ1MGdHQ3hn?oc=5",
         "title": "Latest news on the war in Ukraine. Poland: alert in the east (later lifted) following an air strike. Putin: ‘The sooner we achieve peace, the better’",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T18:23:48.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The 420.in",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnJKdTNYWU9YMENaTlJEOXF4YUtqbHY1SnJrS0dXWWlncW9IbnVxb0VZd3BGYzVvNXQzdmY0VXFYSDZlbGdQalZIZ3ZHWVpTTHI0YjR5ZWlSdUZiMWhGNkVXVW9NaUpaMU44ZnlrQm1udG11Q09ZVlNobThVa3JMSXZycE0wdw?oc=5",
-        "title": "Orlando Health Moves Towards Recovery After AI-Powered Cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T18:07:13.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDFPN1g1QnpmNHhKUlNaRE8xZ0NDUXpjZ2F3T1dkWlBXVllFZ1BkNlBsUmNwdFJ4Z29tSU5keU1XemNCV1J0VXdlRUpjTHBmT0JHVGQ2V1dSQkdOdVVYdHBPcDUwbGQyVXZ5Q0V0TWtMOEJPTVQ2WDIwTFl0RFJVTWM5dkd0dw?oc=5",
-        "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
         "official": false,
         "forYou": ""
       },
@@ -354,16 +388,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-26T20:31:16.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EU Perspectives",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
-        "title": "Finland air force halts first Russian attack in 82 years",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-26T19:42:19.000Z",
         "cat": "security",
         "sev": 2,
@@ -432,28 +456,8 @@
         "title": "GUNZ blockchain still down a day after Gunzilla cyberattack, but Off The Grid is back",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-25T22:40:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "BeritaJejaring.co.id",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tU0JoUXJhSlF4RlhIUmVkQnVFNHI1QXRjQlA5Nmo3T1lORU5yaFpTWHlSRUlWSmNZaFk0dWNNNHBJWHAzVjAyOVVNTXl1MktNS1V1REIyUUtydmItRW1PMUhmWEhCQ25ZYWxyV1A5dlI?oc=5",
-        "title": "RDU Power Outage and Winter Storms Disrupt Holiday Travel",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-25T19:25:30.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZGeFpXeXNKREY2NDJGc0poejJCV0NYQ2VRY1AwYTZCWGlEZzlQQ3RZMmplaWZ6bjcyelhLUk9KbzQ2NU5XcnZlbjFCRzJadmpYaDI4ODlycldaWWVWMTJfdU9QRVJMaFFnNDhOampJQUNENEc1dlM2QTRkRWNQeFctQWFoNEJ6QVhSbEtfbmp4blVxbWNKZTFXZjZCdFhZdmJ2dEUtdWcxY2pSRklWakJJdHZHYXdyWnR3WEwzaE1rcHBTYmp6Rmg1aTVKbk1HZ2M2bm9XX2NwcndjeEN6T3ZKNFhXN0hmcjMtYkEtcTdmbVJRbGfSAfsBQVVfeXFMTXhmeTM1TWpOTHFWU0RuNjhiaF91RUhneC1zcjBnczA1U1V6aWJLNU9TcWVlLXdvOWg2eHp1RjRyN0FVbUpnX2hNS0ZFT2IxWV81d3hSX3ViU0ItNGlWbzZVU0JzcC1YV1pnOW94WnR2Zl9NTkxta1VPUy1jRVA5eTQ5OVN1M2hlMDlHSTVYWDNNNHhuZkNnNE5DdTVvVGN1VmpyQ25sNXpqNTJYc285OEpIc28xTnlSZ204ejRmVW9KWmFzS213d3d4SUF5TkRVTUczd1pwNG1TOTFqRlVXcjZSNUF5NGtKdjcyUy1DREpMbFBmbW9obnNxZ00?oc=5",
-        "title": "Russian cruise missile shot down over NATO member Finland; alliance warns of dangerous escalation",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T19:16:55.086Z"
+    "updatedAt": "2026-12-27T23:22:16.515Z"
   }
 }

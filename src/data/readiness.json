@@ -2,7 +2,7 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-27T19:14:37.609Z",
+    "updatedAt": "2026-12-27T23:20:52.880Z",
     "score": 37,
     "delta7": 9,
     "ago30": 31,
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 40,
+        "value": 39,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           5,
@@ -182,7 +182,7 @@
           39,
           37,
           30,
-          40
+          39
         ],
         "mode": "auto",
         "raw": [
@@ -215,7 +215,7 @@
           55,
           57,
           58,
-          62
+          60
         ],
         "stale": false
       }
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-27T19:16:55.086Z",
-    "score": 35,
-    "delta7": 8,
+    "updatedAt": "2026-12-27T23:22:16.515Z",
+    "score": 34,
+    "delta7": 7,
     "ago30": 35,
     "history": [
       35,
@@ -289,7 +289,7 @@
       27,
       33,
       35,
-      35
+      34
     ],
     "components": [
       {
@@ -339,7 +339,7 @@
           45,
           47,
           48,
-          56
+          55
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 29,
+        "value": 19,
         "sources": "Google News",
         "trend": [
           24,
@@ -375,7 +375,7 @@
           32,
           22,
           29,
-          29
+          19
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           49,
           40,
           47,
-          48
+          38
         ],
         "stale": false
       },
