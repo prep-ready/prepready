@@ -4,6 +4,30 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-28T01:56:02.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVJ1RFpfMHlWSGowTkhvS24zMnpMc01mM21iam5rRWlfVjN1SkFOb1I3SkVvQ215TURWS0x5Q1prTXl4NHROUjMtMHM5NXJIeHZiU095ZDZmUlg3bDctOEY3bkpTX0hrajdiX2pVci12UWMxd0NBYjEzc1lCUFlNOTJlSVpLMVozS1BmMjhTUmxOU3E0WUREeUxvcFRmZC1RYm5mSXNWTmFpME15RFlWNjdFNG4?oc=5",
+        "title": "Paweł Kowal, Mykoła Kniażycki, Jerzy Marek Nowakowski",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T00:09:56.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEQ5Mjk5TnBWSDUwZjdicXdQd1VPOWx2WWpRVDFWX0tOSVJvcTEtWGhrOGpDYU0zdkwxLXdRUFNJenNqbDA0eFE1SjBpMWFxNDByeWd5aFQ0S2EzeWRYUlVEbmJLdUNBbW13ZlBBZTFsd2hST2MwMTA5Vi1NN281bmxxd0U0MFJNb2lLYW9aVGZiY2QtdkNpcWRWQWFGREhGaVRpdEp5Slg5QQ?oc=5",
+        "title": "Gen. Samol krytykuje wojsko po wlocie drona. Jest riposta dowódcy",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-27T21:04:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -26,16 +50,6 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-27T18:56:50.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVJ1RFpfMHlWSGowTkhvS24zMnpMc01mM21iam5rRWlfVjN1SkFOb1I3SkVvQ215TURWS0x5Q1prTXl4NHROUjMtMHM5NXJIeHZiU095ZDZmUlg3bDctOEY3bkpTX0hrajdiX2pVci12UWMxd0NBYjEzc1lCUFlNOTJlSVpLMVozS1BmMjhTUmxOU3E0WUREeUxvcFRmZC1RYm5mSXNWTmFpME15RFlWNjdFNG4?oc=5",
-        "title": "Paweł Kowal, Mykoła Kniażycki, Jerzy Marek Nowakowski",
-        "official": false,
-        "forYou": ""
       },
       {
         "at": "2026-12-27T18:12:20.000Z",
@@ -236,27 +250,43 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-26T20:09:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFAzWm1mVEo1RTZucE5WOFRpd04wWGloRk5ibUpESFJMaEhOM0xELWNqQ2x4MVc5N1hUTWtJWElwczRSRUpLcjJIYzhDd29hNTRqYnZxYTRtNklpc29ENGdrbkktdV8yVDhyRzZaMHNwRW05NjNBU01KMzlyeGZvRVhvaEdUVEV6Q3o2S1dKYTdGUFd0NE85RQ?oc=5",
-        "title": "Znaleźli drona pod Hrubieszowem. Są nowe informacje",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-27T23:20:52.884Z"
+    "updatedAt": "2026-12-28T03:25:49.486Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-28T02:15:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
+        "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T23:58:43.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "cedarnews.net",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHo1NEtpLTFHaURtS0FNVjhoNjlzckhvUW1Ua2Uyb0N2WnViWFZURGota3BodEcyal9nbmQ4ckdlTVIzUTdGel9YZ3BwMFRONXExQUIyR2VtZVF1VzlqdmNjeTBzeERIZklDOUpVOE5SLVhBSU1kbTI0Qk5aUXNubnA0ZkR2NjhaZWxfd2hObHQ5SEtPclpITXFpMC1nQ3l0ajZCNEFtcw?oc=5",
+        "title": "Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained – WEIS",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-27T23:48:35.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "CTV News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFBfMjNmRlItNmdXVFV5T1lfTmFsMWVjTjY0cE1GM2ZYellCbUVIOXpSSUdZWVNxZ29xZ1FwQlZETklsRXJZQkNMRTN5SFR4RTRRVUVFZEd0c1BkME4yWkhPX3d1ampCbHdTWm9fMUhfdTNHQlFNd09RQXhnMm16WHlOa0RfM3dpZC01UzMwYnVWQWNK?oc=5",
+        "title": "Power restored to thousands of customers in Orillia",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-27T22:05:58.000Z",
         "cat": "security",
@@ -284,26 +314,6 @@
         "source": "EU Perspectives",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
         "title": "Finland air force halts first Russian attack in 82 years",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T20:20:33.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ProtoThema English",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUU1abFdjOXlYcWpDM1Y0MDhObXYwUlJjVzFGakRJbU4yblQybjVlekh1V0hFUW9vNnA2NG1fZ1lNbV9aTGZ4WlVZa2hBcHRnOUdiQlF3U21RbXA1a0dWdTJlNUhQdzU0THI3SkIwYkc4TnNvbmFkOTBsRlp5MlFYR0NCbzJFUzV6RDdNR1Q2MUhxZy1LMHBlbWpOa0lscjI5RmRQTXdpaFVjRHFrSllRaFhFbV9oTncwRzZKUmUtZUoxajlVZVhoUkJ2QmloTUFQdG4xWDRwMA?oc=5",
-        "title": "Ukraine strikes Russia with home-grown ballistic missiles as Kyiv seeks to shift the balance of the war",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T19:55:29.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Chief Healthcare Executive",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXR1MHU3QjdieXYxc0hBenB3ZGM3QXZvRnJRZUNWRGxkLTJZX0c4X2hUWGN4Rm5GYl90V3NBek1PazFoM0hnQ0FWUjliLUJrRUtlX0dzRE12TWtWcHpseHZIcFVuSmMxMWlkbngtQVBnMEE5NmdBVkZZQUhWRDRGOF9zcEYyZVJVUDVjd0gtYw?oc=5",
-        "title": "Orlando Health wrestles with cyberattack",
         "official": false,
         "forYou": ""
       },
@@ -446,18 +456,8 @@
         "title": "US Navy Warship Spotted Off Cuba As Fears Of Military Strike Mounts",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-25T23:13:22.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WEEX",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWTlKbEVMUHNRSVl3UmYzYkJzY0pTbHVPMFMxT0NkOEc2Qmh1Ry1JdHlOWk5jWjZyd1RkTHpiSUxBQkNMbDRNeUVzS2F0bjZBdGxhY0IxYlZRZXZWNWt0czU4LXJtWGl2N2ZxeXdNRndIQW9aRDNKbFlsck8xQU8tT0xudk1JSDNCT2lhbUZxMzdUSWFxUmtKTlQ1OEtHVnZ0dTA5Y3N1RzVKUlVMM19YQzlSYnhmUVF4RnpBNE00WjRVV0ZuY3NOb00zSkhqVGRKZFJGbkR6eWF5QQ?oc=5",
-        "title": "GUNZ blockchain still down a day after Gunzilla cyberattack, but Off The Grid is back",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-27T23:22:16.515Z"
+    "updatedAt": "2026-12-28T03:27:58.745Z"
   }
 }
