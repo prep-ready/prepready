@@ -4,6 +4,110 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-28T11:26:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-28T10:59:32.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVdnTklDZGdXTm1tcW40eTJPbXZnZUlINGtVUlotUXRfM1NGMmxTUHVMRWJtN3p2bGF2UVhnMzl5TWNSa281TEEwemdxT240YzloQVFCWTdMeWlhYmYyRVVYODRSOGVYdGMtOENmajljZWVOeUh3X3NORVlUVWxtQl9IUHRwaDJMeFpSWThfMUMtZw?oc=5",
+        "title": "Pilny alert RCB na Podkarpaciu. \"Oczekuj dalszych komunikatów\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-28T10:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-149663/",
+        "title": "Podatność w oprogramowaniu Wing FTP Server",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-28T10:45:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVQNEk3N2p1RTM2UlVYNnNqVzg0TmRzZWVTZzB6S0l4QWVVV1VhU2M5UU9kTXB3Rk53WGh6OURSLXYwODFSVFQwVmkwd09VM2UtanRXR2NTX3J2MkNWc21keThGX25xaVUxMkVycUlLVzg3ck5tNnBPTERhakRHVVZLZHFDU3BQOUQ0SUJJa2R4ZXhaNlFTdTVOQjNqeEdnTUFQNGVYYnd6M1E?oc=5",
+        "title": "Rosyjski atak powietrzny na Ukrainę. Rozesłano alert RCB",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-28T10:38:58.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNak1NSFZON2RDOHBwRXlsekVtQzhLY0NhR1RqcUdoV3JrNUc1VHhPWEM3S29LMVNJNHM2cVhUTldnTmpuQzZiU2prTDM0VndFbEgwdW5mRDlsQ1JGUkM5cU8wTlNkZXp5QVI2NXh1MTFEaTE4Z1V1RmhScnhoSy0xQk9fdTdsWWoxbGVfd2pQNGtmZlZpQjdqUzFBR1RwVlA2UHdkX0NyRzhDbjh1OFo0cDdlNmZySWxDZVNOSjM5TmM5cjN0VVE?oc=5",
+        "title": "Alert RCB odwołany. \"Brak zagrożenia na terenie Polski\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-28T08:23:53.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnRHellvRDhmeThONGFfbkM4aTQ4eXg5alpIb21rQ3E1ZGV0cm5nZ21TbUR0ZERIay16dFBfMEhxLV9Fbk9ZbzZabWhhTjVyM2JQbTVLTWNoRmVDejhEVExvWVp2VFdyZlRNYV8zektjMDFtMzZaUWFab0Z6cHRBam5BNHlBYVhsNkt3M3NIaC1CMkNRV19SVTNhOHQycy1HeXhF?oc=5",
+        "title": "Rosyjski dron pod Hrubieszowem. Tak internauci oceniają rząd i wojsko",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-28T07:37:03.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclpaa1VPMzJybHc1RnkxbEV0aGNON3ZhUXpoZjg5WTU4cVdET2dEN1RHekRfUFI1Q1pLZXlRUkluMTUyZUdvX3FNUFZGckdUWjdfSXFiNVFWTk9CakROcjdmRnVOZllLUFNXQWMtVEUyVnhtZ3l3Nmx1V0V5SVcxMzdtVms4dzZoNV9DMFdOSHJGekp0RFAxU29tOURZZG4wZ2FhZTBFWHR0QQ?oc=5",
+        "title": "Dlaczego polskie wojsko nie zestrzeliło drona? Ostra wymiana zdań między generałami",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-28T06:49:02.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnlHN3UwTEVybGJvX0tmWW82S1NBWjZadDZ2N0xaeFNRWUEtV0YxWGdfVkpjNW9RZWdnaVNocnZtSm1mZFFXTl9kNDBfbFk3LXJBNXRyeGpJWkI4b0tYWm1MSlpVZ0JRdDJaY0hvRHFvYU9vc2xubW9WcmEybnJNVnFIaFlXcVdSRTAzWUdOMTlCSXdSTVdpYXZiaXVMMlg0?oc=5",
+        "title": "Rosyjski dron spadł tuż obok ich domów. \"Potężny huk i ogień na polu\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-28T01:56:02.000Z",
         "cat": "security",
         "sev": 2,
@@ -150,120 +254,50 @@
           "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
           "label": "Plan ewakuacji rodziny"
         }
-      },
-      {
-        "at": "2026-12-27T11:46:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Oblodzenie",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-27T11:42:03.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUhfS3hrWF9PZjYxWFpYUzA5RnU4LWdXdTRCV0h2cXZiMl9yZE81M0VGVWxJOVpuNFByQkpzWHI1VWgwbXZ4WFl6Vm1QZlQ4bExyaHVIblhoYmJOQ21Dd3VnQzVNMUk1dEsyaFN1R2NZQjJkN1FWaDJGTmJ1ZGRDNURGSGVUR3BJSjFudE5oR25FLS1kc1pqOVpkWFF3dXVNNDdnWVdMUzJLUHdDMVJEempoRU1BS2FNWjY5RkM5eXlMWmc?oc=5",
-        "title": "Wojewoda lubelski apeluje przed sylwestrem. \"Świadomość powagi sytuacji mamy wszyscy\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T11:41:47.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPalBfUWcyZy0ta2xpNUhVOXJsVmhWZFNEbjJBeVpXSXNEd0lVdDhsQ3YyeWJGUjJvQ0Y1MXJ5clNRQlJYNE9HOGZaTmF3VHBFQVVkVFpVYWpSVTNCSFhtWVluUERWT2lQc2ZTQ2xtR21MdGZMZDVUaVk5VUxJQkJoWDNmc19QU0ZtUjFTdFJRX2VJdVJmVy1PTU42OXNhNm4yMnlLeEZoYVdyM1k2SFUwS2JoTm5xMmszN280bno0clUxejJMZ3pGRmJ3?oc=5",
-        "title": "Niemal tona materiałów wybuchowych odkryta w Toruniu. Wcześniej doszło tam do tragedii",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T06:34:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTE9ocEk3eDRLcEpzOVVBVmo0UWVpX2tlTkczeDlJUmx1UE85R1pMcWtWNVJoakJNQVIyQ2V4ejFOQUJUSUpmSFZaM1ZFTU9vSFZEZ0VuR2RWT0Z6T3JvN1pVd1pPRGtnVVk0VUk4MndFSmo0ZlpEaFlid1Z3ZzZmTlo2T2lxbVZqX1hZbjVtbG5wclhNMWlIYlg1Z2hyOWFUNGdUTTU4eFdUN050a0JnUEl1Mlc?oc=5",
-        "title": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-27T06:26:47.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDQ0UnR4cWQ1YlVHNVMyV0NRNkFoVDluZHpybGVKaXBMNzd2M3hDbkIyZS1WcnhNQTlyRV9fMFZaXzV3Q0tWU3FLNTZmd2E0bGx5ZHdGVHFpYUtUYjFLVTdvNm1GTXE2WkNTUThWVFd6TXd2Slg5NDBJV2NpNGRrWTNIbE9xMHNJeWV2eERwUlFPbTRnQ2xrWk1jTUZVZ0ZvRDlJ?oc=5",
-        "title": "Rosyjski dron spadł w Polsce. Nowe informacje od prokuratury",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-26T23:14:10.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjNKSTdSS21FQ0liVTJ3MUFZODRKekhOelQ5T21xbkNrLUVCNWRoZ01rZkdpN3Jwai1JajFHVFBCWjVJTGR5VnZxWHNlQndOWnJNaUQ1b1BZYWRaOVpPRTd5Qm1NcUc2VmtSMXFlRUM0SzBjV1g1SW1xQ0Y4QW95NXRoejk4RGJXTGJvcFRmTmV6NS1fYzZjOExxTWFfaHFRVjZXWHhVSTVRZjB5QVhkMEZn?oc=5",
-        "title": "W Polsce spadł dron. Służby sprawdzają teren pod kątem zagrożeń",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-26T20:21:08.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXpBYTNGM3B4TFFUN2pIbUNGRFREbVNPOU9MdFBnbzVJeVgwWTQ4N0lCd0pIRGFwWUNJYlpvdnllNXE0YkhQSlBWaTJKLXN1WFlMMzJSbTh1VHZmcVp0aU14UU9yUEtHT3FqaC1ENnJwNnNob1F2MmdDaExacG1FYUNSX05rVGZaMGw1OGlxQW4xRGpuMmluNFFzbm1VRGktcE9J?oc=5",
-        "title": "Odnaleziono drona, który wleciał do Polski. Szef MON ujawnia szczegóły",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-26T20:11:55.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUxuVHRWa194eU5iQ0k2QURkNl9Ua2F5ZWhJOWNPUGJsQVF4SDhndThaOV8zQzdYeTJiQUZCWmJGSEtLNHI2NWJmZUtNandwTERlMTVmNDVkYnBMOUF2RkMzc25oWVZNUUY1QlNFTDdoeWdNUDN4TjVHVHRwZGl0blB3cEZ6d2hzWmxfSmRvUUpjMWdTXzNCUFVXcGlEVFRlcmtNX0F0bHMxczdISjNN?oc=5",
-        "title": "Kolejny alert RCB na wschodzie Polski. Podniesiono gotowość obrony powietrznej",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-28T03:25:49.486Z"
+    "updatedAt": "2026-12-28T12:34:26.178Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-28T02:15:00.000Z",
+        "at": "2026-12-28T12:04:00.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
-        "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+        "source": "NBC News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
+        "title": "U.S. launches military strike on Cuba",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T11:47:21.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNUnJJWjByWjBOaG9mMUFORzJDLTVYYUFqS2ttNlluV3NTa0NBd0ZHaFdGMmZJNzlwZ01IaXRYSUxYUWFTb2g2S3hRcHNkYlBuLTQzVVVUSGVNUzllM1ZqV2t6S3dWQ3RyV3NfNTc3eG9TS1FXSXVoekJMeFJiMTZya04wVGhOaV9OalVZUERzY1lxeDQyX3VTQ2tiRDYyODFPRi04czcxWVFtWGRZZ3BqckNyUnJjQkdSaER1WUJ5QjZOd0JNTDZ3Z2t4VGZwaWQwQVU5NHZ3aEIxZ0c4aDdCT0ZpdHdZRVNzTW0zTFJ0TTJiRFluSEl5Mk8yQzdzUG1wa09Eb1FXdnN1WGtkMTFObnpCOWdwTTE3dTdNYVcyZ01jb2x0T2Q2VWtZenhVTjTSAbQCQVVfeXFMUFRrdWtIR1Q1NnQyZkFmZ1JUdVlWaHFtUkJaUF9CYlFxWUFleEJVLXpfNzU2YjlMZk1ZU25ETE9JTGFZSkRZN2tkNUctY25TY2tDdUw3clhVMkE4RnN4TjBHUjJtRENlalkzbjFZNzVGZzlKRDZqenE4YTQxNTRJMk43UHhVWnEzY0tFRFdLWTJRLVd3a3dnb1U3OURZeC01cWVSa0pERTBGbTV1enREQ28yUjE1NVlzeHdBNVlWRU5IWlFDc2NsRTEzUjVoZ09XZktzWmtWYUcxS2p1NW9yem9PZlVtSGdIMHNBY0Y0a2NiTXNXbkVQQjZFZUpLRVNMNE5id1M3MlRzaUJjRXRQUFp4SnV6Z1A4WkFmcTRsQmRMdm1INDBBSktMTUlqdFdram9Rc2U?oc=5",
+        "title": "From Hitler's V-2 to Ukraine's FP-7 strike on Russia, how the ballistic missile became the hardest weapon to build | HT Explainers",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T11:35:30.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CXO Digitalpulse",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeGFEYWJ5YkwyNGV1QVFQcDNncURzVkpHbjhYVEJkVGVkRWxNZnNoUXZGN0hZcUdfek8tbmhQRGphNkk3Z1NMUEw4SnY0SEtiWnh6UUNBV3FuNkpXX3BTSmpseV9MOTY0WWw1VUkzc01QN0ZfSG9wUHkybGdaWm5XY0pPRlhJOEZXWkpmSVZfSXd4VlRSUXpFN1NUeFhhWmEwYjZKTFR1NkdVZDhITUprOFRicGxYOHBTVGZ2LWY2MmhaeEE5eFIwTklSMzUwSWdyNVUzZmJxeVdvT253TGplNDVGVHk5VDFaV0p1ZmJFa2M?oc=5",
+        "title": "LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T11:34:50.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "San Angelo LIVE!",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUdWbGt6R2xhN2o0dTZOVWJqSDZvXzRNQ1VOZ3JJc2J6TmYyN1pmRFBxS19LNWZROU1YMTc0M1ZVd2hDcFJmamU1ejdoNUF4SjU2Q3dNdjFjUFFSY2VSQkRNNlZYal9OSzNUYldnbEJ4M2J6ek9qM2lkQ0lrUjY5Qk1qQmlGQVNKemtFU2gtY05qSmhwT1psYWtQSjFtem9wUEtnRzJCQ0ZBdW5heTNzTG4zbzd1YkRi?oc=5",
+        "title": "New Texas DPS Rules Formalize Power Outage, Active Shooter Alerts",
         "official": false,
         "forYou": ""
       },
@@ -426,38 +460,8 @@
         "title": "25-second match: Italian football team ordered to travel over 400 kms round trip just to play final secon",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-26T08:58:07.000Z",
-        "cat": "disaster",
-        "sev": 3,
-        "source": "GDACS",
-        "url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ",
-        "title": "Earthquake in China (Orange alert)",
-        "official": true,
-        "forYou": "If you have family in the area, check in. Review your own evacuation plan."
-      },
-      {
-        "at": "2026-12-26T06:27:51.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "WIC News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUFFVGhRNEhyQVlyY3NCZjU0VDRHTkZ2aHdSYmNZX3hkQWVMbk5XaHJnMnBvSHNoVElveVQ0TVdJcURjUl8xY3pHSGROVWFsTjZGTTNSZGdSQUJDWmtPUFozOThpa1hlTG15VkhGQ2tMTW0tMTRmVkw2RG5najF6cTYxR3Jza3B4M19yWGtVbFNfXzRONkhMUGUwWDBGVUN2UDZDalFyb3c?oc=5",
-        "title": "Fire at Guyana’s Anna Regina power station leaves thousands without electricity",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T03:14:40.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "BusinessToday Malaysia",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHl6dENtNDR1VHZvMlJrOWdDNlBOcTRLZGZROU44NTlSdHNib1hpblBJZVNRT1Etb29Bc1U1TDFheUZJRlhBWm9ObnVwOTVXa1VlbThwMTZ5QVg4ajVGdTRqQnlHT2FHbUlWRVZsbU16eUlGSGhrS2NVZjI1cmtBV3R3SGpwUzkxRFItTUZhcjV3V2duQktrTkdwSmhTU2VyY1FnWExvdzQtY0FST1BrLTRn?oc=5",
-        "title": "US Navy Warship Spotted Off Cuba As Fears Of Military Strike Mounts",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-28T03:27:58.745Z"
+    "updatedAt": "2026-12-28T12:36:36.469Z"
   }
 }
