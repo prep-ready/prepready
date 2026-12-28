@@ -4,6 +4,26 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-28T13:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-153756/",
+        "title": "Podatności w oprogramowaniu Invoice Ninja",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-28T12:15:06.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2xZelhndnNGcV9PYXBQc3hqU2lMV2stZFQyTEN0ZVJNc3VxTS0waGZZSXozc1duanh6SXREZkRaNGJ6VnJkNFlqNnNtR1BsYjVQUEFacUlOYzVzVDBlbkZlZ1dUdUNlcFFnWkNjVFFieDdZbFlnNnprNWpoQ0dNN1VKY3V1bUZ2NFVHblllTkl1OUxZUGRjTE82c2g4RW1abjFad0tRZGhPejIwYWc?oc=5",
+        "title": "Główny Inspektor Sanitarny o aktualnej sytuacji epidemiologicznej w kraju",
+        "official": true,
+        "forYou": "Zwykle bez działań. Sprawdź apteczkę i daty ważności leków."
+      },
+      {
         "at": "2026-12-28T11:26:00.000Z",
         "cat": "weather",
         "sev": 2,
@@ -226,48 +246,60 @@
         "title": "Sieć zalały plotki o skażeniu pod Hrubieszowem. Prokuratura mówi, jak jest naprawdę",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-27T12:27:18.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV09xTDNmbGZ1TGd2dW9MRnBYeU9VQ3BJQVJUeHFfQWdPeEU2VTZqdllKUlBsUjItLUIyZ2VZSVRQTG9NTC1sQlRSQ1dzWVFCN3pObUVFbENhRkd2NDc3TF9PV0NNenA4cUIzaExIUjhoRDVTeHVmRHBlNGlDV2lnenktU1I0N1dFOE1ZR0hlWlhPY1NyX3VKaG9EMk5GRDhTUGIyMkc3YlhQYXZMb3FB?oc=5",
-        "title": "Mieszka kilka kilometrów od miejsca upadku drona. Świadek nie kryje strachu. \"Nie jesteśmy przygotowani\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-27T12:11:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzN0d2FUaEdRUDBXbndaU09HRnh5SFZNYVBzd1RjRGw5NHdYbVdzNjNlMWZfZG9VRHhCS2ZWVU5OM2l4dXpuekhYU1ZNQU9QNWdnRVRmWTNsS1NzNUliYm5RbFpsekNobnhzMDFEampvbVEwMGlSd29ydklfeTFSb0dUQzhxZ1p3X1F0R3k5ZUVuNnpsUEdoTmdVMVR2WjJzX01vMDM2X21ieUFCZWpiMXBB?oc=5",
-        "title": "Niebezpieczne znalezisko w garażach w Toruniu. Ewakuacja mieszkańców i akcja saperów",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
       }
     ],
-    "updatedAt": "2026-12-28T12:34:26.178Z"
+    "updatedAt": "2026-12-28T23:04:23.248Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-28T12:04:00.000Z",
+        "at": "2026-12-28T22:28:00.000Z",
         "cat": "security",
         "sev": 2,
         "source": "NBC News",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
         "title": "U.S. launches military strike on Cuba",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T22:22:22.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Around Prague",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0dmYUp0QUU4NDFHSXJrVW5TeElHUzBfeW0xRWw5ekExV3JQS3dfZmZib05jSnRqNktMTzc3UFZXUFV6WXBMVG81bldSQ09jWmZCczVJRTgxSEFwSG5OYnpVZF8zRzF3eTdJaDA0MldfRVVjb0g3NERxdUlaVThvWEkyZEVNaG4yZGdsQVhJRFBfV1Ezakc2MzlmTDRza2N3UjhPbHNKbEFuR0N5Nm9wWFdvTkhaNWtLSEFF?oc=5",
+        "title": "What Britain’s Rising Cyberattack Threat Means for Power, Ports and Households",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T21:21:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T20:35:52.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Breitbart",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGExbTNIZFdnVTliOXVQM3J5cTUtVGM5bHZNT1pqWlFGWnNuTXA0LVlSZVVLdVF3cnlTN3BOZFJMLTQzU1NHOU1jWnBtT2hVdDJQR3FEV0YyMzZXTGVBU3RmS2xrc0JiMzBzSDJXNWVTQW55RTJ1ZVF6Q1N5OHJDdlNmV0V1QS1JTE8zUU10RU0xLVA2QmtYRFRvMUM?oc=5",
+        "title": "President Trump Outlines Case for Missile Strike in Cuba",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-28T20:29:21.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "France 24",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDZ4dUpJYjIxcUgtMUM2OXlxbTYzZ2NHX2FlVlJFTDBJYWdWYUd3V1BWYkxiV1pZQWh5TVVKQWxfU0piam9CZjFlYkp1U1JjQ2d2ZUVfR1FqR2lHdHhJU2NkaFpHVU1XcnVvQUpHX2RfaC1rRnBiREJvaGVPTE5GVnhMLUZEcWJDd1JOekRDSHZVT3pFS2RKTzE4VWJxOEZOck5JYkhGbzlRNk9yTWY1aVdEZXM5cktKcVJmbURjSGpyMm54eGd4dk9n?oc=5",
+        "title": "Strikes on Cuba met with scattered support but widespread doubt in the United States",
         "official": false,
         "forYou": ""
       },
@@ -420,48 +452,8 @@
         "title": "What the Nor’easter Means for Inland Residents: Heavy Snow, High Winds and Power Outage Risk",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-26T21:26:51.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Australian",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnJ2WF96TGNKY1B1WEpTMDNEM2Yzb3Y3b3RFQW9ST0JNTFRFOXVvWVpFb0xORXl6Z2JiQk1RQW9taUo4Y2g5YkZFVUFmbkVWa0ZGOEQwYnBQX3BMMjhFSlRpQlFGYlRMcW9oVFk4Rk14VFl1UHhEUEZXdDk4VmdJeU5HNE5LeGM0RE1OR1RwZ3NFTE1FdFdKRE45cmRENk5VV3NpdnlUeFhDTFFnamJrYnZOa2h1VFlBN1NiSHNOT083dw?oc=5",
-        "title": "Houthi missile strike kills two in Saudi capital",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T19:42:19.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-        "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T18:41:26.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Havana Times",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWi1VQkh1U19DQUxqeGRrRkVzS24wWWpHOV92LUVoNVd1WVNCLVpMNGU0QWwteVNzLWZwLVNPc0pnNUEwWGh0R1A3WVRoR1VfZWFZeDNjcU5PSWFEamw3bkZXeU9KRm1uM1QxOU5zWXhfUGg3TTVtb3FFUzlmRFVHRWhROXdRSDM2SUF0UngyX2dRaGlsdTU2SlNZNnVUdVE?oc=5",
-        "title": "Six Year-End Things Cubans Won’t Have in 2026",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-26T16:03:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPWW1QS0pPUVltUE9WUzRzZTNITWVNSlNoMTBic1VuLXNpNkN0M3JqZzVhSlk2SGNrOXljRWV1QTcwN0RFOTVvWVdMXzJrazMybGV2dWVnd01tekhrdnVwVmtselhBQU9udGNBcUNaZG96Mi1XV3QxZDRvaFRNNDY2Qk04cEh2dmNQNU9uSmhINDA5NVVJZEQwZll5REpxcjhydEUyM1RkMWx5TWZCeElsaW9nQzlhVVN4SWs1Umgxb3Y5c1ZnZDR5M2p5MU8wSlVmalBNdmU5ZWtCd0dGTnhKRWg3Z0VKR3dYdF9DRHBDNnVuNUMzRURQY1FJSG5VOWhKRk9mTjRpOHFCQTc1YnFNejBIc01uMlRzTUJNUldMSTBaaUM3YXd0VVo1eDQtNG1GYVBOM0M0NTBUQdIBvwJBVV95cUxPamdNa0ktcTViRVViM2ZqczJrVUR5S2VoeEpLRUpweTdjN0xfQWxwSVNyeC1XaW85Q3hrQU9WNk1xZ0QzMzBRN2VwT0ZPUHBtYWtNRjFGR3o3M1dzdWYzVkNhZTJhb2EzT1cyeHdYdVFIWFRwQW9VVVZKa1R0RmlZanpseUl6Y08yaFY2NXh0MC1IRktYSnBYS3d2YnNvMUFoaW5ER3lJc2FnZXU3TXEtN2NfRldxMnFmaFlibUd2X1E5UzF1bjhvT2FLSFJuanJKWTBNS2g2UDRXTzFIU3pOaVF5anFxVWZlN1JReFhURXYxREVBSV9TVjljSDRhZWFTdXZrRk1uTUpWN2tNVDh1NUxPdDdlMnBWeGRVbllmc0Q0c2x4NThEQ2ZCa0pSX1hpNVFhbG54d2FmRnlpRF80?oc=5",
-        "title": "25-second match: Italian football team ordered to travel over 400 kms round trip just to play final secon",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-28T12:36:36.469Z"
+    "updatedAt": "2026-12-28T23:06:10.179Z"
   }
 }
