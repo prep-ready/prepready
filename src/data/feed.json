@@ -4,6 +4,40 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-29T17:25:55.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "wroclaw.wyborcza.pl",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUt5YzRPOHk3TlBDVUVaMEVVWkQ3dE9Mcm00VXlOZm1JeXFiWWxlYWlKM1ZsSU9IZXJKaVRqakpWbDVqQzhUM0hFRklZRmR6MGFaUUVBNTk1QjI5OWRwNU5mckp2cktCZ3d2cC1acXdqdjhYUjNCazhGUnpOQVVDVXgxWGpKNk9yUEJUbHZQZWQ0VXJfMDdjWHRXVGZCV0RkRWROVmg2cmlkZlFvR1l0S2dCRDhnUUxwZjYw?oc=5",
+        "title": "Jutro na Wyborcza.pl: Jak rosyjski wywiad chciał skompromitować Wojsko Polskie i prezydenta RP",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T14:32:33.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmFmQ1N0VUJmVndqUDlzVzZKR3BzSlh4MVJ5ejVaS2NjRllRNlRWMmQ2SjFOSG83ZHhUUXRocVV2VUVvb1p0UzFFVUVpTG9NR29TLU9YQUdmOFJZMy1pMlFTd1NMRGh0VmdfbzF6UUloRXZkaTR2Q3ZBNzN3cV9uOUpMT0hpRzNXSFJQV3l6bENVSTFWaXdBNTZ0cFJUS05SMjZEQTE1Mm9COVBydlZOamx3?oc=5",
+        "title": "Putin wypiera się rosyjskiego drona. Jest reakcja polskiej prokuratury",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-29T14:19:39.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3VpS0trcUZxM0VQU2tBcHhPcVZ5NjllZWNnTjVaNVVxQ2lrTnhOV01TMlN5ZVYyN3R5SEFCYTRGUXNOUE9GTmJJTHpjNklyTzZ1UndpV0lDeWw1d1Y2a01QeFFMQzM3a0ZFMjd3QkVUdEExTUlUcXBWbEtBM2ROWXdWenNxbUNVeHQ3RGsyT3hMR2t0dHFNTm1obw?oc=5",
+        "title": "Polska reaguje na kłamstwa Putina. Zdjęcia jako dowód",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-29T13:53:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -204,58 +238,40 @@
         "title": "Paweł Kowal, Mykoła Kniażycki, Jerzy Marek Nowakowski",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-28T00:09:56.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEQ5Mjk5TnBWSDUwZjdicXdQd1VPOWx2WWpRVDFWX0tOSVJvcTEtWGhrOGpDYU0zdkwxLXdRUFNJenNqbDA0eFE1SjBpMWFxNDByeWd5aFQ0S2EzeWRYUlVEbmJLdUNBbW13ZlBBZTFsd2hST2MwMTA5Vi1NN281bmxxd0U0MFJNb2lLYW9aVGZiY2QtdkNpcWRWQWFGREhGaVRpdEp5Slg5QQ?oc=5",
-        "title": "Gen. Samol krytykuje wojsko po wlocie drona. Jest riposta dowódcy",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-27T21:04:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZi1GMExlNHlzU3JKd0ZMQVlTOEd0bmstZ0RrdklPcW9mRWhyNTNqUnN5SHBELXJYQ29wMEJqeDVud0twRTdiQk16T1JIV1h3NmhOaEM4R1g1bzJwVDBtRW9qUFFKTHd6ZHl6NlRHdFJjSjI4SGlma0VPa1RyYm1MOENST0U2cXZkUDZaTC1WWWlORk1QSVplbEF0ZzhYRENIOGtSWWNNY1o2OFRWaHo4a1ctM045LU42ZFM4WXBBUjhEQQ?oc=5",
-        "title": "Rosjanie zauważyli samolot NATO na granicy Polski z Ukrainą. Przyznają, że to rzadkie",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T20:31:50.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHJBckxkM3lWXzVLcFJXTm5Mb0VMN1ZuRjA1YjlReHRIVExlbUpMazRoWlZLRFlfVklyako5b09JLVFQMVF0bnNwb1BPdTdydEQ0Y0tYWlZ0S1JocUs0RFpnM2ZkeHpWZFB4Ukg1a3p2U2hBV2Rxck5mZGtJNThOVEJseHAzSzkzcXhPNHFIYWNKMmlWU25GLTBpRUg4OGZrcGE3U3E3OXV6aGVwSlE?oc=5",
-        "title": "\"Nie pozostanie bez odpowiedzi\". Radosław Sikorski zapowiada po incydencie z dronem",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       }
     ],
-    "updatedAt": "2026-12-29T14:02:27.293Z"
+    "updatedAt": "2026-12-29T21:39:23.918Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-29T13:04:20.000Z",
+        "at": "2026-12-29T19:48:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WVLT",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUtWbGZkeTZvd1UyWkIxMGdPeDJwbUxNUWdTd2ZtMWVKUVpGLUxFWkNKTVJIdzRUZHFzalV6UEdUN2M3SnJDem1UZExjcVc4d1NzYXMwczZtR1dWVVpvYjhZdnVWdWVUMzJnbGtJZHNsQWk5aVh0NjJobWpQMEpUUE1RQ1Qzb2ZZZUl6ektxb3d6MWdxT0JOMmszaVUwMVQ3SUJabA?oc=5",
+        "title": "Two more patients sue East Tennessee hospital over alleged data breach",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T18:59:16.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Electric Choice",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OERMckppMnFvX2ZmUnJLVHZWQk1jbm54YjVzcmZsNE9PUEp0ZW9ZWFhDSjVfQy1GNTdxd0YzTkctZGlyZ0Q5YWhTbWlDZ2FMRU9oM2Znd21QdWlaeHJwVFdDZw?oc=5",
+        "title": "Washington, D.C. Power Outages — 10 Without Power",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T16:51:25.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
-        "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - ABC News",
+        "source": "South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUh1ZDRIZEVHWlVLU0FJRXBRVmhoWklPbEJfbFh4RVptN2FUdEdfSTJHWWp0blBadkY4R1JFOXoyQVBCMFpiQVVoS293amZ1ZE1sZzBnbDFUSWZabk5GaVN1NzRXVS11WDN6RkxwUlJldzBZeWNRSVYzNGpGeGhadVhkdE5Ob1g4MmVkZFRrMHlxMUZvSUhiN1ZFdEFHSDRuYVFreUZtT04tSnp5V3BYa2ZTOFRLYXlJLUZHeUp2NS1GUVdLZHBsTWJnMDNzZl9CVzNIatIB1AFBVV95cUxPMUdXR2hqUXE1cTk2N0d1aGtwU0gxYUltWWpnVzVrb3pESktxV282dUdEQ0dMSncteVFQV3h0VEo5UG5iV1JKQ0l5M0JGWHJZZEtvOUVpN2J0VHh2Mk4xRGx3TWJISHRBdmJOaDM2dVp6SUdxSWRCa0xIZmliY0VLc3hVa2sxeUhpRXg0di1aRWFvM0lvTFE4VlFGaUdWQmt0bnpnZFZyQkJWc3ctUG9EWXhCWDFsRml0c2R4ejM0TF83MzhjSUIwUHo5ZkRiY1lmNEJtMQ?oc=5",
+        "title": "Russia and Ukraine to swap POWs as Kyiv warns of missile strike before ceasefire",
         "official": false,
         "forYou": ""
       },
@@ -428,28 +444,8 @@
         "title": "Will increased cyber attacks encourage more use of cash?",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-27T11:40:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "ClashReport",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHBUOFB1czBPOVJ3aEJ6N2REVFE5UDZqRm1Gd2JRLUNhbE14R1FQaE5ZQ0ZUeHdyMjJhcUZqTDctRjB6bWs1cDROSEtJQUVvdzFXcDJmZUFjelNCelMzck1WNXpkSFpSV1ppMy1tcWxEcjI1TFdZSkRZZ2h6NFdHZC16LWhFWVZub2dNT2RQeHp2cEZDVlFsX044RHlVdk1wUmt1MFpIMUF5cTlYbkFjNkVhbDRBRERqcjJLOThrcmF1WUxiQ2xr?oc=5",
-        "title": "Ukraine FP-7 Strike Hits Iskander Parts Plant in Karachev, Bryansk",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T06:20:39.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Kashmir Dot Com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWNCMFEzeFdycWZtSElxZ182czRreXJZSVZaRk9jWXpiZUtDSmhiRXBaRHZrRDd1Q0NmS0pJTlNVcmJ3cEpONzhXTmhWQ2hIRE1iQ2lwWXBfUVFLVVIyaWZad1VkUmQ2b1B6d0tkbFluVFo3V3piQlA5ZktQZUlDWmU1NGU1dzktblJxS3pYSVoyS29JTkVnZWpkaktqOTdTQTVMNUpGcldpSlA3ak8zOHBqM3dvQ05lMllJZm1mYw?oc=5",
-        "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-29T14:04:30.938Z"
+    "updatedAt": "2026-12-29T21:41:33.885Z"
   }
 }
