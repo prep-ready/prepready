@@ -4,6 +4,88 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-29T13:53:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polska Zbrojna",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenlaLXM4RkVlVTJBX3ByVF9OZ3NVZkJkVTBNT2tJbzFUc0l4ZDNsRmpoU3J6SHZieTNZOEZMaWVCNERXVkFxNDIzbWc3RzhaOFY4amlYTzNWazV1ZVZvOFJSVWtaNVdtT1VxXzNuZy1IWXdlckN2emRHLUJ3WWozd0dPaVFHTlNjc21ndUhpdDdZa3hBb0t4VW1wTXphYU44bVE?oc=5",
+        "title": "Wojsko kupiło radary PCL. Wzmocnią ochronę wschodniej granicy kraju",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T12:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-133670/",
+        "title": "Podatności w oprogramowaniu Windu CMS",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-29T12:21:14.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQck93aGJmZ202ZEtfRTd4T21RYmk4cUJmTnZ4SnRnM0NZTl9WLWt6NU54bWZacWF3UGFNWWVUM2kwX1J0bzJWeG04TjZkOGpYVmF1bjU5a1JTUjNrMmRmX1dZalJieVdWRXNHQjRGRkZ2emVjR3lFanFuZDBrMzR6TWZlU2NUdTdnQkRSX0ZmZURuZ2hSVmM5eWxn?oc=5",
+        "title": "Tusk: amerykańska baza w Polsce mogłaby powstać już jutro",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T11:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-113586/",
+        "title": "Podatności w oprogramowaniu REDCap",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
+        "at": "2026-12-28T19:44:29.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFJlN1luMDJkNERxWXFlRUExYzN3RDY1eDNYVlUxT1hXOGl3REczcVNpWVNsQk9Wc0pVa2xCUGRKTHhPa0JPTkhtbFl3dHczdVJKczh4b19zNmtaaU1LVFdzbWNNZ0RYMGxiRktwbWJQU3NTLUtRUU5TT1M0RlBGYkJ0cnBNVHJtZ0poTmw1MGZRV2xTSjBqdm0wYw?oc=5",
+        "title": "Alert RCB dla Lubelszczyzny odwołany. Nowe informacje",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-28T19:37:41.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdjFBZklCeFZ6M2w1dFF3cy1yZWR5Y1FadkFlWmRTenpHOXVEY0JWYWI4Q3M4My1jSFFCT093d0FBMGNabC1zdVpMLUhPUi1DZVQ4RXIzRUVrVDJVOGs3QTRLeWFJbG5Wd2dmRE5qN0IxTVZEM0QxMDdEa0pGaTRwT2ZZaGgtLU9hWHVaendiUVBMcU9Rc3NEdk5zX3ZWY0IzX29LOTJn?oc=5",
+        "title": "Alert RCB dla woj. lubelskiego. Te obszary objęto ostrzeżeniem",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-28T18:00:00.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "RMF24",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHF0LXN1d2ZOTUJDczYwcllRMW9XcXl6dW14X29QLU9zekRSXzliWmNBVkU2Q2tXamlwZmdzUXoxVU1McTJxS3pKbjVVZFBDQlQxTUE2aGtNTHVySkt4SDkwUXJWOVhJeXh2SGlvLU5oaU9RLVljQ051UVMyNUs2dER3VEJfa0prSXF0WkU1TnlpQlFGTDM1dkdYQ0NaNXlqNFhDbXByQVJKVW0yeHV1SmZFMUs?oc=5",
+        "title": "Alert RCB dla mieszkańców części Lubelszczyzny. „Brak zagrożenia na terenie Polski”",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
         "at": "2026-12-28T13:55:00.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -64,20 +146,6 @@
         "source": "RMF24",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVQNEk3N2p1RTM2UlVYNnNqVzg0TmRzZWVTZzB6S0l4QWVVV1VhU2M5UU9kTXB3Rk53WGh6OURSLXYwODFSVFQwVmkwd09VM2UtanRXR2NTX3J2MkNWc21keThGX25xaVUxMkVycUlLVzg3ck5tNnBPTERhakRHVVZLZHFDU3BQOUQ0SUJJa2R4ZXhaNlFTdTVOQjNqeEdnTUFQNGVYYnd6M1E?oc=5",
         "title": "Rosyjski atak powietrzny na Ukrainę. Rozesłano alert RCB",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-28T10:38:58.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNak1NSFZON2RDOHBwRXlsekVtQzhLY0NhR1RqcUdoV3JrNUc1VHhPWEM3S29LMVNJNHM2cVhUTldnTmpuQzZiU2prTDM0VndFbEgwdW5mRDlsQ1JGUkM5cU8wTlNkZXp5QVI2NXh1MTFEaTE4Z1V1RmhScnhoSy0xQk9fdTdsWWoxbGVfd2pQNGtmZlZpQjdqUzFBR1RwVlA2UHdkX0NyRzhDbjh1OFo0cDdlNmZySWxDZVNOSjM5TmM5cjN0VVE?oc=5",
-        "title": "Alert RCB odwołany. \"Brak zagrożenia na terenie Polski\"",
         "official": false,
         "forYou": "",
         "guide": {
@@ -174,102 +242,40 @@
           "href": "/pl/mapa-schronow/",
           "label": "Mapa schronów"
         }
-      },
-      {
-        "at": "2026-12-27T18:12:20.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "OKO.press",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVnlaNnRuYkZ5NkVWTVlFLUc1OVlPRUphM09PQnhFdFUySlVydEdFZXA3eGhmdUpoRGxxWHhha3BSSlNpdW9ka0pBYjIyYnBDam1kTkV6Q2FtRVdNaFR6UmNTcWRmbG1seVVmQzE0RzlacXF2OGc?oc=5",
-        "title": "Rosyjski dron nad Polską: przypadek czy prowokacja? Śledczy badają miejsce upadku",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-27T17:28:11.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSm1PUVBRbXk2UVp4U0NLemlObzZTd3ZUY0NxMnl4R3BTVXpoQW1fTml4UFdZNGd6b3BwTFRyYjlFeVlkdWtTWUJnMWF1R0g1d1U4bVlZYi1yMjhZT3JOT2Myal9Yb2NRVzh1QW1lTTlEVkVybUVCazE3UndhOVJURk90ZVNQTVRKT2RPTVlITFJualgtdi0zSkFCTXpRYUc3MUlWd2pNOVFpblFZRGtRQ1VPVWQ?oc=5",
-        "title": "\"Fala uderzeń\" bezpośrednio przy granicy z Polską. Dowództwo uzasadnia serię alertów",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T16:50:51.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUHNZVnJORklRUEpoWXNhXzNwTHFsd0thcGpzWG5MWmNiczRoVkhRZmRXZnRTTnFVRmtPNWVtVE5hLXBndWk5Vkk5ekw5NkxjN3ZBVmZYZUNtQmEzaGFGRXJJeWpvUjJTWVBWRW1od09PSHdEcVhOaU9HYi05cDh0eG9NUnlLeWdoTHlHNUprZ3hlN1B5b3hGMkk0ZXhGdjdTcXV4d3B2NFlpZjNXeThndk9hdw?oc=5",
-        "title": "Tragedia na trasie Gdynia-Hel. Nie żyje mężczyzna, ewakuowano 80 pasażerów pociągu",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T15:56:16.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTzBwSzZsRkxzeGdKaDBFRkVzTGZaUTZyWUJTTF9UTXFTZEVVTkphbHcxaTRfYzFpZ1NWTXZ0UFczNVNXejZqZHc3MnM4YktKMXZ1UG5MOEtkV0pjS3JLeEt5NEt4WnVKVE9Ja01xQ241UERlZ0FNU25XMGtucUEtN2VOdGJTOF9FRnNjc1ZVM21hd09vVGllenlWMFBBS2RBbmZneQ?oc=5",
-        "title": "Śmiertelne potrącenie na trasie do Helu. Ewakuacja pasażerów",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-27T15:44:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1F1VE9kWWpVbHR2VW8zZXNkc3hyd0JBOHNLVTgwTmhmeEJ5SVZVb2ZFY3d6cjlOVVctb2FveU9UeWNOZEx5S09leXZSUXVWdkd2ZXNEWXJhaHhxME1HZVhNbHZYQ19XX0JsWFE2Nlp6OFFCaDNvVGVUdG1MSTJQaERGM0JRdFZrNXpKSmxJTWRJQkpmWTREYm1mOXRHTC1lNkl3Wlhkbnp1MHVnQWRzUXlIeTJ1UVBhR3c?oc=5",
-        "title": "„Zagrożenie atakiem z powietrza”. Alert RCB dla mieszkańców dwóch województw",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-27T13:26:38.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRzVOUkZFOHlIQVVKQTRVVGF1LXZpZmc5N05NMkpZX2Q3SkQ0eFlfRnl4VmpwMmxpaVBjeXdXSU85U2ROLTRBc0lOVllzS0pGV2s3VlMxVktCME9lSHR1cVNEWkxpbHM3OV9NLXhBb203RTdFeXlhbF8yX0NPMVNzY0plYTVMa1hsUDdiX0pSUjFldkFKcWxIdElGalRvNk0wT2hRdlpmN3pCeGVBcXNLeEJlSkRsYU5Da1BvU3lFSEk?oc=5",
-        "title": "Sieć zalały plotki o skażeniu pod Hrubieszowem. Prokuratura mówi, jak jest naprawdę",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-29T05:02:18.263Z"
+    "updatedAt": "2026-12-29T14:02:27.293Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-29T04:10:00.000Z",
+        "at": "2026-12-29T13:04:20.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Yahoo News UK",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45N3d5azBXN1NWVVRXQWJaYkpfa092OVNETmpMT04zeWR0VVRyMlZiR0dGRk1BcVNZdVZVZ1A1ZEk0RThDN05qekw5amUtZmtuYWZOQWV6blc2ZU1PWEJCTENRdFNEQWVWUnEyVG8ySDNPbm5VMHVOaFZHVHI?oc=5",
-        "title": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTNOYmo5YnY3NXlDMVgyanJTMFFOTkxpMkM2TmpDWEo3bWNVR1Vtc1RsRzB2SEZGcWJ1VmNaT1I4cVNUZWFLZ0d0Si1DSE1uMVVoRkIyMGdaM2hqN0NRa2lScTFVOUlLcXk5SUV0eXdGeERId09ZdFpBUkM2S1F0VUNfcTc3dW03VHlISzd6WUQxTmVndlUwS1RLV045UUXSAaQBQVVfeXFMUGRwRzl0YzM0X1BCZnJNQVNxTURnYWtzMGFhOFlZODlmV3UxeEpyeDRheS1KZlpHbnpWdEpHLVRyaFM0dUxuZnFhakhPeUdra0tocjBoNktDX3Noa3lLNEh3U0JzQ0xkUS1ZNTFsc00tYThZc19WbmZ3VUxhWGlDYWxmT1JhQVhwLU1iaWl3RU1TTTJ5WnNKREdnMnQ2cDVzaURJM3k?oc=5",
+        "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - ABC News",
         "official": false,
         "forYou": ""
       },
       {
-        "at": "2026-12-29T03:36:43.000Z",
+        "at": "2026-12-29T11:44:11.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbERuQXZUZUZtZF9ydnlTM2ZyVVJnZ1RKeDYwWVVmNjNGTzdkY1oyd2dlbEtIdHVUUzRaZlY0OUF3cUROakVGbmh1X2g4SG92SEwyOTc0N3MwdXhGLXNRWEtrRDlGcHFpZV9wbHllalN2OENwZGU5czlGWVpUVHNEczJremdGWkozZUhUX3htTUdtWTRuNlhkSlA5OVhWUEU1OElIeHQ1Vm9RUmhoaUU3bXdDX3JJM2V4ZWQ4c3VETk91eWtuLVg5QVdWQVN6Zk9uVlRpX1NMMXdydFBMZTJWc1hIakVmdEZNdnVDcGJtV1FUTlR0Z1VhNU9tMUFZNF94UFBXZFc0YTVEdTZzakVTTEx2UlBUMnd1NDA1RjgxeTZ5dm9IRVZDLWxQaXFmdkZ2Y2RUTlRZdWItYzBETy1sbkRmM2d1MmFDaWNYN3pqWmMySFZpQkdKSF9VeTd4cjdsNEE?oc=5",
+        "title": "Nate Silver says Congress must ‘curb the powers’ of Trump after Cuba strikes, calling the president’s behavior ‘increasingly irrational, erratic, and selfish’ compared with his first term",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T11:41:37.000Z",
         "cat": "cyber",
         "sev": 2,
-        "source": "CyberSecurityNews",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1bUJtQ25iM1lMNjQ2TUpwTDdyS0RPeWc3UExsWndQTmMyT1hqY1VjRTdWcjJ5V2JGSDRRQXRKUk5ScGY4Mi1VUTZUQ1VyRjlRa2ppLU9ZcTJXdE8tQzlwbFpQMUkwLUUzcWFrNHcxUkzSAXZBVV95cUxPb0Q3Zkx1ZkJoSVlsOGYwX3dueDNYS2dnU01qVHpsOEtaRnlsWGk5TzdQZTI0bGY5dEJEdzgwT2NBRWlQVGhPV2hUNlhGaWpiNnJsbmgwdkJlYXdzaGxPdHRuLTRPSTljbXdfRHZHOFlPaks3cEtn?oc=5",
-        "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+        "source": "The 420.in",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1FORUp6aGdtazNlWGlFUXREam1DY2t5eTB2bDBOdU9nM1gwYnFyQi1tY0RTemItOVR0NzIxOHFkQlMwdUdGRG5md3hPLXRzb05rcWpxSVhqQ2RIcmpMUExfVkp3TmVFQlNVYzBsamxiRFl5RE5OSWNwejFSLVc3bVNTb252QlU3RFZNbGpfc1h6dk9rcWdGeTczS2VZTWEydWYxQkR0a0FvUWxL?oc=5",
+        "title": "IHH Healthcare Restricts Online Access at Four Singapore Hospitals Amid Cyberattack Surge",
         "official": false,
         "forYou": ""
       },
@@ -320,16 +326,6 @@
         "source": "AP News",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
         "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-28T20:35:52.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Breitbart",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGExbTNIZFdnVTliOXVQM3J5cTUtVGM5bHZNT1pqWlFGWnNuTXA0LVlSZVVLdVF3cnlTN3BOZFJMLTQzU1NHOU1jWnBtT2hVdDJQR3FEV0YyMzZXTGVBU3RmS2xrc0JiMzBzSDJXNWVTQW55RTJ1ZVF6Q1N5OHJDdlNmV0V1QS1JTE8zUU10RU0xLVA2QmtYRFRvMUM?oc=5",
-        "title": "President Trump Outlines Case for Missile Strike in Cuba",
         "official": false,
         "forYou": ""
       },
@@ -454,6 +450,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-29T05:04:21.946Z"
+    "updatedAt": "2026-12-29T14:04:30.938Z"
   }
 }

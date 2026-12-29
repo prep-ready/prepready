@@ -1,16 +1,16 @@
 {
   "fx": {
     "eur": {
-      "value": 4.4261,
-      "date": "2026-12-28",
-      "prev": 4.4388,
-      "week": 4.4595
+      "value": 4.4313,
+      "date": "2026-12-29",
+      "prev": 4.4261,
+      "week": 4.4677
     },
     "usd": {
-      "value": 4.1433,
-      "date": "2026-12-28",
-      "prev": 4.1542,
-      "week": 4.1515
+      "value": 4.1538,
+      "date": "2026-12-29",
+      "prev": 4.1433,
+      "week": 4.167
     },
     "source": "NBP"
   },
@@ -84,12 +84,12 @@
       },
       {
         "date": "2026-12-29",
-        "pb95": 5.8,
-        "on": 6.71,
+        "pb95": 5.81,
+        "on": 6.72,
         "lpg": 3.75
       }
     ],
     "source": "Komisja Europejska, Weekly Oil Bulletin (ceny z podatkami, przeliczone kursem NBP)"
   },
-  "updatedAt": "2026-12-29T05:04:23.121Z"
+  "updatedAt": "2026-12-29T14:04:32.181Z"
 }
