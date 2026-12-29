@@ -248,18 +248,58 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-28T23:04:23.248Z"
+    "updatedAt": "2026-12-29T05:02:18.263Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-28T22:28:00.000Z",
+        "at": "2026-12-29T04:10:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Yahoo News UK",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45N3d5azBXN1NWVVRXQWJaYkpfa092OVNETmpMT04zeWR0VVRyMlZiR0dGRk1BcVNZdVZVZ1A1ZEk0RThDN05qekw5amUtZmtuYWZOQWV6blc2ZU1PWEJCTENRdFNEQWVWUnEyVG8ySDNPbm5VMHVOaFZHVHI?oc=5",
+        "title": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T03:36:43.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CyberSecurityNews",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1bUJtQ25iM1lMNjQ2TUpwTDdyS0RPeWc3UExsWndQTmMyT1hqY1VjRTdWcjJ5V2JGSDRRQXRKUk5ScGY4Mi1VUTZUQ1VyRjlRa2ppLU9ZcTJXdE8tQzlwbFpQMUkwLUUzcWFrNHcxUkzSAXZBVV95cUxPb0Q3Zkx1ZkJoSVlsOGYwX3dueDNYS2dnU01qVHpsOEtaRnlsWGk5TzdQZTI0bGY5dEJEdzgwT2NBRWlQVGhPV2hUNlhGaWpiNnJsbmgwdkJlYXdzaGxPdHRuLTRPSTljbXdfRHZHOFlPaks3cEtn?oc=5",
+        "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T03:24:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+        "title": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T02:46:00.000Z",
         "cat": "security",
         "sev": 2,
         "source": "NBC News",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
         "title": "U.S. launches military strike on Cuba",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T02:12:02.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "KLBK | KAMC | EverythingLubbock.com",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3lLdG9YUGJUV1dBRE5OeFpzUkl4WEJQVVZSbzlleHNFeWN6WVZxVWY0c3JxS0lKRHlQZ2l5THhaS2JDWG9Za0Q2M21ValNGNG1mWFdEbXZqcExvZHNBMnJYYXBDWVpNWGN2RmNmLVJqNU91NE5iVkYtTXZndWlWVFVfTXVWQlJqd18xZWJULXpFMjVCZlNLeDRDbDlBOG5ZQzFfMNIBqgFBVV95cUxPSXRSTUhmbUVqMHBjLTl6bEwxeV9FY2pJUzlCcS1RRV9XNmhqNVlsR0dXOGlhc1BPVE5VMzVmVFdPMVM1OUJOaEJic1BuYW1teVg0aXQxWkhiU1NaXzcxSHY1Y1lNS0dld1VXV3Jsb3gxZmlBeXJ2U3JvMlptUVp3Qzl2MVFsR0dyV1UwOV9vMHRRSFhNOTZmbEt0OWRjSUpyeV9SbFpIaDZaZw?oc=5",
+        "title": "Lubbock County experiencing widespread power outage",
         "official": false,
         "forYou": ""
       },
@@ -304,16 +344,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-28T11:47:21.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Hindustan Times",
-        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNUnJJWjByWjBOaG9mMUFORzJDLTVYYUFqS2ttNlluV3NTa0NBd0ZHaFdGMmZJNzlwZ01IaXRYSUxYUWFTb2g2S3hRcHNkYlBuLTQzVVVUSGVNUzllM1ZqV2t6S3dWQ3RyV3NfNTc3eG9TS1FXSXVoekJMeFJiMTZya04wVGhOaV9OalVZUERzY1lxeDQyX3VTQ2tiRDYyODFPRi04czcxWVFtWGRZZ3BqckNyUnJjQkdSaER1WUJ5QjZOd0JNTDZ3Z2t4VGZwaWQwQVU5NHZ3aEIxZ0c4aDdCT0ZpdHdZRVNzTW0zTFJ0TTJiRFluSEl5Mk8yQzdzUG1wa09Eb1FXdnN1WGtkMTFObnpCOWdwTTE3dTdNYVcyZ01jb2x0T2Q2VWtZenhVTjTSAbQCQVVfeXFMUFRrdWtIR1Q1NnQyZkFmZ1JUdVlWaHFtUkJaUF9CYlFxWUFleEJVLXpfNzU2YjlMZk1ZU25ETE9JTGFZSkRZN2tkNUctY25TY2tDdUw3clhVMkE4RnN4TjBHUjJtRENlalkzbjFZNzVGZzlKRDZqenE4YTQxNTRJMk43UHhVWnEzY0tFRFdLWTJRLVd3a3dnb1U3OURZeC01cWVSa0pERTBGbTV1enREQ28yUjE1NVlzeHdBNVlWRU5IWlFDc2NsRTEzUjVoZ09XZktzWmtWYUcxS2p1NW9yem9PZlVtSGdIMHNBY0Y0a2NiTXNXbkVQQjZFZUpLRVNMNE5id1M3MlRzaUJjRXRQUFp4SnV6Z1A4WkFmcTRsQmRMdm1INDBBSktMTUlqdFdram9Rc2U?oc=5",
-        "title": "From Hitler's V-2 to Ukraine's FP-7 strike on Russia, how the ballistic missile became the hardest weapon to build | HT Explainers",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-28T11:35:30.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -330,16 +360,6 @@
         "source": "San Angelo LIVE!",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUdWbGt6R2xhN2o0dTZOVWJqSDZvXzRNQ1VOZ3JJc2J6TmYyN1pmRFBxS19LNWZROU1YMTc0M1ZVd2hDcFJmamU1ejdoNUF4SjU2Q3dNdjFjUFFSY2VSQkRNNlZYal9OSzNUYldnbEJ4M2J6ek9qM2lkQ0lrUjY5Qk1qQmlGQVNKemtFU2gtY05qSmhwT1psYWtQSjFtem9wUEtnRzJCQ0ZBdW5heTNzTG4zbzd1YkRi?oc=5",
         "title": "New Texas DPS Rules Formalize Power Outage, Active Shooter Alerts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T23:58:43.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "cedarnews.net",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHo1NEtpLTFHaURtS0FNVjhoNjlzckhvUW1Ua2Uyb0N2WnViWFZURGota3BodEcyal9nbmQ4ckdlTVIzUTdGel9YZ3BwMFRONXExQUIyR2VtZVF1VzlqdmNjeTBzeERIZklDOUpVOE5SLVhBSU1kbTI0Qk5aUXNubnA0ZkR2NjhaZWxfd2hObHQ5SEtPclpITXFpMC1nQ3l0ajZCNEFtcw?oc=5",
-        "title": "Orlando Health Believes Cyberattack That Disrupted Anniston Hospital Is Contained – WEIS",
         "official": false,
         "forYou": ""
       },
@@ -380,16 +400,6 @@
         "source": "EU Perspectives",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
         "title": "Finland air force halts first Russian attack in 82 years",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T18:31:04.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Il Sole 24 ORE",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcUlZMzhVOHlPWDZWYU0wYkVOS21URTlpeFM0ZW5rSDd2aTVrbE5LSU4xdTVuLTlRd2Y0NkRWUHFTS2FjQlRJQ3FLb2ZhRDVpb0tjZkFIVHFUSnh3c2ZWV0NOcUVCbDN2WjdlcVNfZkM3QzlmYTBSQ3JScXdtZFlHYnVyYnpFTmpUZWN4YklBNXpWS0JyZW5QeXpTOWhTMExEUjNEM09TdGtEWG12OGYtQXJCandJamdPVmFwVWVMdmpaU2pVaU53c3lLY0xwY2N4YnBpR2NoSU9vRDgxRDE3Nlp5R2FjTkJzcFZmR3NFN080NEJ1MGdHQ3hn?oc=5",
-        "title": "Latest news on the war in Ukraine. Poland: alert in the east (later lifted) following an air strike. Putin: ‘The sooner we achieve peace, the better’",
         "official": false,
         "forYou": ""
       },
@@ -442,18 +452,8 @@
         "title": "Kashmir reels under massive power outage; 957 of 1,325 feeders affected, north worst hit",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-26T22:28:17.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Around Prague",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWRwWUFNMVhhLUpRSEhFRTZKeGpyQmxUM255OWwzbEtkaWZHU3pRSHhTSGx4ZFZnTHhQcm55NlJHR3JYay1qLVg3Skp0RTd3ZFdFSU83N1RfMkJGWDY5TnBtenJoX1k5d2tyY3pNV2l1amg5NGhtZ21XX3dLWEpLeFFJU3RONV9xa09hYV9zWmoyWUlqMmJtSjJfLWhYQWNTU1llQWtmbTlqUGFLYzRvTnV3?oc=5",
-        "title": "What the Nor’easter Means for Inland Residents: Heavy Snow, High Winds and Power Outage Risk",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-28T23:06:10.179Z"
+    "updatedAt": "2026-12-29T05:04:21.946Z"
   }
 }
