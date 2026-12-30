@@ -4,6 +4,88 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-30T17:17:46.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0tfUnhRSDZJbmZYd1NHcVRMQVFIVkFxN3hnZWdBS1dTcElRRVRXWk5hSWtWRU1rTHllZjNRVTBWQ3pXQTZ4clhxZlVmdVRlZlZtbWFjSkpRTzFlaXVKNWkxaHFaUGcyUVlfMTR2cUpxNEdsNmdTZHhoNHBNOHZuWnhRLWs2ckN3YV9vQVlQcW14SkVRbEZrOVhPWEhsY05BUXE5RWVFbV91emd3Nzh5NE01aVJDLVRhS0hfVGNBU3V5WWFpU2RlTS1lWFlXd1U?oc=5",
+        "title": "Francuski generał o zagrożeniu dla Polski. Chce rozważyć przechwytywanie rakiet nad Ukrainą",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-30T12:56:25.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Defence24",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ1BHZjJfcElDUU4zSHliN0tlUkFyOXAtdFBQT1dsWUFsYjBqNENTcWNoV2FiTDB0U2dnWnZkR1VLc2I4bmZSQnZBWVZFWDdVZ1FRWjJtRDBQaEM0bHRMb09ncnhrVHMtWlBobWhWOGhjRFZYckJHRHhPWk0wYjhtVW1ldnNMZS1rT21NWkFtc24wZTV5cmZWRmhZRm1KWGk5c1lYQTR3?oc=5",
+        "title": "Dronowa rewolucja nabiera tempa. Wojsko kupi części bez przetargów",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-30T12:44:50.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnl5NTA3NFNHLXAzbXZvajBzbFRWQTJpLTZWS3dsQjZhQ2EwdkNqbHdRem04aHJjMUg2LWVjSnN4bG5jOVVWWmd6aFVWQ3M5U1gyMkd5VnlZR1VUSy05YnVhVEFMTkVKNDhmajNBMHJ0VGF5RFNqX2p1aHlZWDlIVmxnQWRfbXVKc2IxZ2hzOU44bDdURURyYlNMWTM?oc=5",
+        "title": "Nowy alert RCB dla wschodniej Polski. \"Reaguj na sygnały alarmowe\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-30T12:38:16.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWRzT0dmc0pJLTBuUk1FSzBMNXBKelJhSW9XeGp4QmFwWEdFNUU2WTY4YklpeXc5c0dKSE1LV2ZqczZOQnhqRTVlTllnTURwQ0haNm9YOFhsbEgxY2UtdFJzOVA0cmVta1luS3RMRmV6c3lFNm5McjRpR25MTzR6UVdnOTAwc2t3aTJHVWdB?oc=5",
+        "title": "Odwołano alert. \"Brak zagrożenia\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T12:05:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-30T11:05:54.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2tCNzdKX2NsV3EwYUlZbG9FYktGM0lidHVQZlEtV2JTSFFjUnlZVHUwcnZKODZsbzBwMVZqLTZoV1hYdDFVV2VmYndDSllOaUZ1SHRpTEVVbmVYREc2STBNQ21nR0VtVDNpMXppeTI1dUY4V1Bnb2JmNG9MQzFTTFF2Ry1MNzV6cWNIM1dRYmpFb3pTemR3RURmNWZSMVFPNWhR?oc=5",
+        "title": "Putin śle wojsko do Królewca. NATO: To tylko pokaz dla mafii",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T10:55:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "CERT Polska",
+        "url": "https://cert.pl/posts/2026/12/CVE-2026-156502/",
+        "title": "Podatność w oprogramowaniu kamery ZKTeco DL-852Q28B-LP",
+        "official": true,
+        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
+      },
+      {
         "at": "2026-12-30T09:27:45.000Z",
         "cat": "security",
         "sev": 2,
@@ -40,20 +122,6 @@
         "source": "TVN24",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORG1FUWJzM3hPUDVnTXNZUDIzM1QzZGhuV21yOElQSm4xR19ndWZSS3FoN0lZblIxeFBGU2kyS0V3ODF6LWtrSGo0QjFwNy1fR2hIQjRiVzRhd2tjeXpJOUpmd1FETDcxTHV0VzFudF9SWXpOVXM0UnR6YlY5WWRXVWhscEZIc3VEdVktbW1IVjZaQlp5QV9RdENTQ293amtiSTdRRWQyVTFpTFFPa1RBOVNFeEdfbWM?oc=5",
         "title": "Alert RCB. Uruchomiono \"niezbędne siły i środki\" w związku z atakiem Rosji na Ukrainę",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-30T08:48:36.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmVINFdtZlhNd0FqblhtNXNiRWVBS214cG43QmVxZUszRU9NdUYzcDM5d2kyOEcxaEJpaGhYWE9Bd2JVWVM4RVQwZTF6bHlrNi1leFF5UHdOQ1NqbklzLVdod21sWUhYakpMbU5VQWltcEgzOXFjMXd2MFNKZHA1Z2RncmxmU1BLczRPakh2T0ptMXFSYmg5SlZudHo?oc=5",
-        "title": "Alert RCB odwołany. \"Brak zagrożenia\"",
         "official": false,
         "forYou": "",
         "guide": {
@@ -162,81 +230,63 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-28T18:00:00.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHF0LXN1d2ZOTUJDczYwcllRMW9XcXl6dW14X29QLU9zekRSXzliWmNBVkU2Q2tXamlwZmdzUXoxVU1McTJxS3pKbjVVZFBDQlQxTUE2aGtNTHVySkt4SDkwUXJWOVhJeXh2SGlvLU5oaU9RLVljQ051UVMyNUs2dER3VEJfa0prSXF0WkU1TnlpQlFGTDM1dkdYQ0NaNXlqNFhDbXByQVJKVW0yeHV1SmZFMUs?oc=5",
-        "title": "Alert RCB dla mieszkańców części Lubelszczyzny. „Brak zagrożenia na terenie Polski”",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-28T13:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-153756/",
-        "title": "Podatności w oprogramowaniu Invoice Ninja",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-28T12:15:06.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Gov.pl",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2xZelhndnNGcV9PYXBQc3hqU2lMV2stZFQyTEN0ZVJNc3VxTS0waGZZSXozc1duanh6SXREZkRaNGJ6VnJkNFlqNnNtR1BsYjVQUEFacUlOYzVzVDBlbkZlZ1dUdUNlcFFnWkNjVFFieDdZbFlnNnprNWpoQ0dNN1VKY3V1bUZ2NFVHblllTkl1OUxZUGRjTE82c2g4RW1abjFad0tRZGhPejIwYWc?oc=5",
-        "title": "Główny Inspektor Sanitarny o aktualnej sytuacji epidemiologicznej w kraju",
-        "official": true,
-        "forYou": "Zwykle bez działań. Sprawdź apteczkę i daty ważności leków."
-      },
-      {
-        "at": "2026-12-28T11:26:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-28T10:59:32.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVdnTklDZGdXTm1tcW40eTJPbXZnZUlINGtVUlotUXRfM1NGMmxTUHVMRWJtN3p2bGF2UVhnMzl5TWNSa281TEEwemdxT240YzloQVFCWTdMeWlhYmYyRVVYODRSOGVYdGMtOENmajljZWVOeUh3X3NORVlUVWxtQl9IUHRwaDJMeFpSWThfMUMtZw?oc=5",
-        "title": "Pilny alert RCB na Podkarpaciu. \"Oczekuj dalszych komunikatów\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-28T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-149663/",
-        "title": "Podatność w oprogramowaniu Wing FTP Server",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
       }
     ],
-    "updatedAt": "2026-12-30T09:58:46.351Z"
+    "updatedAt": "2026-12-30T18:08:42.269Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-30T15:48:17.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+        "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T14:34:46.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "USA Herald",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yUWZKdV8tMklfTWJWLVZYa2ZaemhIQzBobjU4bU9iMWFNM09rckxtNmx5Y05FdDBoRmtFRG1Tc2x1TWZQb2U3eElSRnU0WTJPWmFEVUtR?oc=5",
+        "title": "Power Grid Emergency: Six Power Plants Hit as Blackout Concerns Grow",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T14:04:46.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "MLQ.ai",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFZjLUg4aXVjUnZybXljUDFwVnBXZXJlaTFMN2d5OF95OVhRZVhJSXhNTUhfY2NPei1FOEhTb0NTN2NlQVg0d29MMU9BSnIzNTRueWRjdUM2MWRfdkt2Yks2SXZmR1pMb3lVSVhwOHhNU0xnaDVQZ2hMV0dwNk1SVjMxM2k4YjNFbGNXbHB4c1VmNTA?oc=5",
+        "title": "Slovakia's Government Office takes services offline after cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T13:07:28.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WKBN.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0FMbjk0Nno0dkF2V2tJdGI2cTRiY2JJcnFSb04wcjRXdUp0R1lMVmtpZ0locG9NVmJ4RDlBcU52NUdPTnBxMlNTa0FtOGo4bGFtVUpnU3I5ZzgzYVpfWDVsWmZkVmhUcTRSeDZvQ1JiSkFYeGdyUmhEdllnT1JoRG9BNkpjcGJYckx3QVBUYlNpcmUxWFZyRl9MY05VdGEzVzRBc1pSU1M4WDhnd1dVemxRRGpJbzlZM2RneU5OYnA4Z1cxd0JaUlRn0gHPAUFVX3lxTFBjT2pDWWNUb3p3bGtuUVNXWlduX1RjUDY2T1l0ZWp1ODZjZEphcndWU1J3SmlQMEZqUVM5NTlDaVIxY3g1VHRqd1o2QTRRNl9ieVhwQVZZSzQxb3Z3TlE4TDZXdmQxY005alBsZk52aDFZdUpLdWhVOElVUjdMX2Y3cTlMR1VwRG1aQ0kwczNhUjV0YXpQeTBuMFVpVWtYQ0g1a2dpNk03SEJFMjBaS2twYTVSNG1VQjhxMzd0aHhNUV9aYXRfemRXNDAzclQxYw?oc=5",
+        "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T13:00:42.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0RYb0pxY3UybXIwaXBIMS1hRWJ5dUV2OGZRTmZURGRfbC1VUTE2X2M2VlZFaC1GQUNrS2ZMeWRpeUQycHNTbVBCS3ctM3J5RnI4eGdsNzB6UTFWcHZLSHB1R2x3LXhSVmt5cWV6eVUxYjQ3UmUwTEhVQzZ0QjlWa3RVSHo4YkxUeDZDTjdSWGZzYWktSEN0U3Jmc2ZWZTdaVHJCWXI4dGnSAa4BQVVfeXFMTk9qN1VUNjFUWm1EWTZIX09PVFBoY0oxd0VueC1QbDBMUXI2dVF6UEozM2Q0NVVQZXhHSEZwX0gycGR4ajJVYWk3dUdneUxyMHRHSnJWblpaTG9SRmdUSFVNYnkxeFJ1LXdhampON080THpMZUpycHNTNXk5RDM0Vkt4S2VoM0p2X0JqOWJHZGRHMUhrNmpEWWRRSXQ1SXhhdjcyYmtjT213UU5UYjBB?oc=5",
+        "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-30T09:32:29.000Z",
         "cat": "cyber",
@@ -304,16 +354,6 @@
         "source": "Electric Choice",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OERMckppMnFvX2ZmUnJLVHZWQk1jbm54YjVzcmZsNE9PUEp0ZW9ZWFhDSjVfQy1GNTdxd0YzTkctZGlyZ0Q5YWhTbWlDZ2FMRU9oM2Znd21QdWlaeHJwVFdDZw?oc=5",
         "title": "Washington, D.C. Power Outages — 10 Without Power",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T11:44:11.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "NewsBreak: Local News & Alerts",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQbERuQXZUZUZtZF9ydnlTM2ZyVVJnZ1RKeDYwWVVmNjNGTzdkY1oyd2dlbEtIdHVUUzRaZlY0OUF3cUROakVGbmh1X2g4SG92SEwyOTc0N3MwdXhGLXNRWEtrRDlGcHFpZV9wbHllalN2OENwZGU5czlGWVpUVHNEczJremdGWkozZUhUX3htTUdtWTRuNlhkSlA5OVhWUEU1OElIeHQ1Vm9RUmhoaUU3bXdDX3JJM2V4ZWQ4c3VETk91eWtuLVg5QVdWQVN6Zk9uVlRpX1NMMXdydFBMZTJWc1hIakVmdEZNdnVDcGJtV1FUTlR0Z1VhNU9tMUFZNF94UFBXZFc0YTVEdTZzakVTTEx2UlBUMnd1NDA1RjgxeTZ5dm9IRVZDLWxQaXFmdkZ2Y2RUTlRZdWItYzBETy1sbkRmM2d1MmFDaWNYN3pqWmMySFZpQkdKSF9VeTd4cjdsNEE?oc=5",
-        "title": "Nate Silver says Congress must ‘curb the powers’ of Trump after Cuba strikes, calling the president’s behavior ‘increasingly irrational, erratic, and selfish’ compared with his first term",
         "official": false,
         "forYou": ""
       },
@@ -396,48 +436,8 @@
         "title": "LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-28T11:34:50.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "San Angelo LIVE!",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOUdWbGt6R2xhN2o0dTZOVWJqSDZvXzRNQ1VOZ3JJc2J6TmYyN1pmRFBxS19LNWZROU1YMTc0M1ZVd2hDcFJmamU1ejdoNUF4SjU2Q3dNdjFjUFFSY2VSQkRNNlZYal9OSzNUYldnbEJ4M2J6ek9qM2lkQ0lrUjY5Qk1qQmlGQVNKemtFU2gtY05qSmhwT1psYWtQSjFtem9wUEtnRzJCQ0ZBdW5heTNzTG4zbzd1YkRi?oc=5",
-        "title": "New Texas DPS Rules Formalize Power Outage, Active Shooter Alerts",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T23:48:35.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "CTV News",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFBfMjNmRlItNmdXVFV5T1lfTmFsMWVjTjY0cE1GM2ZYellCbUVIOXpSSUdZWVNxZ29xZ1FwQlZETklsRXJZQkNMRTN5SFR4RTRRVUVFZEd0c1BkME4yWkhPX3d1ampCbHdTWm9fMUhfdTNHQlFNd09RQXhnMm16WHlOa0RfM3dpZC01UzMwYnVWQWNK?oc=5",
-        "title": "Power restored to thousands of customers in Orillia",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T22:05:58.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UkrMedia News",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUEtZlJvWEVwNkp1UzZqeFlwSEdOVDN5dUZsS0lOSDhDR2xaX0FHeUd2RlZJMHhIQ3hmM3Y5RExhR2g3bXFKR3Vhcm1PcW5NQ2NmNkRiMW83YjdUMF91UDl0R0tKZEtfNnh2NHVCQkRUNlU5YWtKdmZnWmJobmZMcU5xQ1JCT2dCTTlobw?oc=5",
-        "title": "Fire breaks out at Russian defense plant producing Kh-59 missiles in Smolensk",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T22:04:49.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Полтавська Хвиля | Новини Полтави",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTE9YZF91OExmUnNYZHoxNTRyY2d3RzN4MXJib0RtX0R2emhLRXNvTkRDaF93SmVFVVZUNFE0dkRESWh5TDNHV2dfM1c1NTFyV3YzMloyXzZIVlZnUUlkR2Q1MVVpakNpczM1SU9JbGhFMjlTUGVEVXNUTUs4OWZLaU05NjdudzRVdW5r?oc=5",
-        "title": "Poltava Power Outage Schedule, Dec 28",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-30T10:00:49.776Z"
+    "updatedAt": "2026-12-30T18:10:48.613Z"
   }
 }
