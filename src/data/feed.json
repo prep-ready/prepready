@@ -4,12 +4,70 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-29T17:25:55.000Z",
+        "at": "2026-12-30T09:27:45.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "wroclaw.wyborcza.pl",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUt5YzRPOHk3TlBDVUVaMEVVWkQ3dE9Mcm00VXlOZm1JeXFiWWxlYWlKM1ZsSU9IZXJKaVRqakpWbDVqQzhUM0hFRklZRmR6MGFaUUVBNTk1QjI5OWRwNU5mckp2cktCZ3d2cC1acXdqdjhYUjNCazhGUnpOQVVDVXgxWGpKNk9yUEJUbHZQZWQ0VXJfMDdjWHRXVGZCV0RkRWROVmg2cmlkZlFvR1l0S2dCRDhnUUxwZjYw?oc=5",
-        "title": "Jutro na Wyborcza.pl: Jak rosyjski wywiad chciał skompromitować Wojsko Polskie i prezydenta RP",
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWtBNjUtUU5PRExaSGNDZS1ncTBkaDQ5OTN4VnlnQmd3dFBPcVZFSVVYWnR3Sk0takd1OXQyLTctR1hNR0ZhMENqRlQ0NVdjZ29COEpZU2pFbDhRcDZqOFJOS0wwajVQQWh4dVBmS2JtM2FTeEcyQndSYmF2Q0ZUYTFSb3ZPb21CQTl2MWJVdUxaTk90dXNXRTh5Sm1rNVBwMDJEdHNCckdsMzdTQU5mU3dJQWZuaVFyUTVDUXlYb2g?oc=5",
+        "title": "Krzysztof Bosak reaguje na deklarację premiera. \"Nie ma większego znaczenia\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T08:55:52.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS11QUZvUDhEWldtOXhJVHhHdk1QNDRhY2VNSVgzUDRzM0QtREpOTHpVRGFmZVpuV0JCTUpqYVoxT2F6UU1UQ0swRUU5cUoydDFEcjVKOWhLOTR0eFBha2w2WXJYcFRDZnRZeVVLNGQwMDNpMG5uUm4tT0twbXcwampVUVZ0SWJwS0RlTDNzTXVUbms0Q3c?oc=5",
+        "title": "Rosja atakuje Ukrainę. Polska uruchomiła siły, są alerty RCB",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T08:50:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEdpck5CRUpwX2lQVkl1OUlPcERwNkdFVEZBQWMwUnd4Y3BTcldxQV96dUEwaWd4RFJ1LU42WWdiOFNmZS0tbmhFb2dNakJHZ09XMWw4dTBMMm5tT25OQjVzd2FTcldvSmcwUDl3clh5V3R3TWJQZ3ZTSjVEQUxzbk9kcmFtbkI3aTBSNTM0Y0JTcFcxdE5maGp2QjBzSWc1N0k5anRpaktabWRLeTlBVUF2ZE1vbWZWSmJaTHh6S2lhVWhzOU1hNXk4aEI?oc=5",
+        "title": "Polskie wojsko reaguje na rosyjski ostrzał Ukrainy. Alerty RCB",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T08:48:36.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORG1FUWJzM3hPUDVnTXNZUDIzM1QzZGhuV21yOElQSm4xR19ndWZSS3FoN0lZblIxeFBGU2kyS0V3ODF6LWtrSGo0QjFwNy1fR2hIQjRiVzRhd2tjeXpJOUpmd1FETDcxTHV0VzFudF9SWXpOVXM0UnR6YlY5WWRXVWhscEZIc3VEdVktbW1IVjZaQlp5QV9RdENTQ293amtiSTdRRWQyVTFpTFFPa1RBOVNFeEdfbWM?oc=5",
+        "title": "Alert RCB. Uruchomiono \"niezbędne siły i środki\" w związku z atakiem Rosji na Ukrainę",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-30T08:48:36.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmVINFdtZlhNd0FqblhtNXNiRWVBS214cG43QmVxZUszRU9NdUYzcDM5d2kyOEcxaEJpaGhYWE9Bd2JVWVM4RVQwZTF6bHlrNi1leFF5UHdOQ1NqbklzLVdod21sWUhYakpMbU5VQWltcEgzOXFjMXd2MFNKZHA1Z2RncmxmU1BLczRPakh2T0ptMXFSYmg5SlZudHo?oc=5",
+        "title": "Alert RCB odwołany. \"Brak zagrożenia\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2026-12-30T08:40:12.000Z",
+        "cat": "health",
+        "sev": 1,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQl90ZTEwcWdrbmRBN0tMc0FXaGxlSWp0LWR4ZHhMTjRUVUlOVGhQaXItV1d3UjEtUTJuamN3NkNYYm0xR3dNTTd5RzZtckh2Q21DVkFfTDk1T1h1UVlSWE5UTWV0WjllR3l1VTFWNnlSWHJRT29yX0NnMVNNZVF1OW01ZnRTZnRmN3pDTkpqZUFyLUtoaUwwYzVuVnk1VEZ6bmZqM3R1NUJXaGJIcWM4TS1KcktxTEhVSjRv?oc=5",
+        "title": "Nadchodzi kumulacja COVID-19 i grypy. Wirusolog alarmuje i wskazuje datę",
         "official": false,
         "forYou": ""
       },
@@ -172,79 +230,43 @@
         "title": "Podatność w oprogramowaniu Wing FTP Server",
         "official": true,
         "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-28T10:45:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "RMF24",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlVQNEk3N2p1RTM2UlVYNnNqVzg0TmRzZWVTZzB6S0l4QWVVV1VhU2M5UU9kTXB3Rk53WGh6OURSLXYwODFSVFQwVmkwd09VM2UtanRXR2NTX3J2MkNWc21keThGX25xaVUxMkVycUlLVzg3ck5tNnBPTERhakRHVVZLZHFDU3BQOUQ0SUJJa2R4ZXhaNlFTdTVOQjNqeEdnTUFQNGVYYnd6M1E?oc=5",
-        "title": "Rosyjski atak powietrzny na Ukrainę. Rozesłano alert RCB",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-28T08:23:53.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnRHellvRDhmeThONGFfbkM4aTQ4eXg5alpIb21rQ3E1ZGV0cm5nZ21TbUR0ZERIay16dFBfMEhxLV9Fbk9ZbzZabWhhTjVyM2JQbTVLTWNoRmVDejhEVExvWVp2VFdyZlRNYV8zektjMDFtMzZaUWFab0Z6cHRBam5BNHlBYVhsNkt3M3NIaC1CMkNRV19SVTNhOHQycy1HeXhF?oc=5",
-        "title": "Rosyjski dron pod Hrubieszowem. Tak internauci oceniają rząd i wojsko",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-28T07:37:03.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclpaa1VPMzJybHc1RnkxbEV0aGNON3ZhUXpoZjg5WTU4cVdET2dEN1RHekRfUFI1Q1pLZXlRUkluMTUyZUdvX3FNUFZGckdUWjdfSXFiNVFWTk9CakROcjdmRnVOZllLUFNXQWMtVEUyVnhtZ3l3Nmx1V0V5SVcxMzdtVms4dzZoNV9DMFdOSHJGekp0RFAxU29tOURZZG4wZ2FhZTBFWHR0QQ?oc=5",
-        "title": "Dlaczego polskie wojsko nie zestrzeliło drona? Ostra wymiana zdań między generałami",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-28T06:49:02.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnlHN3UwTEVybGJvX0tmWW82S1NBWjZadDZ2N0xaeFNRWUEtV0YxWGdfVkpjNW9RZWdnaVNocnZtSm1mZFFXTl9kNDBfbFk3LXJBNXRyeGpJWkI4b0tYWm1MSlpVZ0JRdDJaY0hvRHFvYU9vc2xubW9WcmEybnJNVnFIaFlXcVdSRTAzWUdOMTlCSXdSTVdpYXZiaXVMMlg0?oc=5",
-        "title": "Rosyjski dron spadł tuż obok ich domów. \"Potężny huk i ogień na polu\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-28T01:56:02.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVJ1RFpfMHlWSGowTkhvS24zMnpMc01mM21iam5rRWlfVjN1SkFOb1I3SkVvQ215TURWS0x5Q1prTXl4NHROUjMtMHM5NXJIeHZiU095ZDZmUlg3bDctOEY3bkpTX0hrajdiX2pVci12UWMxd0NBYjEzc1lCUFlNOTJlSVpLMVozS1BmMjhTUmxOU3E0WUREeUxvcFRmZC1RYm5mSXNWTmFpME15RFlWNjdFNG4?oc=5",
-        "title": "Paweł Kowal, Mykoła Kniażycki, Jerzy Marek Nowakowski",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-30T02:19:03.764Z"
+    "updatedAt": "2026-12-30T09:58:46.351Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-30T09:32:29.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "The Week",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
+        "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T07:49:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Цензор.НЕТ",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDdycHIwWU9PZjRUdkF4bWlXeWlVV3J4bGFDcWFva0RvNVJ2cmNjZC01ajNlZVdBRzVQcmZ1UDlmSlg4MllYSWlFLW1rRzg4dW44WTFPN3AzYXAzM1ExVkY3ZVB5LTJWa1dLOVVSOGhJMVNIM3NEOGJxS0owT1dNVFFFdFNxNVV0TWFYNk5kYUFMaS1yRENndzQxV1JZclhXX05LM0hxeWc3WkVnSG1IOUZtaXFGTElGdTl6OThjaHdpVEo5eXlmMjAzbVlVYTg?oc=5",
+        "title": "Emergency power outages on December 30: The situation in Kyiv and 9 regions",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T07:41:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New Voice of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWJmYzZodWlwN1BxVUN1MF83UUZtV0NrSDBxMEJZdWVfU0ROaWJjaWxQdUtiUlpCT004NFdmRjRDVHh1N2VhTFRGSVB2OVdyckpZYjBzNVNkTUxDaUJiY1F4SUszdGQyX1NLZ0hUSUJZT2Fadnp6S1VMbzhmY3c3NEthRmNwa1l2SUFSMjhGS08wRnpudmdRSG1nQXpLNnduOU9vZi1QZUYyd9IBnwFBVV95cUxQd290c3F5S1B3bDVta1FHWlpxQUFxS0M1bVQ4QUZoZ0lkcUV6Wk9VQVFWZVd1SVBhejZYSTY3bWZMUzVoYnpaVkhfejdXS3dZTzRfS1hSZzk4dGh6S0xNNEYzcm40UWpReF9PSkxtc21TTWNPNDRqYy1XaXdRaGROU2xfWDRrdGZYSjE3bG41ZHU0c0tNRVRNVjhmdWFpT3c?oc=5",
+        "title": "Missiles strike Russia’s Republic of Adygea overnight, likely targeting military airbase",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-30T01:39:00.000Z",
         "cat": "energy",
@@ -282,16 +304,6 @@
         "source": "Electric Choice",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OERMckppMnFvX2ZmUnJLVHZWQk1jbm54YjVzcmZsNE9PUEp0ZW9ZWFhDSjVfQy1GNTdxd0YzTkctZGlyZ0Q5YWhTbWlDZ2FMRU9oM2Znd21QdWlaeHJwVFdDZw?oc=5",
         "title": "Washington, D.C. Power Outages — 10 Without Power",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T17:46:21.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "New York Post",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONG9jazRiZkNpYWtka2NwaVJkLVBuRjM4MHg2bUlINkY5MjNwM2dQMFdJQUI1dl9UcV90M05sSFBBWUNFRWtlejR3dXFsdmo0WE5LeWpwZXdmUm52RU5RdWhEaWdTek1YYzB1TXhXbU04X2k4SlF3djNmWGlRRTk0YmJMNWFsZzJqcTF4anFacmRqVjdtd3AwZTVvWklBLWZnWnBpdDFjbTg3OXNuTzcxR19BNmFRWFAwS2RPc0tn?oc=5",
-        "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
         "official": false,
         "forYou": ""
       },
@@ -424,28 +436,8 @@
         "title": "Poltava Power Outage Schedule, Dec 28",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-27T21:39:19.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "EU Perspectives",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5",
-        "title": "Finland air force halts first Russian attack in 82 years",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T17:11:57.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "NCRI",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX0xONlVNb0xxZG9LUV9QejVlWndNb1ZiV3hxMGFLdUFTdmFKZWlaLTlhanRSVzFmZ2p1LVZ4NDMyaGhOcm41aEJLS1h5aWNuM0dLQmhaRDliUEJTWll0V09OdHMtVEJaOEhLU3F5Nm55S0RLdGR4b09MbkRXbWZMNzVSNWVNRW5xYnF6dlZRb0huS0pTeTVMTXhVQko2T2tGQmpXSmZEUFVnaVhNcGlHWU1oeHBPNkw1SDhpcXJ6THJrUlpzZkJuZzh5S2JGN2tDajY4MVU0cTNqd09KUktVWm0xSQ?oc=5",
-        "title": "Iran’s January Uprising: How a Nationwide Revolt Grew, and How Khamenei Found His Pretext for a Massacre - National Council of Resistance of Iran",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-30T02:21:10.642Z"
+    "updatedAt": "2026-12-30T10:00:49.776Z"
   }
 }
