@@ -240,11 +240,31 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-29T21:39:23.918Z"
+    "updatedAt": "2026-12-30T02:19:03.764Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-30T01:39:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Boston 25 News",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
+        "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-29T22:21:00.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LbEJkZlVtMEJ1OE5OZ2o3UV9CMkdxN1hZZklnMFI2ZElUQnNKMERObnp6NWdvei02ZzhGZklkcEN6STVmYmM2Q0o3Yk9VRFJxREg3akdrU3RfUmYwazdXUmFIbUY?oc=5",
+        "title": "Rhode Island Courts Suspend Calendars After Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-29T19:48:00.000Z",
         "cat": "cyber",
@@ -266,12 +286,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-29T16:51:25.000Z",
+        "at": "2026-12-29T17:46:21.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUh1ZDRIZEVHWlVLU0FJRXBRVmhoWklPbEJfbFh4RVptN2FUdEdfSTJHWWp0blBadkY4R1JFOXoyQVBCMFpiQVVoS293amZ1ZE1sZzBnbDFUSWZabk5GaVN1NzRXVS11WDN6RkxwUlJldzBZeWNRSVYzNGpGeGhadVhkdE5Ob1g4MmVkZFRrMHlxMUZvSUhiN1ZFdEFHSDRuYVFreUZtT04tSnp5V3BYa2ZTOFRLYXlJLUZHeUp2NS1GUVdLZHBsTWJnMDNzZl9CVzNIatIB1AFBVV95cUxPMUdXR2hqUXE1cTk2N0d1aGtwU0gxYUltWWpnVzVrb3pESktxV282dUdEQ0dMSncteVFQV3h0VEo5UG5iV1JKQ0l5M0JGWHJZZEtvOUVpN2J0VHh2Mk4xRGx3TWJISHRBdmJOaDM2dVp6SUdxSWRCa0xIZmliY0VLc3hVa2sxeUhpRXg0di1aRWFvM0lvTFE4VlFGaUdWQmt0bnpnZFZyQkJWc3ctUG9EWXhCWDFsRml0c2R4ejM0TF83MzhjSUIwUHo5ZkRiY1lmNEJtMQ?oc=5",
-        "title": "Russia and Ukraine to swap POWs as Kyiv warns of missile strike before ceasefire",
+        "source": "New York Post",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONG9jazRiZkNpYWtka2NwaVJkLVBuRjM4MHg2bUlINkY5MjNwM2dQMFdJQUI1dl9UcV90M05sSFBBWUNFRWtlejR3dXFsdmo0WE5LeWpwZXdmUm52RU5RdWhEaWdTek1YYzB1TXhXbU04X2k4SlF3djNmWGlRRTk0YmJMNWFsZzJqcTF4anFacmRqVjdtd3AwZTVvWklBLWZnWnBpdDFjbTg3OXNuTzcxR19BNmFRWFAwS2RPc0tn?oc=5",
+        "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
         "official": false,
         "forYou": ""
       },
@@ -424,28 +444,8 @@
         "title": "Iran’s January Uprising: How a Nationwide Revolt Grew, and How Khamenei Found His Pretext for a Massacre - National Council of Resistance of Iran",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-27T13:24:45.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3daWHZRMTROOUdpUlJaV0VRNlh6cmFEMjFtSWNMVmstWVdFdWp0anYxQUZ5bU5wRFk3YW82dWExM244ekFhZG9JbWM1LTBCdU9WOWM1MG9ucUFzSm01SHJHTWlSNU5DNFItcFFqOENSSG82bkxDbzRqZVpfcHZwdlVVZ3hMZjdHQ3NNM1dGb0hfS21JUkQ1TUVfUnZEU2M3RU1HbzlCNG8yRkRiZUZyMkRjNFpvMnNo?oc=5",
-        "title": "Nice Airport Data Breach: Is Your Personal Data at Risk?",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-27T12:23:01.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "RTE.ie",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdjdhTElwN2QtMXdiMFBWLTNqQ25DMDd1aG1XZ1F6YXVETW5NNXp0RFlpZHFLSXBaTU53cUt2MGpuRzJka2xLdEhiN08taHFJNkVqMkZqVXdaWDN3bzFUWnBaM2V2TkhKU2hjcnp0akdwT2hJ?oc=5",
-        "title": "Will increased cyber attacks encourage more use of cash?",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-29T21:41:33.885Z"
+    "updatedAt": "2026-12-30T02:21:10.642Z"
   }
 }

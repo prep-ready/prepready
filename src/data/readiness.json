@@ -2,12 +2,11 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-29T21:39:23.913Z",
-    "score": 31,
-    "delta7": 0,
-    "ago30": 38,
+    "updatedAt": "2026-12-30T02:19:03.762Z",
+    "score": 32,
+    "delta7": -3,
+    "ago30": 20,
     "history": [
-      38,
       20,
       42,
       48,
@@ -36,24 +35,25 @@
       35,
       37,
       39,
-      31
+      31,
+      32
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 61,
+        "value": 49,
         "sources": "GDELT · Google News",
         "trend": [
-          37,
           43,
           30,
           25,
           53,
           61,
           61,
-          61
+          61,
+          49
         ],
         "mode": "auto",
         "raw": [
@@ -119,8 +119,8 @@
           25,
           25,
           25,
-          25,
           15,
+          25,
           25,
           25
         ],
@@ -135,13 +135,13 @@
         "value": 10,
         "sources": "IMGW · GDACS",
         "trend": [
-          30,
           55,
           55,
           30,
           30,
           30,
           30,
+          10,
           10
         ],
         "mode": "auto",
@@ -172,21 +172,20 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 5,
+        "value": 39,
         "sources": "GDELT · Google News · CERT",
         "trend": [
-          36,
           27,
           39,
           37,
           30,
           39,
           38,
-          5
+          5,
+          39
         ],
         "mode": "auto",
         "raw": [
-          30,
           30,
           29,
           54,
@@ -215,13 +214,13 @@
           58,
           60,
           61,
-          62
+          62,
+          63
         ],
         "stale": false
       }
     ],
     "historyDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -250,17 +249,17 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ]
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-29T21:41:33.884Z",
-    "score": 31,
-    "delta7": -11,
-    "ago30": 30,
+    "updatedAt": "2026-12-30T02:21:10.641Z",
+    "score": 30,
+    "delta7": -10,
+    "ago30": 21,
     "history": [
-      30,
       21,
       23,
       39,
@@ -289,28 +288,28 @@
       35,
       34,
       40,
-      31
+      31,
+      30
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 41,
+        "value": 43,
         "sources": "GDELT · Google News",
         "trend": [
-          64,
           62,
           41,
           67,
           51,
           55,
           72,
-          41
+          41,
+          43
         ],
         "mode": "auto",
         "raw": [
-          47,
           26,
           25,
           23,
@@ -339,7 +338,8 @@
           48,
           55,
           46,
-          41
+          41,
+          43
         ],
         "stale": false
       },
@@ -365,21 +365,20 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 14,
+        "value": 11,
         "sources": "Google News",
         "trend": [
-          46,
           37,
           32,
           22,
           29,
           19,
           10,
-          14
+          14,
+          11
         ],
         "mode": "auto",
         "raw": [
-          24,
           27,
           54,
           32,
@@ -408,7 +407,8 @@
           47,
           38,
           31,
-          34
+          34,
+          32
         ],
         "stale": false
       },
@@ -422,7 +422,7 @@
           20,
           20,
           20,
-          20,
+          26,
           26,
           26,
           26,
@@ -456,21 +456,20 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 40,
+        "value": 38,
         "sources": "GDELT · Google News",
         "trend": [
-          42,
           41,
           5,
           5,
           37,
           27,
           43,
-          40
+          40,
+          38
         ],
         "mode": "auto",
         "raw": [
-          24,
           22,
           31,
           29,
@@ -499,13 +498,13 @@
           57,
           60,
           63,
-          62
+          62,
+          59
         ],
         "stale": false
       }
     ],
     "historyDates": [
-      "2026-11-30",
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
@@ -534,7 +533,8 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ]
   },
   "doomsdayClock": {
