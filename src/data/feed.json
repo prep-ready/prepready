@@ -4,14 +4,70 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
+        "at": "2026-12-31T15:03:05.000Z",
+        "cat": "security",
         "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT0FBNndMczl3cGRsQlFlemt3cHRWYkJRQm9TWjJiNktqc00wa1VzS3Z5SmVSSFcxM3dKMi1mQkRlcXZMNmFKb0h0VWRUSXhWTFRKQkxpZFBFOTBycktZcGkyQXloZm55VEdCS3FBU240VE9kY2hPV1BKcGswbUowUmxmOTBPZzVhZW9lNW1zUzRfcmNmSmF5ZzU0MWROMTIyOUxLQTJtcXdJc1NGZERGZEt5aWl1UVlWVWxHaWhNbVZrMjF3TFlUdE53YlVEN082?oc=5",
+        "title": "Dron naruszył polską przestrzeń. Jest ruch MSZ. \"Domagamy się zaprzestania tego rodzaju działań\"",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-31T13:02:42.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONXlrcDlLam96YXFBRWlJWGpnTjhmNEt4VC1OUGZqZ2EwNk8tekJGTTY5cTQxUnBMeU5zR2ZmazdFTWtTbXVneF85bnh6R1paSGYzbmlJTk1QWWNsRUp6Sjhrckc5cGRZQWNwa3JWTWs4MnRJN1gxLUl1MU5mamVrMHlxMTU3MWZBZDVabi1ZcENBS0gxMXJ6cUpZZ0tWdHM?oc=5",
+        "title": "Wojsko kupi drony bez przetargów. Rewolucja w przepisach",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-31T11:50:04.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRE1OaG5UYlJadk5jYXBnNXNEVURlYXZEVTh6cUFrOVlFTTkwb1Jhb1dRUkd6YlU3eXEwNkhMRFlmRThRMUF5Wkstd2lCQlpsQ0htSGpHd1BoSXJRNzZ0WTRxWWlCOEdTdXVWUlRRVm5lTGwtM2dGUzdQNWRlVnZEek1QLUFlZ2E4WVhIbXhrQ1ZGdGhGSW9oU3N3UU5QM1MwdU5jSkVmaklxbWNhSU5UM3ZrdzI?oc=5",
+        "title": "Zawrzało po doniesieniach z USA. Iran ostrzega, kluczowy sojusznik podnosi gotowość",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T11:12:54.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeXFhMXAxRlpSOXJQcG9kVGtsVk1vYnIzRThvRW9STDBwVnhxWmZ6N1gtdVpRVlRJUEpYQlZTQ2lwWkZNc3JzRmVtbnlublpQZDN3bjdZRWUzcEV4VFRUN0tmY0dQQ3JzalozQkNnd0JFQW94WDYwSDY1NW4yclNwX2NHSjdpdXl3Q2xGaFI2R1h0dkZVWjk1VkZMRWQ2b2RmRWtQOEoxRXpZb05aX2gxWElOT1RqV2tXMUZpVE93?oc=5",
+        "title": "Legnica. Pożar w dyskotece, ewakuacja kilkuset osób. Zatrzymali podejrzanego o podpalenie",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-31T09:09:46.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Policja.pl",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFdVLXpwQ3BXZDcxNFJzcDNUWVJvand4dU1STE5yWnlCbHg3WXdya3RhZXVTZEJfeDhmcW9YejFiekRITGctSlhlbGh6V3hBeU5YNkw5UEtPTTZMUXZrWlFObDEwWFBtSW94cnFOMjc3Q0hQXzdsYXNxZ21mRmJqWFFLanA5aUZTT0V4UTA4UnVTanRBZE1CdzAwWUt2TnBk?oc=5",
+        "title": "Groźny pożar i skuteczna ewakuacja mieszkańców bloku",
         "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+        "forYou": "Słuchaj poleceń służb, weź plecak ewakuacyjny, dokumenty i leki. Nie wracaj, dopóki służby nie odwołają ewakuacji.",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
       },
       {
         "at": "2026-12-30T20:33:00.000Z",
@@ -26,6 +82,26 @@
           "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
           "label": "Bezpieczeństwo dziecka w szkole"
         }
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-30T20:07:00.000Z",
@@ -44,20 +120,6 @@
         "source": "Rzeczpospolita",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0tfUnhRSDZJbmZYd1NHcVRMQVFIVkFxN3hnZWdBS1dTcElRRVRXWk5hSWtWRU1rTHllZjNRVTBWQ3pXQTZ4clhxZlVmdVRlZlZtbWFjSkpRTzFlaXVKNWkxaHFaUGcyUVlfMTR2cUpxNEdsNmdTZHhoNHBNOHZuWnhRLWs2ckN3YV9vQVlQcW14SkVRbEZrOVhPWEhsY05BUXE5RWVFbV91emd3Nzh5NE01aVJDLVRhS0hfVGNBU3V5WWFpU2RlTS1lWFlXd1U?oc=5",
         "title": "Francuski generał o zagrożeniu dla Polski. Chce rozważyć przechwytywanie rakiet nad Ukrainą",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-30T12:56:25.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ1BHZjJfcElDUU4zSHliN0tlUkFyOXAtdFBQT1dsWUFsYjBqNENTcWNoV2FiTDB0U2dnWnZkR1VLc2I4bmZSQnZBWVZFWDdVZ1FRWjJtRDBQaEM0bHRMb09ncnhrVHMtWlBobWhWOGhjRFZYckJHRHhPWk0wYjhtVW1ldnNMZS1rT21NWkFtc24wZTV5cmZWRmhZRm1KWGk5c1lYQTR3?oc=5",
-        "title": "Dronowa rewolucja nabiera tempa. Wojsko kupi części bez przetargów",
         "official": false,
         "forYou": "",
         "guide": {
@@ -172,67 +234,43 @@
         "title": "Nadchodzi kumulacja COVID-19 i grypy. Wirusolog alarmuje i wskazuje datę",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-29T14:32:33.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmFmQ1N0VUJmVndqUDlzVzZKR3BzSlh4MVJ5ejVaS2NjRllRNlRWMmQ2SjFOSG83ZHhUUXRocVV2VUVvb1p0UzFFVUVpTG9NR29TLU9YQUdmOFJZMy1pMlFTd1NMRGh0VmdfbzF6UUloRXZkaTR2Q3ZBNzN3cV9uOUpMT0hpRzNXSFJQV3l6bENVSTFWaXdBNTZ0cFJUS05SMjZEQTE1Mm9COVBydlZOamx3?oc=5",
-        "title": "Putin wypiera się rosyjskiego drona. Jest reakcja polskiej prokuratury",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-29T14:19:39.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3VpS0trcUZxM0VQU2tBcHhPcVZ5NjllZWNnTjVaNVVxQ2lrTnhOV01TMlN5ZVYyN3R5SEFCYTRGUXNOUE9GTmJJTHpjNklyTzZ1UndpV0lDeWw1d1Y2a01QeFFMQzM3a0ZFMjd3QkVUdEExTUlUcXBWbEtBM2ROWXdWenNxbUNVeHQ3RGsyT3hMR2t0dHFNTm1obw?oc=5",
-        "title": "Polska reaguje na kłamstwa Putina. Zdjęcia jako dowód",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T13:53:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Polska Zbrojna",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenlaLXM4RkVlVTJBX3ByVF9OZ3NVZkJkVTBNT2tJbzFUc0l4ZDNsRmpoU3J6SHZieTNZOEZMaWVCNERXVkFxNDIzbWc3RzhaOFY4amlYTzNWazV1ZVZvOFJSVWtaNVdtT1VxXzNuZy1IWXdlckN2emRHLUJ3WWozd0dPaVFHTlNjc21ndUhpdDdZa3hBb0t4VW1wTXphYU44bVE?oc=5",
-        "title": "Wojsko kupiło radary PCL. Wzmocnią ochronę wschodniej granicy kraju",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T12:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-133670/",
-        "title": "Podatności w oprogramowaniu Windu CMS",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-29T12:21:14.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Defence24",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQck93aGJmZ202ZEtfRTd4T21RYmk4cUJmTnZ4SnRnM0NZTl9WLWt6NU54bWZacWF3UGFNWWVUM2kwX1J0bzJWeG04TjZkOGpYVmF1bjU5a1JTUjNrMmRmX1dZalJieVdWRXNHQjRGRkZ2emVjR3lFanFuZDBrMzR6TWZlU2NUdTdnQkRSX0ZmZURuZ2hSVmM5eWxn?oc=5",
-        "title": "Tusk: amerykańska baza w Polsce mogłaby powstać już jutro",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T07:32:57.403Z"
+    "updatedAt": "2026-12-31T15:49:34.881Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-31T14:23:25.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Hackread",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PWjFNeWw1MWU1U2JnT1dyUXJCYzllOEIwT2xRaEYyVEZmUkRzZU83VUR1QlZwc3liR0hZZ3VTbDN3Y2J3cy1hNEotdDI1OUtnbGV1c2s2VDBCVUhQbmRMUFV3eUhRVTk1S3hNTHYtaTZzV3RtVzZ2UENFTQ?oc=5",
+        "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T11:20:14.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
+        "title": "Timeline of the FAA nationwide ground stop: How it developed - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T07:59:57.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "IntelliNews",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc20wRmx5Rk9yaG5FYU9HTC1RQnZHOHo2WS1xUVYtZzYxUzJBZGlWQURUNEhKOWF6NkpzaEtITjIzbFJCTW9IcTRsTFR3VjRHNGRVVGJ4bzF0Y05rajhZU2YtcV9GdnBOcDk0UTVzdW1IdG0xTExCZ2tHR3l1YzNkRU5ZYlVzVGRwd3BPSU9Uc0VKZVhETnhvQUgteVFKdmRQaWoyZVZHX213UFRFZnpockpMc3ZVZWRwc0tDZ2lzOWtQbGFZejN2bG1JNVpBcDJvZzJuQzVRTk96dktSVktfY0x3WkI5TWs?oc=5",
+        "title": "Missile War Monitor: New Year truce quietens the long-range war after Russia's 55-missile barrage and a deadly strike on Lgov",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-30T22:20:49.000Z",
         "cat": "cyber",
@@ -250,6 +288,26 @@
         "source": "ukranews",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDd6b2RhUWxZWHhmeU8yYTZOdS1Naml0dmZ1UF9BUl96Y3c3SjRaWl84cEFVY3piZkMyTGpyekZWdlVqaXJpYU9Ub0dlVDE1STZieFJQbm5wVjliR0JDVzlGRDhIbHNvck03a2Yzd1Npek1DWUNvVWpsdkZrR2dlRk9uMW00NlNqc3QxQVpfU0x0V0t4OXZJ0gGcAUFVX3lxTE9Ic1c5LU1UWks5d3plWndQeWVlZmhibzl1TEt1Nk9FZmZOdGhfOU4xVnYzeXVqNVU2VVJtTnZRb2JGeUh1MFo4YTYzc1hYZ3cwTHZZSHdMaFZvRmlGMEZLM1l3OUhGRXJNdmZZZEp5dWZ1ZWdZVW1HeHg3dTR3ejRrcU9leG03cmlQRk9DUFUzVVdiSFhiVDByMXBpaQ?oc=5",
         "title": "Ukrenergo reports widespread power outages in 8 regions",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T18:24:48.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "DD News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ092N1lQbEJ2SEw1UkNDYmVSVm9vM3FpS3Fxd3I0R3loeUdlTnBYM21OTXpCbzRiNkhFaTZGNVc4ckN1dHNiajRzT1BKOHpNd1dfTTlfU0l6Z0lHVWdfX1BoNU12QjNnbEktNVFLWjE0MjFlbkhnWDQ4UlFrWU04a3pIWTRQVHZjelNoMVFmQ3laVW1WNEgwTWpDa0x1RGhNaG1EdFlPaEJCVEZ4NTFsMV84cHdIQjg?oc=5",
+        "title": "Iran says it turns back US warship from Strait of Hormuz, US official denies missile strike",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T17:43:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+        "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
         "official": false,
         "forYou": ""
       },
@@ -314,16 +372,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-30T07:41:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New Voice of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWJmYzZodWlwN1BxVUN1MF83UUZtV0NrSDBxMEJZdWVfU0ROaWJjaWxQdUtiUlpCT004NFdmRjRDVHh1N2VhTFRGSVB2OVdyckpZYjBzNVNkTUxDaUJiY1F4SUszdGQyX1NLZ0hUSUJZT2Fadnp6S1VMbzhmY3c3NEthRmNwa1l2SUFSMjhGS08wRnpudmdRSG1nQXpLNnduOU9vZi1QZUYyd9IBnwFBVV95cUxQd290c3F5S1B3bDVta1FHWlpxQUFxS0M1bVQ4QUZoZ0lkcUV6Wk9VQVFWZVd1SVBhejZYSTY3bWZMUzVoYnpaVkhfejdXS3dZTzRfS1hSZzk4dGh6S0xNNEYzcm40UWpReF9PSkxtc21TTWNPNDRqYy1XaXdRaGROU2xfWDRrdGZYSjE3bG41ZHU0c0tNRVRNVjhmdWFpT3c?oc=5",
-        "title": "Missiles strike Russia’s Republic of Adygea overnight, likely targeting military airbase",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-30T01:39:00.000Z",
         "cat": "energy",
         "sev": 2,
@@ -364,26 +412,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-29T11:41:37.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The 420.in",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1FORUp6aGdtazNlWGlFUXREam1DY2t5eTB2bDBOdU9nM1gwYnFyQi1tY0RTemItOVR0NzIxOHFkQlMwdUdGRG5md3hPLXRzb05rcWpxSVhqQ2RIcmpMUExfVkp3TmVFQlNVYzBsamxiRFl5RE5OSWNwejFSLVc3bVNTb252QlU3RFZNbGpfc1h6dk9rcWdGeTczS2VZTWEydWYxQkR0a0FvUWxL?oc=5",
-        "title": "IHH Healthcare Restricts Online Access at Four Singapore Hospitals Amid Cyberattack Surge",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T03:24:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
-        "title": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-29T02:46:00.000Z",
         "cat": "security",
         "sev": 2,
@@ -412,28 +440,8 @@
         "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-28T20:29:21.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "France 24",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDZ4dUpJYjIxcUgtMUM2OXlxbTYzZ2NHX2FlVlJFTDBJYWdWYUd3V1BWYkxiV1pZQWh5TVVKQWxfU0piam9CZjFlYkp1U1JjQ2d2ZUVfR1FqR2lHdHhJU2NkaFpHVU1XcnVvQUpHX2RfaC1rRnBiREJvaGVPTE5GVnhMLUZEcWJDd1JOekRDSHZVT3pFS2RKTzE4VWJxOEZOck5JYkhGbzlRNk9yTWY1aVdEZXM5cktKcVJmbURjSGpyMm54eGd4dk9n?oc=5",
-        "title": "Strikes on Cuba met with scattered support but widespread doubt in the United States",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-28T11:35:30.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CXO Digitalpulse",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeGFEYWJ5YkwyNGV1QVFQcDNncURzVkpHbjhYVEJkVGVkRWxNZnNoUXZGN0hZcUdfek8tbmhQRGphNkk3Z1NMUEw4SnY0SEtiWnh6UUNBV3FuNkpXX3BTSmpseV9MOTY0WWw1VUkzc01QN0ZfSG9wUHkybGdaWm5XY0pPRlhJOEZXWkpmSVZfSXd4VlRSUXpFN1NUeFhhWmEwYjZKTFR1NkdVZDhITUprOFRicGxYOHBTVGZ2LWY2MmhaeEE5eFIwTklSMzUwSWdyNVUzZmJxeVdvT253TGplNDVGVHk5VDFaV0p1ZmJFa2M?oc=5",
-        "title": "LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T07:37:08.157Z"
+    "updatedAt": "2026-12-31T15:50:18.315Z"
   }
 }
