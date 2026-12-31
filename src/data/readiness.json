@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-31T15:49:34.879Z",
-    "score": 39,
-    "delta7": 6,
+    "updatedAt": "2026-12-31T22:20:01.562Z",
+    "score": 34,
+    "delta7": 1,
     "ago30": 42,
     "history": [
       42,
@@ -36,7 +36,7 @@
       39,
       31,
       30,
-      39
+      34
     ],
     "components": [
       {
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 39,
+        "value": 5,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           39,
@@ -182,7 +182,7 @@
           38,
           5,
           5,
-          39
+          5
         ],
         "mode": "auto",
         "raw": [
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-31T15:50:18.315Z",
-    "score": 39,
-    "delta7": 12,
+    "updatedAt": "2026-12-31T22:22:14.704Z",
+    "score": 27,
+    "delta7": 0,
     "ago30": 23,
     "history": [
       23,
@@ -289,14 +289,14 @@
       40,
       31,
       32,
-      39
+      27
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 64,
+        "value": 24,
         "sources": "GDELT · Google News",
         "trend": [
           41,
@@ -306,7 +306,7 @@
           72,
           41,
           47,
-          64
+          24
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           46,
           41,
           46,
-          43
+          28
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 34,
+        "value": 35,
         "sources": "Google News",
         "trend": [
           32,
@@ -375,7 +375,7 @@
           10,
           14,
           15,
-          34
+          35
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           31,
           34,
           35,
-          54
+          55
         ],
         "stale": false
       },

@@ -4,12 +4,36 @@
     "sample": false,
     "items": [
       {
-        "at": "2026-12-31T15:03:05.000Z",
+        "at": "2026-12-31T18:16:04.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT0FBNndMczl3cGRsQlFlemt3cHRWYkJRQm9TWjJiNktqc00wa1VzS3Z5SmVSSFcxM3dKMi1mQkRlcXZMNmFKb0h0VWRUSXhWTFRKQkxpZFBFOTBycktZcGkyQXloZm55VEdCS3FBU240VE9kY2hPV1BKcGswbUowUmxmOTBPZzVhZW9lNW1zUzRfcmNmSmF5ZzU0MWROMTIyOUxLQTJtcXdJc1NGZERGZEt5aWl1UVlWVWxHaWhNbVZrMjF3TFlUdE53YlVEN082?oc=5",
-        "title": "Dron naruszył polską przestrzeń. Jest ruch MSZ. \"Domagamy się zaprzestania tego rodzaju działań\"",
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaDU2QTVHVDFia1BjcEt1U1pKMlNwaG5vRDNMOFd3RVRXVXZET0VLV1NiSU9wRVVUemdRal8td0tYUU5VVGVnSnY5WDFRczVLSnhZMnpvM01iN2x4UUZlb1pDSUxKRjZKQTFEZlF2UHV4Mkd6UDhDdkcwbS10ckRhQUtraVhMbE5mWlR3Tkh0bjFDTXc1?oc=5",
+        "title": "Rosyjski dron naruszył polską przestrzeń. Jest reakcja MSZ",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2026-12-31T18:09:12.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2FEMnNMckRVTlJlaVM3eDVab3pwUWJzdy1tR1pMOGRnRXdVVnUtTXp2YjdySW5uREJCTXkwSlhDVjlUZEFEX1gxazdEU0d6bV9XTWgxMmF0Tk9ycTJxT01mWmxhOW91WER4OFVDUThqSFU4Nm8tUEd3c1BKekNObTJBN1BsTkMzWlJjVS1OeVpDbUp5RmdtbEdDYWE1M1J0bm1tMV9nNWtkbTZfcU4yeEtQVDE0VWNDVDcyd3NOQTg1cklwZTRjMXVXSnFuZw?oc=5",
+        "title": "Co spadło pod Hrubieszowem? Polski rząd wysłał notę do Rosji ze zdjęciami",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T17:45:30.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFFkcHVSWUM4QzdxV1JZZ0tqMEVtQktaYmhYNXg4ZGdlc0cxSHdOSXg4X1hNU1NrOFNWcjVxRkxHY1V3NU5Tei1DWnhGdm5zUVpfTjFzNjQ5bEVlME82RVhERlhwdVVYOFVBejRhVnBRYUY5cTNxZkw0bENsN1N4cGVHNFVEVHhPNks4dVJMZko2QQ?oc=5",
+        "title": "Polska interweniuje po wtargnięciu rosyjskiego drona. \"Domagamy się\"",
         "official": false,
         "forYou": "",
         "guide": {
@@ -53,6 +77,20 @@
         "guide": {
           "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
           "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
+        "at": "2026-12-31T10:08:46.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPamhkOVVCN09YMnhmZkFoU2VEV3czVjFFWlc4WmtULXJkTDdfY3pFS3U1UDJCUW9zNjN5cTVkb204bWpMQVlEWE1MUUNHVFhtWDROTkVlbFpJb0RvakFFRmtPOVVBa08wSjI3NFZVWC0xZnVUek96b0NLZmxNMGdMNm9razNKX3Z6SjYtMjVVTm8wc2x0aWpJQndWc1JqMjd3UUkzbXNnTnN3TGVFVTlHT0tPV01KUHdiRU9obVhHMTFndFprb3J5ZkowX2FQTE5P?oc=5",
+        "title": "Atak na Ukrainę. Alert RCB został odwołany",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
         }
       },
       {
@@ -200,54 +238,40 @@
         "title": "Krzysztof Bosak reaguje na deklarację premiera. \"Nie ma większego znaczenia\"",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T08:55:52.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS11QUZvUDhEWldtOXhJVHhHdk1QNDRhY2VNSVgzUDRzM0QtREpOTHpVRGFmZVpuV0JCTUpqYVoxT2F6UU1UQ0swRUU5cUoydDFEcjVKOWhLOTR0eFBha2w2WXJYcFRDZnRZeVVLNGQwMDNpMG5uUm4tT0twbXcwampVUVZ0SWJwS0RlTDNzTXVUbms0Q3c?oc=5",
-        "title": "Rosja atakuje Ukrainę. Polska uruchomiła siły, są alerty RCB",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T08:48:36.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORG1FUWJzM3hPUDVnTXNZUDIzM1QzZGhuV21yOElQSm4xR19ndWZSS3FoN0lZblIxeFBGU2kyS0V3ODF6LWtrSGo0QjFwNy1fR2hIQjRiVzRhd2tjeXpJOUpmd1FETDcxTHV0VzFudF9SWXpOVXM0UnR6YlY5WWRXVWhscEZIc3VEdVktbW1IVjZaQlp5QV9RdENTQ293amtiSTdRRWQyVTFpTFFPa1RBOVNFeEdfbWM?oc=5",
-        "title": "Alert RCB. Uruchomiono \"niezbędne siły i środki\" w związku z atakiem Rosji na Ukrainę",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-30T08:40:12.000Z",
-        "cat": "health",
-        "sev": 1,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQl90ZTEwcWdrbmRBN0tMc0FXaGxlSWp0LWR4ZHhMTjRUVUlOVGhQaXItV1d3UjEtUTJuamN3NkNYYm0xR3dNTTd5RzZtckh2Q21DVkFfTDk1T1h1UVlSWE5UTWV0WjllR3l1VTFWNnlSWHJRT29yX0NnMVNNZVF1OW01ZnRTZnRmN3pDTkpqZUFyLUtoaUwwYzVuVnk1VEZ6bmZqM3R1NUJXaGJIcWM4TS1KcktxTEhVSjRv?oc=5",
-        "title": "Nadchodzi kumulacja COVID-19 i grypy. Wirusolog alarmuje i wskazuje datę",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T15:49:34.881Z"
+    "updatedAt": "2026-12-31T22:20:01.565Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2026-12-31T14:23:25.000Z",
+        "at": "2026-12-31T22:09:00.000Z",
         "cat": "cyber",
         "sev": 2,
-        "source": "Hackread",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PWjFNeWw1MWU1U2JnT1dyUXJCYzllOEIwT2xRaEYyVEZmUkRzZU83VUR1QlZwc3liR0hZZ3VTbDN3Y2J3cy1hNEotdDI1OUtnbGV1c2s2VDBCVUhQbmRMUFV3eUhRVTk1S3hNTHYtaTZzV3RtVzZ2UENFTQ?oc=5",
-        "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+        "source": "BeritaJejaring.co.id",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fTzR0eml1d01ZaERTaWNpRlFYOWRTckRNeG1ZdUx3U0xia08wbHQwNU1kR0NTMzY0azF2cnpWU1Z6Z2ZyRWhzV1UxRmZIT05HWXNIMW1vNFZXLURvZkdfMkhyRUdSdTFuT2dwLWdSLV9MZmhIWkVkdU5sVkVOTjA?oc=5",
+        "title": "Circle Health Group Shuts Down IT Systems After Cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T21:45:01.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Ukranews",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1pzci1zS0hqZ1lXWV9FZ3NralVTSlpVRFFZM2NlQXh6QThMMXlOMVRiYmNNejdORWprRE9OYnpQem11SkZHUGVpUGU5SllvdnFCSmwzcmJsbElzd0M3Q25TQkROUjlwNzlEVnJFbG96UGVVN1JfRTNGNENoWmMzbnhKOVJUTGtmTjJVSjVMMzRJYlBLYWkzVmI2SHVEanhRTVBUYU5sMHZVYTBiaGZDM0sweDRVdkVHRnRjTjZxbkVBbVNpS0RQbkJMN0FDQ0Q4a3fSAdcBQVVfeXFMUFdBX2VxVFBFWmNoWW5nSVJldHJ2bks4VWlaX0RpM001WmxGMk9FRnh3aG1aQVFZSDdMbzJRaEN1Z3lKWWRzdkFQcW9DUks1S3JSaWQyWnBqRHNITDVhNEhrNWI1TmpyNTBOX0xwTUVhVTF4MXNQTGt6V3hMckcteVQ3STdQRkRXdHV2RE9aYlRveHliVmFENHEyTjVYWWliWGVRcG5ibUU1OVFmQzFha3REOUN0VC1MMkV6M05mT0k3Q2lWNlh2ZV9JalQxRmxwR1NIb1RWSmc?oc=5",
+        "title": "Widespread power outages. Ukrenergo provides update on power situation on last day of year",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T16:05:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTGdhTEJWcFppaFU3a0NjNHV1eUZHMjFvTkV3aW9zc1QxYTZtSWR0dWVjS1djTHBFZnRzVlZCRTZSUm1TOHZIUU9WQ1lJM2I0RVNCTHNBbjFXN3RzOGdkby1fTmR3Qm4wU1JEcGFKOU04Z1RlbkFkYW5GYmZXQXR6V09wbjh2QWJlU3RSckRoOXFlWENUV3V2MEtUbS1NQzd4UXdPcnhjUzdJRHhpSG96TVI2MHJQaXFyQ1Q4dXBwaEpUbWZ4c2FOTm83aU1aNDhkLUFUMHE5bWdyNDg?oc=5",
+        "title": "Ukraine Rings In New Year With Neptune, Missile That Sank Russia’s Black Sea Fleet Flagship Moskva",
         "official": false,
         "forYou": ""
       },
@@ -258,6 +282,16 @@
         "source": "Breaking News, Latest News and Videos",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
         "title": "Timeline of the FAA nationwide ground stop: How it developed - ABC News",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T11:05:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5dGk5MlJBbDlheGRjdm5sRFRKMW9nRGp2UmxnZ2JuS215M21vbEhvRkFsNWk2LXBXWHRONGdxWnBwdmJ5b3pCejk0eHJYUVZvaFJOZk9QaGpEZXJGaXBteEVlZTVnbFJ4UHhUUVZR?oc=5",
+        "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes",
         "official": false,
         "forYou": ""
       },
@@ -278,16 +312,6 @@
         "source": "NewsCord",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FlLS11ZkRnMHNrdXBCX1hBR2thMWMtcUNVQzE0R0Zmbi14NWQzSzRaWWU2UE1QWjQ3YWlWMl9sVFQ3VlRZeDVjcWQtSXV5MHN3TW5CaHlHQ1dHdEx6ZHJFZEM1QmJJY0pPckJ5WXozRUdici1QeWhPVnByb0pteUVOUHo4dDI0TG9DZzBBdUdobnJRcXRJdVpMWXVDZ0tqTHFtbmxyS3hMb1R0c0djbEhlRXlPM1RlbWYyclQySG1wYlRuaGc2NHJkRmltSjIwamFmdFNlZTFBUnhTR3RlTEMybl9xYTFLYXc?oc=5",
         "title": "Microsoft AI Chief Predicts Rogue AI Data-Center Incident and Infrastructure Cyberattack in 2027: 13 outlets compared",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T21:30:42.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "ukranews",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDd6b2RhUWxZWHhmeU8yYTZOdS1Naml0dmZ1UF9BUl96Y3c3SjRaWl84cEFVY3piZkMyTGpyekZWdlVqaXJpYU9Ub0dlVDE1STZieFJQbm5wVjliR0JDVzlGRDhIbHNvck03a2Yzd1Npek1DWUNvVWpsdkZrR2dlRk9uMW00NlNqc3QxQVpfU0x0V0t4OXZJ0gGcAUFVX3lxTE9Ic1c5LU1UWks5d3plWndQeWVlZmhibzl1TEt1Nk9FZmZOdGhfOU4xVnYzeXVqNVU2VVJtTnZRb2JGeUh1MFo4YTYzc1hYZ3cwTHZZSHdMaFZvRmlGMEZLM1l3OUhGRXJNdmZZZEp5dWZ1ZWdZVW1HeHg3dTR3ejRrcU9leG03cmlQRk9DUFUzVVdiSFhiVDByMXBpaQ?oc=5",
-        "title": "Ukrenergo reports widespread power outages in 8 regions",
         "official": false,
         "forYou": ""
       },
@@ -352,32 +376,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-30T13:00:42.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Fox News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0RYb0pxY3UybXIwaXBIMS1hRWJ5dUV2OGZRTmZURGRfbC1VUTE2X2M2VlZFaC1GQUNrS2ZMeWRpeUQycHNTbVBCS3ctM3J5RnI4eGdsNzB6UTFWcHZLSHB1R2x3LXhSVmt5cWV6eVUxYjQ3UmUwTEhVQzZ0QjlWa3RVSHo4YkxUeDZDTjdSWGZzYWktSEN0U3Jmc2ZWZTdaVHJCWXI4dGnSAa4BQVVfeXFMTk9qN1VUNjFUWm1EWTZIX09PVFBoY0oxd0VueC1QbDBMUXI2dVF6UEozM2Q0NVVQZXhHSEZwX0gycGR4ajJVYWk3dUdneUxyMHRHSnJWblpaTG9SRmdUSFVNYnkxeFJ1LXdhampON080THpMZUpycHNTNXk5RDM0Vkt4S2VoM0p2X0JqOWJHZGRHMUhrNmpEWWRRSXQ1SXhhdjcyYmtjT213UU5UYjBB?oc=5",
-        "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-30T09:32:29.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "The Week",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
         "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T01:39:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Boston 25 News",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVmh5V0U2MGFCa053Wkc5MlVSOEg1blVRZUtoM0g0RGx6endOUlBLamlrZHlKSHhLaUwtYzY3aTZieXhQLTlmM1VUQ1I4dUJHeld1T3Ryek5lWFV2aUIwUDRLTVp4NVQtclhmbGNhSnpJbGtoMGNXSmZOcldGU3RROXEyM2Z3d1Y2dlBQNHFUVjJWWURPZnFoU2JTa296WHVPeXl5UEVhRHhvaVN2c3JHWVJYWHNydG1rVEU2N3M5QlFwU25UTWFwalVQU0ZYbVZTSEpYUHZoOUVDZlloa0tKVVVOMXotdFpFSzhXMjFTSkh3QdIBhgJBVV95cUxPTWZBY2htZlF3QTI2Z3huUDc5VUhjbG8tZWRCNUpyMmRqTnpRaE5mTkpTTEI4N3lON19qWkpNd19aSG0zNC13cWVnb3hvVTFCX19yOG5ISzlPUXdFRTI3aHFEc3ItMEFsQ2pfV2ZxVWZLV2ljVDgzNDY0QklWVWh4S0d6bkc5bHhILW1OaTdyUE5LdDNNbHhtRXdpOVZGZUJlMlI3dGFQLW41bDA2ZXF2dldvemQtMTZDQmdVc2lYcXR0V1hvcVZmd3FoZWV3QVQ0a0xCcm9DR2h6dW1SQ1J6ZFllNV9nZDJGV0VXbHFRM2lfeVlzQVJzSzEyb3ZrUjl4SzBsWVR3?oc=5",
-        "title": "Nor’easter aftermath (live updates): Mass. cleans up after storm leaves widespread damage, outages",
         "official": false,
         "forYou": ""
       },
@@ -442,6 +446,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T15:50:18.315Z"
+    "updatedAt": "2026-12-31T22:22:14.705Z"
   }
 }
