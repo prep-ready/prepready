@@ -5,6 +5,16 @@
     "items": [
       {
         "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
         "cat": "safety",
         "sev": 3,
         "source": "TVP Info",
@@ -16,16 +26,6 @@
           "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
           "label": "Bezpieczeństwo dziecka w szkole"
         }
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-30T20:07:00.000Z",
@@ -228,7 +228,7 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T00:10:46.151Z"
+    "updatedAt": "2026-12-31T07:32:57.403Z"
   },
   "en": {
     "sample": false,
@@ -434,6 +434,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T00:12:11.005Z"
+    "updatedAt": "2026-12-31T07:37:08.157Z"
   }
 }

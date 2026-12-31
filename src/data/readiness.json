@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-31T00:10:46.147Z",
-    "score": 35,
-    "delta7": 2,
+    "updatedAt": "2026-12-31T07:32:57.400Z",
+    "score": 32,
+    "delta7": -1,
     "ago30": 42,
     "history": [
       42,
@@ -36,14 +36,14 @@
       39,
       31,
       30,
-      35
+      32
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 47,
+        "value": 38,
         "sources": "GDELT · Google News",
         "trend": [
           30,
@@ -53,7 +53,7 @@
           61,
           61,
           48,
-          47
+          38
         ],
         "mode": "auto",
         "raw": [
@@ -217,7 +217,7 @@
           64,
           64
         ],
-        "stale": false
+        "stale": true
       }
     ],
     "historyDates": [
@@ -255,7 +255,7 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-31T00:12:11.004Z",
+    "updatedAt": "2026-12-31T07:37:08.157Z",
     "score": 32,
     "delta7": 5,
     "ago30": 23,
@@ -341,7 +341,7 @@
           46,
           43
         ],
-        "stale": false
+        "stale": true
       },
       {
         "id": "nuclear",
@@ -410,7 +410,7 @@
           35,
           52
         ],
-        "stale": false
+        "stale": true
       },
       {
         "id": "weather",
@@ -430,7 +430,7 @@
         ],
         "mode": "auto",
         "raw": [],
-        "stale": true
+        "stale": false
       },
       {
         "id": "health",
@@ -501,7 +501,7 @@
           62,
           58
         ],
-        "stale": false
+        "stale": true
       }
     ],
     "historyDates": [
