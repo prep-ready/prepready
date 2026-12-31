@@ -4,6 +4,40 @@
     "sample": false,
     "items": [
       {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWC1oYlRubXhPNlh5M3Q5WkVRUzhGam1tSkpWY3ljNVFpN0lpOUdHZ0RpMXk4eG5pTUJvYnpaSzBfUm5ZanRHNlpLU1E4N0xkb1EzTkNEbXdOb1VPLVhOeE9MaDRhSXJqRmUxdVZIdktGSzA4Q3B2YXhfeFhjdFgtVi1Nazh5OXFBMldiT3BqRnU3NWpKemRZVE9HNzNSSUx1cGxtXzFXQVYwZndXTlBBV3FlYzZfWHM0eHAzWUszMkpFdkpRaWhpbzhCOVFIZDdaRzFwRV9uLTlEYnRfZ3Y0?oc=5",
+        "title": "Krwawy atak w szkole. 14-latka miała kierować nożownikiem",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
+          "label": "Bezpieczeństwo dziecka w szkole"
+        }
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2026-12-30T20:07:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFZVekJtSmcwRUtteDlSLV84LXdvQzZ5X2t4R0hKb1pQclg2QmxhdEU5YnY2ZVJjVnJkdkFpMEJFcmR4c0JadWptSS1nZHZ6bFVkQnAtcUxrb3RHZWl1Q2t2VXhzTlMteU1FOWNzdUxhNm5KLWRweUVWTVFGRkJqM2Z2YzhPanJKWDRzVWlpaWJEc3E2NzVXSWxWMXlfQnIta1ZVUHN3b0h5WVdMUF9WVjZVWnQ3T3h2T3c?oc=5",
+        "title": "\"Putin ma kompleks Polski\". Ekspert o zachowaniu Putina",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-30T17:17:46.000Z",
         "cat": "security",
         "sev": 2,
@@ -44,6 +78,16 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
+      },
+      {
+        "at": "2026-12-30T12:41:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVP Info",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEdpck5CRUpwX2lQVkl1OUlPcERwNkdFVEZBQWMwUnd4Y3BTcldxQV96dUEwaWd4RFJ1LU42WWdiOFNmZS0tbmhFb2dNakJHZ09XMWw4dTBMMm5tT25OQjVzd2FTcldvSmcwUDl3clh5V3R3TWJQZ3ZTSjVEQUxzbk9kcmFtbkI3aTBSNTM0Y0JTcFcxdE5maGp2QjBzSWc1N0k5anRpaktabWRLeTlBVUF2ZE1vbWZWSmJaTHh6S2lhVWhzOU1hNXk4aEI?oc=5",
+        "title": "Polskie wojsko reaguje na rosyjski ostrzał Ukrainy. Alerty RCB",
+        "official": false,
+        "forYou": ""
       },
       {
         "at": "2026-12-30T12:38:16.000Z",
@@ -102,16 +146,6 @@
         "source": "Polskie Radio 24",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS11QUZvUDhEWldtOXhJVHhHdk1QNDRhY2VNSVgzUDRzM0QtREpOTHpVRGFmZVpuV0JCTUpqYVoxT2F6UU1UQ0swRUU5cUoydDFEcjVKOWhLOTR0eFBha2w2WXJYcFRDZnRZeVVLNGQwMDNpMG5uUm4tT0twbXcwampVUVZ0SWJwS0RlTDNzTXVUbms0Q3c?oc=5",
         "title": "Rosja atakuje Ukrainę. Polska uruchomiła siły, są alerty RCB",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T08:50:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEdpck5CRUpwX2lQVkl1OUlPcERwNkdFVEZBQWMwUnd4Y3BTcldxQV96dUEwaWd4RFJ1LU42WWdiOFNmZS0tbmhFb2dNakJHZ09XMWw4dTBMMm5tT25OQjVzd2FTcldvSmcwUDl3clh5V3R3TWJQZ3ZTSjVEQUxzbk9kcmFtbkI3aTBSNTM0Y0JTcFcxdE5maGp2QjBzSWc1N0k5anRpaktabWRLeTlBVUF2ZE1vbWZWSmJaTHh6S2lhVWhzOU1hNXk4aEI?oc=5",
-        "title": "Polskie wojsko reaguje na rosyjski ostrzał Ukrainy. Alerty RCB",
         "official": false,
         "forYou": ""
       },
@@ -192,51 +226,33 @@
         "title": "Tusk: amerykańska baza w Polsce mogłaby powstać już jutro",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-29T11:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-113586/",
-        "title": "Podatności w oprogramowaniu REDCap",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-28T19:44:29.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFJlN1luMDJkNERxWXFlRUExYzN3RDY1eDNYVlUxT1hXOGl3REczcVNpWVNsQk9Wc0pVa2xCUGRKTHhPa0JPTkhtbFl3dHczdVJKczh4b19zNmtaaU1LVFdzbWNNZ0RYMGxiRktwbWJQU3NTLUtRUU5TT1M0RlBGYkJ0cnBNVHJtZ0poTmw1MGZRV2xTSjBqdm0wYw?oc=5",
-        "title": "Alert RCB dla Lubelszczyzny odwołany. Nowe informacje",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-28T19:37:41.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdjFBZklCeFZ6M2w1dFF3cy1yZWR5Y1FadkFlWmRTenpHOXVEY0JWYWI4Q3M4My1jSFFCT093d0FBMGNabC1zdVpMLUhPUi1DZVQ4RXIzRUVrVDJVOGs3QTRLeWFJbG5Wd2dmRE5qN0IxTVZEM0QxMDdEa0pGaTRwT2ZZaGgtLU9hWHVaendiUVBMcU9Rc3NEdk5zX3ZWY0IzX29LOTJn?oc=5",
-        "title": "Alert RCB dla woj. lubelskiego. Te obszary objęto ostrzeżeniem",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
       }
     ],
-    "updatedAt": "2026-12-30T18:08:42.269Z"
+    "updatedAt": "2026-12-31T00:10:46.151Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2026-12-30T22:20:49.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "NewsCord",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FlLS11ZkRnMHNrdXBCX1hBR2thMWMtcUNVQzE0R0Zmbi14NWQzSzRaWWU2UE1QWjQ3YWlWMl9sVFQ3VlRZeDVjcWQtSXV5MHN3TW5CaHlHQ1dHdEx6ZHJFZEM1QmJJY0pPckJ5WXozRUdici1QeWhPVnByb0pteUVOUHo4dDI0TG9DZzBBdUdobnJRcXRJdVpMWXVDZ0tqTHFtbmxyS3hMb1R0c0djbEhlRXlPM1RlbWYyclQySG1wYlRuaGc2NHJkRmltSjIwamFmdFNlZTFBUnhTR3RlTEMybl9xYTFLYXc?oc=5",
+        "title": "Microsoft AI Chief Predicts Rogue AI Data-Center Incident and Infrastructure Cyberattack in 2027: 13 outlets compared",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T21:30:42.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "ukranews",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDd6b2RhUWxZWHhmeU8yYTZOdS1Naml0dmZ1UF9BUl96Y3c3SjRaWl84cEFVY3piZkMyTGpyekZWdlVqaXJpYU9Ub0dlVDE1STZieFJQbm5wVjliR0JDVzlGRDhIbHNvck03a2Yzd1Npek1DWUNvVWpsdkZrR2dlRk9uMW00NlNqc3QxQVpfU0x0V0t4OXZJ0gGcAUFVX3lxTE9Ic1c5LU1UWks5d3plWndQeWVlZmhibzl1TEt1Nk9FZmZOdGhfOU4xVnYzeXVqNVU2VVJtTnZRb2JGeUh1MFo4YTYzc1hYZ3cwTHZZSHdMaFZvRmlGMEZLM1l3OUhGRXJNdmZZZEp5dWZ1ZWdZVW1HeHg3dTR3ejRrcU9leG03cmlQRk9DUFUzVVdiSFhiVDByMXBpaQ?oc=5",
+        "title": "Ukrenergo reports widespread power outages in 8 regions",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-30T15:48:17.000Z",
         "cat": "security",
@@ -294,16 +310,6 @@
         "source": "The Week",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
         "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T07:49:00.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Цензор.НЕТ",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMDdycHIwWU9PZjRUdkF4bWlXeWlVV3J4bGFDcWFva0RvNVJ2cmNjZC01ajNlZVdBRzVQcmZ1UDlmSlg4MllYSWlFLW1rRzg4dW44WTFPN3AzYXAzM1ExVkY3ZVB5LTJWa1dLOVVSOGhJMVNIM3NEOGJxS0owT1dNVFFFdFNxNVV0TWFYNk5kYUFMaS1yRENndzQxV1JZclhXX05LM0hxeWc3WkVnSG1IOUZtaXFGTElGdTl6OThjaHdpVEo5eXlmMjAzbVlVYTg?oc=5",
-        "title": "Emergency power outages on December 30: The situation in Kyiv and 9 regions",
         "official": false,
         "forYou": ""
       },
@@ -388,16 +394,6 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-29T02:12:02.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "KLBK | KAMC | EverythingLubbock.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV3lLdG9YUGJUV1dBRE5OeFpzUkl4WEJQVVZSbzlleHNFeWN6WVZxVWY0c3JxS0lKRHlQZ2l5THhaS2JDWG9Za0Q2M21ValNGNG1mWFdEbXZqcExvZHNBMnJYYXBDWVpNWGN2RmNmLVJqNU91NE5iVkYtTXZndWlWVFVfTXVWQlJqd18xZWJULXpFMjVCZlNLeDRDbDlBOG5ZQzFfMNIBqgFBVV95cUxPSXRSTUhmbUVqMHBjLTl6bEwxeV9FY2pJUzlCcS1RRV9XNmhqNVlsR0dXOGlhc1BPVE5VMzVmVFdPMVM1OUJOaEJic1BuYW1teVg0aXQxWkhiU1NaXzcxSHY1Y1lNS0dld1VXV3Jsb3gxZmlBeXJ2U3JvMlptUVp3Qzl2MVFsR0dyV1UwOV9vMHRRSFhNOTZmbEt0OWRjSUpyeV9SbFpIaDZaZw?oc=5",
-        "title": "Lubbock County experiencing widespread power outage",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-28T22:22:22.000Z",
         "cat": "cyber",
         "sev": 2,
@@ -438,6 +434,6 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-30T18:10:48.613Z"
+    "updatedAt": "2026-12-31T00:12:11.005Z"
   }
 }
