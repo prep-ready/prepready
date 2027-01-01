@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2027-01-01T11:54:38.369Z",
-    "score": 39,
-    "delta7": 11,
+    "updatedAt": "2027-01-01T20:35:01.062Z",
+    "score": 35,
+    "delta7": 7,
     "ago30": 48,
     "history": [
       48,
@@ -36,14 +36,14 @@
       31,
       30,
       34,
-      39
+      35
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 53,
+        "value": 39,
         "sources": "GDELT · Google News",
         "trend": [
           25,
@@ -53,7 +53,7 @@
           61,
           48,
           61,
-          53
+          39
         ],
         "mode": "auto",
         "raw": [
@@ -86,7 +86,7 @@
           54,
           62,
           82,
-          83
+          59
         ],
         "stale": false
       },
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2027-01-01T11:56:07.666Z",
-    "score": 26,
-    "delta7": -7,
+    "updatedAt": "2027-01-01T20:37:12.919Z",
+    "score": 36,
+    "delta7": 3,
     "ago30": 39,
     "history": [
       39,
@@ -289,14 +289,14 @@
       31,
       32,
       27,
-      26
+      36
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 20,
+        "value": 48,
         "sources": "GDELT · Google News",
         "trend": [
           67,
@@ -306,7 +306,7 @@
           41,
           47,
           24,
-          20
+          48
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           46,
           41,
           46,
-          25
+          48
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 33,
+        "value": 37,
         "sources": "Google News",
         "trend": [
           22,
@@ -375,7 +375,7 @@
           14,
           15,
           35,
-          33
+          37
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           34,
           35,
           55,
-          53
+          58
         ],
         "stale": false
       },
@@ -456,7 +456,7 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 32,
+        "value": 38,
         "sources": "GDELT · Google News",
         "trend": [
           5,
@@ -466,7 +466,7 @@
           40,
           37,
           31,
-          32
+          38
         ],
         "mode": "auto",
         "raw": [
@@ -499,7 +499,7 @@
           63,
           62,
           58,
-          56
+          60
         ],
         "stale": false
       }

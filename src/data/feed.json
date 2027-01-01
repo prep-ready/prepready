@@ -4,6 +4,44 @@
     "sample": false,
     "items": [
       {
+        "at": "2027-01-01T15:55:37.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHZCYVNSVE0yV3BCaFg0RHNhY2lSUkQ2ZEdDc2FZVlktaGJDc3NpUVpCcXR6VXg1WGFVdkVXRWxfMG1nVG9WOHRoSmxVZm5kY2tRdmFaN0pYbUF5bkZqMXlpNkdEZms5Y0ZCalo3WVRxR0Z3aTJERFdENDcwaG1odF9vWEpmdEl6ajctTGVVSEYwQ3BPcDR3a0NEYVU0WXpTczJ0R01GaTU0Zw?oc=5",
+        "title": "To będzie lepszy rok od poprzedniego? Polacy odpowiedzieli w nowym sondażu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T14:56:12.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaVRjenZsUko5ZERxa1Z3YlBsMkQyUGdBUmlrS1QyMldDZDVVeDRlLUtZcmVFSTcwUklYS0FTVUtOaDNyLTNRcXB0Z2d5V1N2WFJlbE9jMW9Jb20tRTJrZXB3ZEtTdjgtc3VwYVVzYUt3akpBVjlseExfZ1E2bDJKQ0EzVmJfeVUxbU1PUlU4MDVjOFNRSE14ZkpnaGVXR05MaWpiTjNHVFo2QlRCcXJiN1lvczlYVnRr?oc=5",
+        "title": "Alert RCB dla 5 województw. Możliwe przerwy w dostawie prądu. „Zachowaj ostrożność”",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2027-01-01T14:46:28.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "WP Wiadomości",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRklkQ0djTDBDSWhqWkJOVWd4dTZ6VzlON3Vtb3pZVC10eS1tMDAxQThkWmNwLXhtRW9DWHFIYXhoYVVsdS0xNk01TjFZSEJxZjlGZTdnLXpWMDFUQlluNk5ETlFCWU9EblJ6M0JxZDdYRXNDT2VwY2tiV29JUDlIMENIWmZMWDhBX3ZkWHN5OERJdGNHUUY2TmtIQ2RnQk93aHBCblYxVTV5dw?oc=5",
+        "title": "Ostrzeżenie przed zagrożeniem w pogodzie. Wydano pilny alert RCB",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
         "at": "2027-01-01T11:42:00.000Z",
         "cat": "weather",
         "sev": 4,
@@ -18,8 +56,8 @@
         "cat": "security",
         "sev": 2,
         "source": "Polskie Radio",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSU40VTBzaUx0M2Fnc0t4aWtIXzdYUkN6TU4tS3RQTTZWRS14ZDRGa3ZkRVJGb29nR3BjRGFXQ21fTmlianhjcURKYUhZb0dCWlJ4d2cwd2hzM2hVMVF2d2hGQ05zYWMxT0VJQS1Hak5OUHVGWGIwd0R2ZFNKSHFzZXR6TjM4TVZ5WVF3WlgtTkZmWFNmNU9mUGhMV3l2cEJDTHpVRmNyeWF1ZWlRbENCbzFiQ3VrQ0s1bGRQTEhjZVExVmIyUHpERGNOQktpX1MtQm13TUpkWDdzZUVsdDhmTUJsQ3hnUQ?oc=5",
-        "title": "Rzecznik MSZ: przekazaliśmy Rosji notę protestacyjną po naruszeniu polskiej przestrzeni powietrznej",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUWFfa1ZQVFhJaU96WGtUdkxKOEg3WndJemZaZHpZRlV1QlFTOWpZdmx1LWFHd21OMEQwODdUU0pMam0yS0RzcWNIa2dZZ0QtNXBoYXBPRFoyN1R4WHlCS3ppbUJaek1GZkVDdG0ybHpvcmZrcmNUTl9mYWYzOVJvM2piS05tWUMxTXNWVThEMmtwczN0Y1ZzRGpQbHBRX1d4NVRqRHJ2V1Y2WVpWN3RFeHNrVFZDa0ZmOGNLX2diMkJOZ2puSjVETzVHV0kwQzRUS1VCQnZaOEprNnR5bl9oWHNLbmJ3WE0?oc=5",
+        "title": "MSZ: przekazaliśmy Rosji notę protestacyjną w związku z naruszeniem polskiej przestrzeni powietrznej",
         "official": false,
         "forYou": ""
       },
@@ -204,58 +242,60 @@
         "title": "\"Putin ma kompleks Polski\". Ekspert o zachowaniu Putina",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T17:17:46.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Rzeczpospolita",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0tfUnhRSDZJbmZYd1NHcVRMQVFIVkFxN3hnZWdBS1dTcElRRVRXWk5hSWtWRU1rTHllZjNRVTBWQ3pXQTZ4clhxZlVmdVRlZlZtbWFjSkpRTzFlaXVKNWkxaHFaUGcyUVlfMTR2cUpxNEdsNmdTZHhoNHBNOHZuWnhRLWs2ckN3YV9vQVlQcW14SkVRbEZrOVhPWEhsY05BUXE5RWVFbV91emd3Nzh5NE01aVJDLVRhS0hfVGNBU3V5WWFpU2RlTS1lWFlXd1U?oc=5",
-        "title": "Francuski generał o zagrożeniu dla Polski. Chce rozważyć przechwytywanie rakiet nad Ukrainą",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
-      },
-      {
-        "at": "2026-12-30T12:44:50.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Polskie Radio 24",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnl5NTA3NFNHLXAzbXZvajBzbFRWQTJpLTZWS3dsQjZhQ2EwdkNqbHdRem04aHJjMUg2LWVjSnN4bG5jOVVWWmd6aFVWQ3M5U1gyMkd5VnlZR1VUSy05YnVhVEFMTkVKNDhmajNBMHJ0VGF5RFNqX2p1aHlZWDlIVmxnQWRfbXVKc2IxZ2hzOU44bDdURURyYlNMWTM?oc=5",
-        "title": "Nowy alert RCB dla wschodniej Polski. \"Reaguj na sygnały alarmowe\"",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
-          "label": "Alert RCB i aplikacja RSO"
-        }
-      },
-      {
-        "at": "2026-12-30T12:41:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEdpck5CRUpwX2lQVkl1OUlPcERwNkdFVEZBQWMwUnd4Y3BTcldxQV96dUEwaWd4RFJ1LU42WWdiOFNmZS0tbmhFb2dNakJHZ09XMWw4dTBMMm5tT25OQjVzd2FTcldvSmcwUDl3clh5V3R3TWJQZ3ZTSjVEQUxzbk9kcmFtbkI3aTBSNTM0Y0JTcFcxdE5maGp2QjBzSWc1N0k5anRpaktabWRLeTlBVUF2ZE1vbWZWSmJaTHh6S2lhVWhzOU1hNXk4aEI?oc=5",
-        "title": "Polskie wojsko reaguje na rosyjski ostrzał Ukrainy. Alerty RCB",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-01T11:54:38.373Z"
+    "updatedAt": "2027-01-01T20:35:01.065Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2027-01-01T11:13:37.000Z",
+        "at": "2027-01-01T20:29:52.000Z",
         "cat": "cyber",
         "sev": 2,
         "source": "1News",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5",
         "title": "Auckland Airport's The Collection Point hit by customer data breach",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T19:45:00.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Jambands.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGhCMU83MHhPTWw3ak9jZUhOclV2am9TeGJlaGZ4VEdhV2w3SlBiWDgwWjUtRHdiY1hidEVsTGp3N3VHLWRxd2VRZjV6LW9PQ2NZMW1PYTlWMklVTlhreTdMVFhKMUJFOWZ5TjlkRjJqaTczcDVyTS1ZeHpPaFo4Z014Mi05NXZ3Vm9acjdBMWZnWnh0M0dOdmRXT2VQWDhhZTZFM2ZoTmxJZE1TZWhBWk9n?oc=5",
+        "title": "Widespread Panic Revisit J.J. Cale Tune after 39 Years, Debut John Lennon Classic on NYE",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T17:57:40.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Forth.News",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UX1doUDJfNFRMRW9UVUg2ZEpaRmFkSVlybmN4TU4ybERQbTg2Z2NBNnp6eHZESnY2d2prQXdmekszZDlyVDNFOGF6Qm9RNzlCRjhRWVBvcGNtWjk0b3F4cC1R?oc=5",
+        "title": "Trump Urges Cold‑War Law Probe After Cuba Strike; Intelligence Finds No Missile Program",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T14:04:53.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UNITED24 Media",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1JJWHpDZDBabHdDUFB0V0taWHdodHNMNFdya2RpVjNCMld0U1FudXFlR1dJMFBHbDVMYnZocVVVdzRoRWwwX1ZrT3ZIbENUdHMyRW41ZFlBSGlrajNkMU41a29ST0JJc3lLSDZwZTdVdmFpUXNZWTNkaE1KdXMxUUw0SnlXay1NMjdWV0x4Ni02STRjdGx0ZlF4N2hwRnlFNDFmbEgtRmZNYldQb3o0aTJvd09IUlBBLVlvT1BnUW1NRWJJZ21Qb0ZVX0FNT2F1c2MwTENkczl4VXlqMEE?oc=5",
+        "title": "Ukraine’s FP-7 Ballistic Missile Is Already Hitting Russia—and 2027 Is Set to Bring Regular Strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T13:17:06.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The Jewish Chronicle",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVBDYjJSTTdva0pQaHNaZ1hTZGpXdlJtVk1xLTk3X3VvLXRqM0VMeldKYUtLRVF6N1ZIaGpwWjlJQVlkUWNpaHk0Ymo0cWdPOFRsSzdheDRKb1FEZTZIZ180czFlZmN1ZEFEQlo2WERxcUZpcUk3bGd3ZEN3NmV4aWM0dVBrVFdYVWs5UzJZVm5iUEtWb2xfbHpzYkszekZlLXNYMGpqeHZQd3l5VGF5dEk0SnZ4dw?oc=5",
+        "title": "Iranian regime warns armed forces are ‘locked and loaded’ and ready for war",
         "official": false,
         "forYou": ""
       },
@@ -310,42 +350,12 @@
         "forYou": ""
       },
       {
-        "at": "2026-12-31T16:05:40.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "UNITED24 Media",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTGdhTEJWcFppaFU3a0NjNHV1eUZHMjFvTkV3aW9zc1QxYTZtSWR0dWVjS1djTHBFZnRzVlZCRTZSUm1TOHZIUU9WQ1lJM2I0RVNCTHNBbjFXN3RzOGdkby1fTmR3Qm4wU1JEcGFKOU04Z1RlbkFkYW5GYmZXQXR6V09wbjh2QWJlU3RSckRoOXFlWENUV3V2MEtUbS1NQzd4UXdPcnhjUzdJRHhpSG96TVI2MHJQaXFyQ1Q4dXBwaEpUbWZ4c2FOTm83aU1aNDhkLUFUMHE5bWdyNDg?oc=5",
-        "title": "Ukraine Rings In New Year With Neptune, Missile That Sank Russia’s Black Sea Fleet Flagship Moskva",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-31T12:33:17.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR3E5c0kzdkhHZWlFaG4zYVBVVWp4ZnZPTEpnUnV0NmhIUGNhNnJEbzJLUVpQQXIzdjRZM0RkMW04YldVNm1SZHVvTkdNd0hTQXVIdU9ESl9hR28?oc=5",
-        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "official": false,
-        "forYou": ""
-      },
-      {
         "at": "2026-12-31T11:20:14.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Breaking News, Latest News and Videos",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
         "title": "Timeline of the FAA nationwide ground stop: How it developed - ABC News",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-31T07:59:57.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "IntelliNews",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc20wRmx5Rk9yaG5FYU9HTC1RQnZHOHo2WS1xUVYtZzYxUzJBZGlWQURUNEhKOWF6NkpzaEtITjIzbFJCTW9IcTRsTFR3VjRHNGRVVGJ4bzF0Y05rajhZU2YtcV9GdnBOcDk0UTVzdW1IdG0xTExCZ2tHR3l1YzNkRU5ZYlVzVGRwd3BPSU9Uc0VKZVhETnhvQUgteVFKdmRQaWoyZVZHX213UFRFZnpockpMc3ZVZWRwc0tDZ2lzOWtQbGFZejN2bG1JNVpBcDJvZzJuQzVRTk96dktSVktfY0x3WkI5TWs?oc=5",
-        "title": "Missile War Monitor: New Year truce quietens the long-range war after Russia's 55-missile barrage and a deadly strike on Lgov",
         "official": false,
         "forYou": ""
       },
@@ -438,18 +448,8 @@
         "title": "Rhode Island Courts Suspend Calendars After Cyberattack",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-29T19:48:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "WVLT",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUtWbGZkeTZvd1UyWkIxMGdPeDJwbUxNUWdTd2ZtMWVKUVpGLUxFWkNKTVJIdzRUZHFzalV6UEdUN2M3SnJDem1UZExjcVc4d1NzYXMwczZtR1dWVVpvYjhZdnVWdWVUMzJnbGtJZHNsQWk5aVh0NjJobWpQMEpUUE1RQ1Qzb2ZZZUl6ektxb3d6MWdxT0JOMmszaVUwMVQ3SUJabA?oc=5",
-        "title": "Two more patients sue East Tennessee hospital over alleged data breach",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-01T11:56:07.667Z"
+    "updatedAt": "2027-01-01T20:37:12.920Z"
   }
 }
