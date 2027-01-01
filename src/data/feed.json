@@ -4,6 +4,40 @@
     "sample": false,
     "items": [
       {
+        "at": "2027-01-01T11:42:00.000Z",
+        "cat": "weather",
+        "sev": 4,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 7 ostrzeżeń meteo, najwyższy stopień 3: Silny wiatr",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2027-01-01T08:45:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSU40VTBzaUx0M2Fnc0t4aWtIXzdYUkN6TU4tS3RQTTZWRS14ZDRGa3ZkRVJGb29nR3BjRGFXQ21fTmlianhjcURKYUhZb0dCWlJ4d2cwd2hzM2hVMVF2d2hGQ05zYWMxT0VJQS1Hak5OUHVGWGIwd0R2ZFNKSHFzZXR6TjM4TVZ5WVF3WlgtTkZmWFNmNU9mUGhMV3l2cEJDTHpVRmNyeWF1ZWlRbENCbzFiQ3VrQ0s1bGRQTEhjZVExVmIyUHpERGNOQktpX1MtQm13TUpkWDdzZUVsdDhmTUJsQ3hnUQ?oc=5",
+        "title": "Rzecznik MSZ: przekazaliśmy Rosji notę protestacyjną po naruszeniu polskiej przestrzeni powietrznej",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T07:27:42.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWE3MzdDWnJ6ZlgyczBfNnVFeS1rTWFMSDRFZFZFRkRqelNtSGxTYzlqb3hsNGQ3YzNNZUNicV9aZU41NC1nZGd1ekdtS2UxMnkzckZFd3J2MHBFYlM2T1FFNTJEM3IwN2hQRHl5ZHFVMThiX0tTcHhodkxFV1gyTml3amtUaHhhU2x4Yk1la0htWVBBcWpnR2UyMXlvYjZhNm5FdTFvMnRfSjBkNHp4blF2ZXYwYUJPT3c?oc=5",
+        "title": "Potężna ulewa tuż przed największym pokazem fajerwerków w historii. Ewakuacja ludzi",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
+          "label": "Plan ewakuacji rodziny"
+        }
+      },
+      {
         "at": "2026-12-31T18:16:04.000Z",
         "cat": "security",
         "sev": 2,
@@ -26,20 +60,6 @@
         "title": "Co spadło pod Hrubieszowem? Polski rząd wysłał notę do Rosji ze zdjęciami",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-31T17:52:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Radio Zet",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmxqbHc1Y1hNZjhidFduTUhsSVp5VHljZ1RiY1E1VllRZFdjNElCOVhVbDVnWV91V2JrWHh0NnlhTVhaMnRIemUtelE1bWM0dkJKODl2ZnJwX1ZkM0VNWE9rTG1GOUdWY1RQamhWNDJnUlA4UnZ5Wm90bXpHMnFjNG14RnpnRHRWTGt2MjlBYlB0RUZmRTJGd2xvcFo2MFAyd21SMEdNS2R0OHNqV0U4bmZ6OExMbjg5Qjh5M3Y1T05OQ3h5?oc=5",
-        "title": "Naruszenie polskiej przestrzeni powietrznej przez drona z Rosji. MSZ reaguje. „Domagamy się”",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/mapa-schronow/",
-          "label": "Mapa schronów"
-        }
       },
       {
         "at": "2026-12-31T17:45:30.000Z",
@@ -133,16 +153,6 @@
       },
       {
         "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
         "cat": "safety",
         "sev": 3,
         "source": "TVP Info",
@@ -154,6 +164,16 @@
           "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
           "label": "Bezpieczeństwo dziecka w szkole"
         }
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-30T20:33:00.000Z",
@@ -222,33 +242,33 @@
         "title": "Polskie wojsko reaguje na rosyjski ostrzał Ukrainy. Alerty RCB",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T12:38:16.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWRzT0dmc0pJLTBuUk1FSzBMNXBKelJhSW9XeGp4QmFwWEdFNUU2WTY4YklpeXc5c0dKSE1LV2ZqczZOQnhqRTVlTllnTURwQ0haNm9YOFhsbEgxY2UtdFJzOVA0cmVta1luS3RMRmV6c3lFNm5McjRpR25MTzR6UVdnOTAwc2t3aTJHVWdB?oc=5",
-        "title": "Odwołano alert. \"Brak zagrożenia\"",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T12:05:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2027-01-01T03:20:10.143Z"
+    "updatedAt": "2027-01-01T11:54:38.373Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2027-01-01T11:13:37.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "1News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5",
+        "title": "Auckland Airport's The Collection Point hit by customer data breach",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T09:37:25.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "GB News",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNEhiWGhDMXBGVXVxNk9vWVIyaUUtVWtvVHMweDREZ2t0Q1czdnBZemFRbTRyZzNHY2xRWW4zQjBWTEZINVN5LUk1QW9QZDVFZk55REJ6SFpYSHFBbE82QllxT1pSc2Y1cXJJbTU5UWs0MmlQdWt5ZHVDcWtaT1JsS0dlQUZ4QzA5MDh0bjVfS05BekZfSmdRYk4tZEg?oc=5",
+        "title": "Britain could suffer nationwide blackouts lasting up to FIVE days and £13bn economic hammer blow",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2027-01-01T02:29:10.000Z",
         "cat": "cyber",
@@ -428,28 +448,8 @@
         "title": "Two more patients sue East Tennessee hospital over alleged data breach",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-29T18:59:16.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Electric Choice",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85OERMckppMnFvX2ZmUnJLVHZWQk1jbm54YjVzcmZsNE9PUEp0ZW9ZWFhDSjVfQy1GNTdxd0YzTkctZGlyZ0Q5YWhTbWlDZ2FMRU9oM2Znd21QdWlaeHJwVFdDZw?oc=5",
-        "title": "Washington, D.C. Power Outages — 10 Without Power",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T02:46:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "NBC News",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
-        "title": "U.S. launches military strike on Cuba",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-01T03:22:22.206Z"
+    "updatedAt": "2027-01-01T11:56:07.667Z"
   }
 }
