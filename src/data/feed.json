@@ -28,6 +28,20 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-31T17:52:00.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Radio Zet",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmxqbHc1Y1hNZjhidFduTUhsSVp5VHljZ1RiY1E1VllRZFdjNElCOVhVbDVnWV91V2JrWHh0NnlhTVhaMnRIemUtelE1bWM0dkJKODl2ZnJwX1ZkM0VNWE9rTG1GOUdWY1RQamhWNDJnUlA4UnZ5Wm90bXpHMnFjNG14RnpnRHRWTGt2MjlBYlB0RUZmRTJGd2xvcFo2MFAyd21SMEdNS2R0OHNqV0U4bmZ6OExMbjg5Qjh5M3Y1T05OQ3h5?oc=5",
+        "title": "Naruszenie polskiej przestrzeni powietrznej przez drona z Rosji. MSZ reaguje. „Domagamy się”",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
         "at": "2026-12-31T17:45:30.000Z",
         "cat": "security",
         "sev": 2,
@@ -106,6 +120,26 @@
           "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
           "label": "Plan ewakuacji rodziny"
         }
+      },
+      {
+        "at": "2026-12-31T08:58:02.000Z",
+        "cat": "safety",
+        "sev": 3,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjdRbHpZemplY0NocmtvRFBMQnhMeU5sRFp1Zy1LNG1YbDhPMC1LdWladHhPY0EzbzRNTExNNktET2NIYmpkZ0JkRmxsVTU3SE8wVzJEYk51Z0w1OGJkTVB0SF84X2VPaVpOM2RBTGphN1JuN2QzYlE5cU1wNHp3Ty1UemdKUDlNbmtuY2tuU0h0UmtkanhmTUlDd1UtQQ?oc=5",
+        "title": "Strzelił w kierunku jadącego BMW. Samochód wjechał do rowu",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-30T20:33:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       },
       {
         "at": "2026-12-30T20:33:00.000Z",
@@ -208,43 +242,33 @@
         "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Silny wiatr",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-30T11:05:54.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WP Wiadomości",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2tCNzdKX2NsV3EwYUlZbG9FYktGM0lidHVQZlEtV2JTSFFjUnlZVHUwcnZKODZsbzBwMVZqLTZoV1hYdDFVV2VmYndDSllOaUZ1SHRpTEVVbmVYREc2STBNQ21nR0VtVDNpMXppeTI1dUY4V1Bnb2JmNG9MQzFTTFF2Ry1MNzV6cWNIM1dRYmpFb3pTemR3RURmNWZSMVFPNWhR?oc=5",
-        "title": "Putin śle wojsko do Królewca. NATO: To tylko pokaz dla mafii",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T10:55:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "CERT Polska",
-        "url": "https://cert.pl/posts/2026/12/CVE-2026-156502/",
-        "title": "Podatność w oprogramowaniu kamery ZKTeco DL-852Q28B-LP",
-        "official": true,
-        "forYou": "Aktualizuj system i aplikacje. Podejrzane SMS-y przekazuj na numer 8080."
-      },
-      {
-        "at": "2026-12-30T09:27:45.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Wiadomości Onet",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWtBNjUtUU5PRExaSGNDZS1ncTBkaDQ5OTN4VnlnQmd3dFBPcVZFSVVYWnR3Sk0takd1OXQyLTctR1hNR0ZhMENqRlQ0NVdjZ29COEpZU2pFbDhRcDZqOFJOS0wwajVQQWh4dVBmS2JtM2FTeEcyQndSYmF2Q0ZUYTFSb3ZPb21CQTl2MWJVdUxaTk90dXNXRTh5Sm1rNVBwMDJEdHNCckdsMzdTQU5mU3dJQWZuaVFyUTVDUXlYb2g?oc=5",
-        "title": "Krzysztof Bosak reaguje na deklarację premiera. \"Nie ma większego znaczenia\"",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T22:20:01.565Z"
+    "updatedAt": "2027-01-01T03:20:10.143Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2027-01-01T02:29:10.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "WLWT",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+        "title": "TriHealth's computer systems breached in cyberattack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2026-12-31T23:52:08.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "The Armidale Express",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjg1bmJQNmlwcVRQdnJsY2ZkdHRVZWJBRm56bFI2eXV6YTJHMzExdE5pUFF2WXlIT09GVmEyWTFoMm5HOW1qYWRzVktUTlFQSmhwME1mUlVRa25RNnF2VDhEZEdpM1l3ZWJOeWtSUDFLcG0tWS0zVmx0Tlo1Q2UwdVZVTWFTNVYzTDBuWk1NUmxWUVdJR1FlbnQ2MGtSbTIyeUdwUU9zTW0xeHdBOE96LQ?oc=5",
+        "title": "Guyra in the dark after storm blacks out region, but New Year's Eve fireworks go on",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2026-12-31T22:09:00.000Z",
         "cat": "cyber",
@@ -276,22 +300,22 @@
         "forYou": ""
       },
       {
+        "at": "2026-12-31T12:33:17.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR3E5c0kzdkhHZWlFaG4zYVBVVWp4ZnZPTEpnUnV0NmhIUGNhNnJEbzJLUVpQQXIzdjRZM0RkMW04YldVNm1SZHVvTkdNd0hTQXVIdU9ESl9hR28?oc=5",
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2026-12-31T11:20:14.000Z",
         "cat": "energy",
         "sev": 2,
         "source": "Breaking News, Latest News and Videos",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGtmU3BzdllUMng4SXBOQzk1TWdnOFRTLUZQNkJManhIb1RQNXFNRWh3b3JNZnlhcVhydlNUa1VCWDc2Z01Lem5vOVZ3eFhKRUt0ZmdjLV9rbTFjRUNjLVJOSTBycmlGbVRZMjRodUhWWVpfaEt1Ny1jUWQybW5kd0U4MVZEYUdZa3dhT0d0NlfSAZYBQVVfeXFMTzhqZl81M2hodnN2dl8xYjFWay01bXNZRnF1aWdTejdKZUxGZ2lWa3pNWldIdlAwMC1YVjhZSUFHaTNHdnozUmZ0YkI0OHZJOFNmRVYtU1BneldYTHZTclZ4d0NZR1ZSdlhMbnJrY3VFd0pGUXNBdEw2T05relZIbFRDbkJ3UGYyNDhwTS1naEt3WDBTR1h3?oc=5",
         "title": "Timeline of the FAA nationwide ground stop: How it developed - ABC News",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-31T11:05:15.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5dGk5MlJBbDlheGRjdm5sRFRKMW9nRGp2UmxnZ2JuS215M21vbEhvRkFsNWk2LXBXWHRONGdxWnBwdmJ5b3pCejk0eHJYUVZvaFJOZk9QaGpEZXJGaXBteEVlZTVnbFJ4UHhUUVZR?oc=5",
-        "title": "Israel braces for possible Iranian missile attacks as Donald Trump weighs new strikes",
         "official": false,
         "forYou": ""
       },
@@ -424,28 +448,8 @@
         "title": "U.S. launches military strike on Cuba",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-28T22:22:22.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "Around Prague",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0dmYUp0QUU4NDFHSXJrVW5TeElHUzBfeW0xRWw5ekExV3JQS3dfZmZib05jSnRqNktMTzc3UFZXUFV6WXBMVG81bldSQ09jWmZCczVJRTgxSEFwSG5OYnpVZF8zRzF3eTdJaDA0MldfRVVjb0g3NERxdUlaVThvWEkyZEVNaG4yZGdsQVhJRFBfV1Ezakc2MzlmTDRza2N3UjhPbHNKbEFuR0N5Nm9wWFdvTkhaNWtLSEFF?oc=5",
-        "title": "What Britain’s Rising Cyberattack Threat Means for Power, Ports and Households",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-28T21:21:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "AP News",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-        "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2026-12-31T22:22:14.705Z"
+    "updatedAt": "2027-01-01T03:22:22.206Z"
   }
 }

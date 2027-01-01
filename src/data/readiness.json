@@ -2,12 +2,11 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2026-12-31T22:20:01.562Z",
-    "score": 34,
-    "delta7": 1,
-    "ago30": 42,
+    "updatedAt": "2027-01-01T03:20:10.139Z",
+    "score": 20,
+    "delta7": -8,
+    "ago30": 48,
     "history": [
-      42,
       48,
       49,
       45,
@@ -36,24 +35,25 @@
       39,
       31,
       30,
-      34
+      34,
+      20
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Konflikt w regionie",
         "weight": 30,
-        "value": 61,
+        "value": 14,
         "sources": "GDELT · Google News",
         "trend": [
-          30,
           25,
           53,
           61,
           61,
           61,
           48,
-          61
+          61,
+          14
         ],
         "mode": "auto",
         "raw": [
@@ -117,8 +117,8 @@
         "trend": [
           25,
           25,
-          25,
           15,
+          25,
           25,
           25,
           25,
@@ -135,12 +135,12 @@
         "value": 30,
         "sources": "IMGW · GDACS",
         "trend": [
-          55,
           30,
           30,
           30,
           30,
           10,
+          30,
           30,
           30
         ],
@@ -175,11 +175,11 @@
         "value": 5,
         "sources": "GDELT · Google News · CERT",
         "trend": [
-          39,
           37,
           30,
           39,
           38,
+          5,
           5,
           5,
           5
@@ -221,7 +221,6 @@
       }
     ],
     "historyDates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -250,17 +249,17 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ]
   },
   "en": {
     "sample": false,
-    "updatedAt": "2026-12-31T22:22:14.704Z",
-    "score": 27,
-    "delta7": 0,
-    "ago30": 23,
+    "updatedAt": "2027-01-01T03:22:22.205Z",
+    "score": 38,
+    "delta7": 5,
+    "ago30": 39,
     "history": [
-      23,
       39,
       24,
       37,
@@ -289,24 +288,25 @@
       40,
       31,
       32,
-      27
+      27,
+      38
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 24,
+        "value": 59,
         "sources": "GDELT · Google News",
         "trend": [
-          41,
           67,
           51,
           55,
           72,
           41,
           47,
-          24
+          24,
+          59
         ],
         "mode": "auto",
         "raw": [
@@ -365,21 +365,20 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 35,
+        "value": 31,
         "sources": "Google News",
         "trend": [
-          32,
           22,
           29,
           19,
           10,
           14,
           15,
-          35
+          35,
+          31
         ],
         "mode": "auto",
         "raw": [
-          54,
           32,
           29,
           30,
@@ -408,7 +407,8 @@
           31,
           34,
           35,
-          55
+          55,
+          50
         ],
         "stale": false
       },
@@ -420,7 +420,7 @@
         "sources": "GDACS",
         "trend": [
           20,
-          20,
+          26,
           26,
           26,
           26,
@@ -456,21 +456,20 @@
         "id": "cyber",
         "name": "Cyber & infrastructure",
         "weight": 15,
-        "value": 31,
+        "value": 35,
         "sources": "GDELT · Google News",
         "trend": [
-          5,
           5,
           37,
           27,
           43,
           40,
           37,
-          31
+          31,
+          35
         ],
         "mode": "auto",
         "raw": [
-          22,
           31,
           29,
           29,
@@ -499,13 +498,13 @@
           60,
           63,
           62,
-          58
+          58,
+          56
         ],
         "stale": false
       }
     ],
     "historyDates": [
-      "2026-12-02",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
@@ -534,7 +533,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ]
   },
   "doomsdayClock": {
