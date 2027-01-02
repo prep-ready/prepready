@@ -2,9 +2,9 @@
   "_comment": "Aktualizuje scripts/update-data.mjs codziennie. pl = Polska, en = świat. Składowe z mode=manual ustawiasz ręcznie.",
   "pl": {
     "sample": false,
-    "updatedAt": "2027-01-02T01:45:42.882Z",
-    "score": 39,
-    "delta7": 4,
+    "updatedAt": "2027-01-02T08:35:45.772Z",
+    "score": 27,
+    "delta7": -8,
     "ago30": 49,
     "history": [
       49,
@@ -36,7 +36,7 @@
       30,
       34,
       35,
-      39
+      27
     ],
     "components": [
       {
@@ -132,7 +132,7 @@
         "id": "weather",
         "name": "Pogoda i żywioły",
         "weight": 15,
-        "value": 81,
+        "value": 31,
         "sources": "IMGW · GDACS",
         "trend": [
           30,
@@ -142,7 +142,7 @@
           30,
           30,
           81,
-          81
+          31
         ],
         "mode": "auto",
         "raw": [],
@@ -172,7 +172,7 @@
         "id": "cyber",
         "name": "Cyber i łączność",
         "weight": 15,
-        "value": 38,
+        "value": 5,
         "sources": "GDELT · Google News · CERT",
         "trend": [
           30,
@@ -182,7 +182,7 @@
           5,
           5,
           5,
-          38
+          5
         ],
         "mode": "auto",
         "raw": [
@@ -255,9 +255,9 @@
   },
   "en": {
     "sample": false,
-    "updatedAt": "2027-01-02T01:47:53.635Z",
-    "score": 37,
-    "delta7": 2,
+    "updatedAt": "2027-01-02T08:37:52.466Z",
+    "score": 32,
+    "delta7": -3,
     "ago30": 24,
     "history": [
       24,
@@ -289,14 +289,14 @@
       32,
       27,
       36,
-      37
+      32
     ],
     "components": [
       {
         "id": "conflict",
         "name": "Global conflict",
         "weight": 30,
-        "value": 50,
+        "value": 45,
         "sources": "GDELT · Google News",
         "trend": [
           51,
@@ -306,7 +306,7 @@
           47,
           24,
           48,
-          50
+          45
         ],
         "mode": "auto",
         "raw": [
@@ -339,7 +339,7 @@
           41,
           46,
           48,
-          51
+          45
         ],
         "stale": false
       },
@@ -365,7 +365,7 @@
         "id": "energy",
         "name": "Power & grid",
         "weight": 15,
-        "value": 38,
+        "value": 19,
         "sources": "Google News",
         "trend": [
           29,
@@ -375,7 +375,7 @@
           15,
           35,
           37,
-          38
+          19
         ],
         "mode": "auto",
         "raw": [
@@ -408,7 +408,7 @@
           35,
           55,
           58,
-          60
+          38
         ],
         "stale": false
       },

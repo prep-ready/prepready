@@ -42,6 +42,16 @@
         }
       },
       {
+        "at": "2027-01-01T11:43:00.000Z",
+        "cat": "weather",
+        "sev": 2,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 6 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
         "at": "2027-01-01T11:42:00.000Z",
         "cat": "weather",
         "sev": 4,
@@ -232,50 +242,60 @@
         "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
         "official": true,
         "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-30T20:07:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "PolsatNews.pl",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFZVekJtSmcwRUtteDlSLV84LXdvQzZ5X2t4R0hKb1pQclg2QmxhdEU5YnY2ZVJjVnJkdkFpMEJFcmR4c0JadWptSS1nZHZ6bFVkQnAtcUxrb3RHZWl1Q2t2VXhzTlMteU1FOWNzdUxhNm5KLWRweUVWTVFGRkJqM2Z2YzhPanJKWDRzVWlpaWJEc3E2NzVXSWxWMXlfQnIta1ZVUHN3b0h5WVdMUF9WVjZVWnQ3T3h2T3c?oc=5",
-        "title": "\"Putin ma kompleks Polski\". Ekspert o zachowaniu Putina",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-02T01:45:42.885Z"
+    "updatedAt": "2027-01-02T08:35:45.776Z"
   },
   "en": {
     "sample": false,
     "items": [
       {
-        "at": "2027-01-02T01:31:31.000Z",
+        "at": "2027-01-02T07:58:41.000Z",
         "cat": "security",
         "sev": 2,
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-        "title": "U.S. and Israel launch major strikes against Iran",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "title": "US, Israel strike Iran in major escalation of 10-month-old war",
         "official": false,
         "forYou": ""
       },
       {
-        "at": "2027-01-02T01:08:30.000Z",
-        "cat": "security",
+        "at": "2027-01-02T07:57:09.000Z",
+        "cat": "cyber",
         "sev": 2,
-        "source": "New York Post",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
-        "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+        "source": "The Stray Ferret",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG96Nnpia0pVdnJ5NU9IN1dJanBDWVpLbTUyeFdaSUc2NDExTDNJcHIzVEFXbHhxZUZwQ1hBTEw3X1p5czV6RkNqX1pQem9DeE5QWmozeFBFRUZHb2NENS1yeGZYQ1lEaWowMWM0X0xPR0d5UkF6XzZCUE9mRVR5U1M3UzA?oc=5",
+        "title": "Harrogate’s Duchy Hospital hit by cyberattack",
         "official": false,
         "forYou": ""
       },
       {
-        "at": "2027-01-02T01:04:50.000Z",
+        "at": "2027-01-02T07:50:13.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+        "title": "US and Israel attack Iran again: What we know so far",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T07:34:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+        "title": "Iran fires missiles in response to new joint US-Israeli attack",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T05:24:29.000Z",
         "cat": "energy",
         "sev": 2,
-        "source": "Arab News",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE9HazJ4eXpJYl9ibjRxS3RzdjNUTzVJeDR3NEFEcE9DenhNVlRCVDh5S2piaW1yMzREalBtWnFKd2VMOW5EVFBHS1l4Tjg5VkNBUVNndkRGRzdkdEtXN1Fsa3JVcGlyU1hSWDY4X3g2dG1IWU9sMVk2Y0hmbV9OYjdlQ2JoMEF5N0VWSm4xcHIzcmVHbGU0S1dBWTB1eUZhRWtQQkhfUlB5ZmdlRnc?oc=5",
-        "title": "Iran experiencing ‘near-total internet blackout’: Netblocks monitor",
+        "source": "Arab Times Kuwait News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjMwVGxlVFJucUtYbFYtRk91WU9Ga3RBVFZEQmhmeUYzeER5N0JyYm5rZU1LaklrMHBySHJITzRqQk1iT0U2SVlsdG10R1EzUk9FX0x1VTdlOFF4OHBNMzhsVEQxUHN4UGUyYVQ5QlYyR1JVREc1RWd4N3d6dTdNRlBkYjk?oc=5",
+        "title": "Near-Total Internet Blackout Across Iran",
         "official": false,
         "forYou": ""
       },
@@ -428,28 +448,8 @@
         "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T15:48:17.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-        "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T14:34:46.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "USA Herald",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yUWZKdV8tMklfTWJWLVZYa2ZaemhIQzBobjU4bU9iMWFNM09rckxtNmx5Y05FdDBoRmtFRG1Tc2x1TWZQb2U3eElSRnU0WTJPWmFEVUtR?oc=5",
-        "title": "Power Grid Emergency: Six Power Plants Hit as Blackout Concerns Grow",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-02T01:47:53.636Z"
+    "updatedAt": "2027-01-02T08:37:52.467Z"
   }
 }
