@@ -4,6 +4,74 @@
     "sample": false,
     "items": [
       {
+        "at": "2027-01-02T15:18:49.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "TVN24",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWVBmWTY0OVFjU1pEanRBbHhTTTZrbmY0VXVSdWQwaDFhdUpJTjM3N3hnbFlaWUxwUGl4SzA1aXpKRW4teWNBQkFKVEE2bzAwNTYzM3VFR2xPUmZpMWttWlZIbjdTT1lhUmhHQjg4UTVNNURTc0VJN2pSX3B1S1ZFUGV4MzdHWUU?oc=5",
+        "title": "Rumunia. Dron zestrzelony przy granicy z Ukrainą",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/mapa-schronow/",
+          "label": "Mapa schronów"
+        }
+      },
+      {
+        "at": "2027-01-02T14:41:44.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTlZSDZxTWc0TzF2VTF4TEZobDNmRFY1bHN4aUxmdS1ieTBGMTY3bFlPY2lyQXVsREFEVXNiYzdlQ0ZCdUxiRWVLczAyWEtkd2Vaa3RiOUMzamViOXV6cUotcTczY296cEJEX2xMeVUtQ09UamFCYzhZeWZkaWdWbEt5MS1QejluUkExOVliaUJhd09fTlYwQ3RVYVpvSmpPSVpv?oc=5",
+        "title": "11 stycznia uderzy potężna śnieżyca. Pokazali, jak zasypie całą Polskę",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T12:54:00.000Z",
+        "cat": "weather",
+        "sev": 3,
+        "source": "IMGW",
+        "url": "https://meteo.imgw.pl/",
+        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 2: Intensywne opady śniegu",
+        "official": true,
+        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
+      },
+      {
+        "at": "2027-01-02T12:47:28.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalFsdnJDSTNERHJLTFBObFl4WW9PUWJCT2hwV2l3MXZSemNDWDdKckQ1TEhsanVPV2JZSWRWZVdTbVBYWTAweFhqaDlZS0gxd2tjcWhQaFA1aFlyUFA4RW4xbGpsbTNXVk9fQ2pydnhMU0RRb1JhTjA2WGhYa25jU3MzNktzZ0NwSVFxYVpzMklFZklfTTl1dF9fcVlmMXNWR21SZl9DOTQ?oc=5",
+        "title": "Polska zbroi się w niespotykanym tempie. \"Za bardzo nam to spowszedniało\"",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T12:46:27.000Z",
+        "cat": "safety",
+        "sev": 2,
+        "source": "Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGYxYWZORHNPYlBCMWhSbXBHdVdlSUJBMjdnOXMzWHZaWTE4S2psWmJHZXBEdmJjVDFxX2F6WnVYYl84bUFjeDZOc3BnT2NRa1pYWVhhVjdobFFrSEVyZ1ZkOEhXSTZaR3doWnkwTG5oUHZuOFJYQWNXdFN2eGxpd3VlWFRISGtxcVN3TU1xSkdEbFpsWVZj?oc=5",
+        "title": "Pilny alert RCB na Podkarpaciu. Nadciągają intensywne opady śniegu",
+        "official": false,
+        "forYou": "",
+        "guide": {
+          "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
+          "label": "Alert RCB i aplikacja RSO"
+        }
+      },
+      {
+        "at": "2027-01-02T11:39:45.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWVBBeVlLbklqNURvaUN0MUEwRFR6d25CTDFpMklqR0pTWkFheUJxWTFTYWRMLWZyN3U5UDZFWmpmYTRqU2RPMVhUN0hSdXVQOHRleFRCdmt5dDRaM3dFQVc3MjN5dFYwR3diOUZpRmd4S3AtSTFTS0hQeTF3cWJZRnRqaHRlampjUW9vT08ydC1PLTlqc2Y4aTBpVE9ub2tyQjFSUkp5bVNIN3FwMTRBSmZYMkZrWFZrRTVGcU0yNk0?oc=5",
+        "title": "Gen. Polko ostrzega przed skutkami wojny z Iranem. Mówi o dostawach broni i działaniach Rosji",
+        "official": false,
+        "forYou": ""
+      },
+      {
         "at": "2027-01-01T15:55:37.000Z",
         "cat": "safety",
         "sev": 2,
@@ -174,81 +242,53 @@
           "href": "/pl/poradniki/alert-rcb-i-aplikacja-rso/",
           "label": "Alert RCB i aplikacja RSO"
         }
-      },
-      {
-        "at": "2026-12-31T09:09:46.000Z",
-        "cat": "safety",
-        "sev": 2,
-        "source": "Policja.pl",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVFdVLXpwQ3BXZDcxNFJzcDNUWVJvand4dU1STE5yWnlCbHg3WXdya3RhZXVTZEJfeDhmcW9YejFiekRITGctSlhlbGh6V3hBeU5YNkw5UEtPTTZMUXZrWlFObDEwWFBtSW94cnFOMjc3Q0hQXzdsYXNxZ21mRmJqWFFLanA5aUZTT0V4UTA4UnVTanRBZE1CdzAwWUt2TnBk?oc=5",
-        "title": "Groźny pożar i skuteczna ewakuacja mieszkańców bloku",
-        "official": true,
-        "forYou": "Słuchaj poleceń służb, weź plecak ewakuacyjny, dokumenty i leki. Nie wracaj, dopóki służby nie odwołają ewakuacji.",
-        "guide": {
-          "href": "/pl/poradniki/plan-ewakuacji-rodziny/",
-          "label": "Plan ewakuacji rodziny"
-        }
-      },
-      {
-        "at": "2026-12-31T08:58:02.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVN24",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRjdRbHpZemplY0NocmtvRFBMQnhMeU5sRFp1Zy1LNG1YbDhPMC1LdWladHhPY0EzbzRNTExNNktET2NIYmpkZ0JkRmxsVTU3SE8wVzJEYk51Z0w1OGJkTVB0SF84X2VPaVpOM2RBTGphN1JuN2QzYlE5cU1wNHp3Ty1UemdKUDlNbmtuY2tuU0h0UmtkanhmTUlDd1UtQQ?oc=5",
-        "title": "Strzelił w kierunku jadącego BMW. Samochód wjechał do rowu",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "safety",
-        "sev": 3,
-        "source": "TVP Info",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWC1oYlRubXhPNlh5M3Q5WkVRUzhGam1tSkpWY3ljNVFpN0lpOUdHZ0RpMXk4eG5pTUJvYnpaSzBfUm5ZanRHNlpLU1E4N0xkb1EzTkNEbXdOb1VPLVhOeE9MaDRhSXJqRmUxdVZIdktGSzA4Q3B2YXhfeFhjdFgtVi1Nazh5OXFBMldiT3BqRnU3NWpKemRZVE9HNzNSSUx1cGxtXzFXQVYwZndXTlBBV3FlYzZfWHM0eHAzWUszMkpFdkpRaWhpbzhCOVFIZDdaRzFwRV9uLTlEYnRfZ3Y0?oc=5",
-        "title": "Krwawy atak w szkole. 14-latka miała kierować nożownikiem",
-        "official": false,
-        "forYou": "",
-        "guide": {
-          "href": "/pl/poradniki/bezpieczenstwo-dziecka-w-szkole/",
-          "label": "Bezpieczeństwo dziecka w szkole"
-        }
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 1 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 2 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
-      },
-      {
-        "at": "2026-12-30T20:33:00.000Z",
-        "cat": "weather",
-        "sev": 2,
-        "source": "IMGW",
-        "url": "https://meteo.imgw.pl/",
-        "title": "IMGW: 3 ostrzeżeń meteo, najwyższy stopień 1: Intensywne opady deszczu",
-        "official": true,
-        "forYou": "Sprawdź ostrzeżenie dla swojego powiatu, naładuj telefon, zabezpiecz rzeczy na zewnątrz."
       }
     ],
-    "updatedAt": "2027-01-02T08:35:45.776Z"
+    "updatedAt": "2027-01-02T15:55:23.231Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2027-01-02T15:43:54.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+        "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T15:34:27.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "TechStory",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOalpMOU9SZkR4YTBCWjlYWmg4cVk5YnAwUGNKRHZIak9Qb0VSenlfQXdDcExaZlNEMnNDb2p5YXdwLTlxbnBHWUU3ZjgxWE00OGkwUG1fNUtEbWRMMU1kSjlydVBLeVhoSm02QTB6UWc4QjU5ZXhEWlJkY2FOdl9uRGNvQ1ljREtueEtPSGVaek5Sd3BubnZLdg?oc=5",
+        "title": "Iran Faces Near-Total Internet Blackout Amid Renewed US-Israeli Strikes",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T14:44:54.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T11:01:41.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Daily Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNblJUYlNNSy1pRWNyZTFtRGUxaUdwSmVNMVRTVnA2UUdxUFBUTjZkZGF0TkVjTExmN1AxWmpQOXVOaVlrRnN2NnpnWTBaNm1MMl9lc3BKcVdobTZ5eVlJLXBwNEhJbUhHY3ViVXpDZmY3NGhNOFh5N1NCRGJENUtWY1Y2QjA2a1ZyN0d5dTN3?oc=5",
+        "title": "SBP orders banks to compensate cyberattack victims",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2027-01-02T07:58:41.000Z",
         "cat": "security",
@@ -286,16 +326,6 @@
         "source": "Al Jazeera",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
         "title": "Iran fires missiles in response to new joint US-Israeli attack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2027-01-02T05:24:29.000Z",
-        "cat": "energy",
-        "sev": 2,
-        "source": "Arab Times Kuwait News",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjMwVGxlVFJucUtYbFYtRk91WU9Ga3RBVFZEQmhmeUYzeER5N0JyYm5rZU1LaklrMHBySHJITzRqQk1iT0U2SVlsdG10R1EzUk9FX0x1VTdlOFF4OHBNMzhsVEQxUHN4UGUyYVQ5QlYyR1JVREc1RWd4N3d6dTdNRlBkYjk?oc=5",
-        "title": "Near-Total Internet Blackout Across Iran",
         "official": false,
         "forYou": ""
       },
@@ -418,38 +448,8 @@
         "title": "Timeline of the FAA nationwide ground stop: How it developed - ABC News",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T22:20:49.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "NewsCord",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ3FlLS11ZkRnMHNrdXBCX1hBR2thMWMtcUNVQzE0R0Zmbi14NWQzSzRaWWU2UE1QWjQ3YWlWMl9sVFQ3VlRZeDVjcWQtSXV5MHN3TW5CaHlHQ1dHdEx6ZHJFZEM1QmJJY0pPckJ5WXozRUdici1QeWhPVnByb0pteUVOUHo4dDI0TG9DZzBBdUdobnJRcXRJdVpMWXVDZ0tqTHFtbmxyS3hMb1R0c0djbEhlRXlPM1RlbWYyclQySG1wYlRuaGc2NHJkRmltSjIwamFmdFNlZTFBUnhTR3RlTEMybl9xYTFLYXc?oc=5",
-        "title": "Microsoft AI Chief Predicts Rogue AI Data-Center Incident and Infrastructure Cyberattack in 2027: 13 outlets compared",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T18:24:48.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "DD News",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ092N1lQbEJ2SEw1UkNDYmVSVm9vM3FpS3Fxd3I0R3loeUdlTnBYM21OTXpCbzRiNkhFaTZGNVc4ckN1dHNiajRzT1BKOHpNd1dfTTlfU0l6Z0lHVWdfX1BoNU12QjNnbEktNVFLWjE0MjFlbkhnWDQ4UlFrWU04a3pIWTRQVHZjelNoMVFmQ3laVW1WNEgwTWpDa0x1RGhNaG1EdFlPaEJCVEZ4NTFsMV84cHdIQjg?oc=5",
-        "title": "Iran says it turns back US warship from Strait of Hormuz, US official denies missile strike",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T17:43:00.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
-        "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-02T08:37:52.467Z"
+    "updatedAt": "2027-01-02T15:57:29.918Z"
   }
 }
