@@ -244,11 +244,51 @@
         "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-01T20:35:01.065Z"
+    "updatedAt": "2027-01-02T01:45:42.885Z"
   },
   "en": {
     "sample": false,
     "items": [
+      {
+        "at": "2027-01-02T01:31:31.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "Axios",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
+        "title": "U.S. and Israel launch major strikes against Iran",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T01:08:30.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "New York Post",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
+        "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T01:04:50.000Z",
+        "cat": "energy",
+        "sev": 2,
+        "source": "Arab News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE9HazJ4eXpJYl9ibjRxS3RzdjNUTzVJeDR3NEFEcE9DenhNVlRCVDh5S2piaW1yMzREalBtWnFKd2VMOW5EVFBHS1l4Tjg5VkNBUVNndkRGRzdkdEtXN1Fsa3JVcGlyU1hSWDY4X3g2dG1IWU9sMVk2Y0hmbV9OYjdlQ2JoMEF5N0VWSm4xcHIzcmVHbGU0S1dBWTB1eUZhRWtQQkhfUlB5ZmdlRnc?oc=5",
+        "title": "Iran experiencing ‘near-total internet blackout’: Netblocks monitor",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-02T00:59:15.000Z",
+        "cat": "security",
+        "sev": 2,
+        "source": "UkrMedia News",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1U5WHlHM3lVdEtNZnQzX19mZHA5ZWdFaW1XbWFIek9xbEdRTFFLVVRlMk9RREQtQ0pUYXpOTDVCcHBMbGZ2NjRPT2c2dk1CWUgwUm93NFJxRi1sQmdDcjR1RUZOZm8wdEoxd00wM2ZVQzcxeUhfUlVmMU5aV0R4ajc0X2FkZmk5?oc=5",
+        "title": "Missile attacks hit Dubai and Bahrain amid regional war",
+        "official": false,
+        "forYou": ""
+      },
       {
         "at": "2027-01-01T20:29:52.000Z",
         "cat": "cyber",
@@ -266,6 +306,16 @@
         "source": "Jambands.com",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGhCMU83MHhPTWw3ak9jZUhOclV2am9TeGJlaGZ4VEdhV2w3SlBiWDgwWjUtRHdiY1hidEVsTGp3N3VHLWRxd2VRZjV6LW9PQ2NZMW1PYTlWMklVTlhreTdMVFhKMUJFOWZ5TjlkRjJqaTczcDVyTS1ZeHpPaFo4Z014Mi05NXZ3Vm9acjdBMWZnWnh0M0dOdmRXT2VQWDhhZTZFM2ZoTmxJZE1TZWhBWk9n?oc=5",
         "title": "Widespread Panic Revisit J.J. Cale Tune after 39 Years, Debut John Lennon Classic on NYE",
+        "official": false,
+        "forYou": ""
+      },
+      {
+        "at": "2027-01-01T18:39:01.000Z",
+        "cat": "cyber",
+        "sev": 2,
+        "source": "Gizmo Times",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWlvUW9LSjRTUTFwVDh2aFhVcWNNUXJ5RThGNjJTUmlZSUlyWWhfRmszX0lFUDMzckthQ1VDMlNDVWJPWDFSaG9tdFhFSXg3QVBnS1d5eEZ6dUxPM291MjZLTGloQXFrZlN2cWJyRDZLbHBtUGxzQWphd1pzWlFQUnV2NXZfSXBacHVIVE80ai1Zc3hKeEdZbkw1dGEyZw?oc=5",
+        "title": "UK’s Circle Health Group hit by cyberattack; hospitals remain open amid booking and records disruption",
         "official": false,
         "forYou": ""
       },
@@ -326,16 +376,6 @@
         "source": "The Armidale Express",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjg1bmJQNmlwcVRQdnJsY2ZkdHRVZWJBRm56bFI2eXV6YTJHMzExdE5pUFF2WXlIT09GVmEyWTFoMm5HOW1qYWRzVktUTlFQSmhwME1mUlVRa25RNnF2VDhEZEdpM1l3ZWJOeWtSUDFLcG0tWS0zVmx0Tlo1Q2UwdVZVTWFTNVYzTDBuWk1NUmxWUVdJR1FlbnQ2MGtSbTIyeUdwUU9zTW0xeHdBOE96LQ?oc=5",
         "title": "Guyra in the dark after storm blacks out region, but New Year's Eve fireworks go on",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-31T22:09:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "BeritaJejaring.co.id",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fTzR0eml1d01ZaERTaWNpRlFYOWRTckRNeG1ZdUx3U0xia08wbHQwNU1kR0NTMzY0azF2cnpWU1Z6Z2ZyRWhzV1UxRmZIT05HWXNIMW1vNFZXLURvZkdfMkhyRUdSdTFuT2dwLWdSLV9MZmhIWkVkdU5sVkVOTjA?oc=5",
-        "title": "Circle Health Group Shuts Down IT Systems After Cyberattack",
         "official": false,
         "forYou": ""
       },
@@ -408,48 +448,8 @@
         "title": "Power Grid Emergency: Six Power Plants Hit as Blackout Concerns Grow",
         "official": false,
         "forYou": ""
-      },
-      {
-        "at": "2026-12-30T14:04:46.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "MLQ.ai",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFZjLUg4aXVjUnZybXljUDFwVnBXZXJlaTFMN2d5OF95OVhRZVhJSXhNTUhfY2NPei1FOEhTb0NTN2NlQVg0d29MMU9BSnIzNTRueWRjdUM2MWRfdkt2Yks2SXZmR1pMb3lVSVhwOHhNU0xnaDVQZ2hMV0dwNk1SVjMxM2k4YjNFbGNXbHB4c1VmNTA?oc=5",
-        "title": "Slovakia's Government Office takes services offline after cyberattack",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T13:07:28.000Z",
-        "cat": "security",
-        "sev": 2,
-        "source": "WKBN.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0FMbjk0Nno0dkF2V2tJdGI2cTRiY2JJcnFSb04wcjRXdUp0R1lMVmtpZ0locG9NVmJ4RDlBcU52NUdPTnBxMlNTa0FtOGo4bGFtVUpnU3I5ZzgzYVpfWDVsWmZkVmhUcTRSeDZvQ1JiSkFYeGdyUmhEdllnT1JoRG9BNkpjcGJYckx3QVBUYlNpcmUxWFZyRl9MY05VdGEzVzRBc1pSU1M4WDhnd1dVemxRRGpJbzlZM2RneU5OYnA4Z1cxd0JaUlRn0gHPAUFVX3lxTFBjT2pDWWNUb3p3bGtuUVNXWlduX1RjUDY2T1l0ZWp1ODZjZEphcndWU1J3SmlQMEZqUVM5NTlDaVIxY3g1VHRqd1o2QTRRNl9ieVhwQVZZSzQxb3Z3TlE4TDZXdmQxY005alBsZk52aDFZdUpLdWhVOElVUjdMX2Y3cTlMR1VwRG1aQ0kwczNhUjV0YXpQeTBuMFVpVWtYQ0g1a2dpNk03SEJFMjBaS2twYTVSNG1VQjhxMzd0aHhNUV9aYXRfemRXNDAzclQxYw?oc=5",
-        "title": "Russia and Ukraine begin final stage of their largest prisoner of war swap, Russian media say",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-30T09:32:29.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "The Week",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOUhkZmFkYlZ4YWpjTXdza3VtdGR6SHFRSkJTN3BfeTE5cjFlRHJBOHRvYkg1S3VDUndmdm1Ya2tWYm1sWHY3YkVleTk2UmxQb1ZkZzFUQnZhVW9lZGtMWi1wWmRWbUtHZ0U5OUEtcWc2YTJIZDZVSWNMYl9KZXdMVlJ0bzVPZTZqYzNUMlRtdjJncUlJV3JKblZScFJORGZwNnBuaDM0Xy1IYXNZaTdtYnl5VkwzaHhLQnRGNWo1aEZoT3PSAcgBQVVfeXFMTzlkMnlDcFBGNXo3d1huYl9nSkl5VFZ4YUtUQTkyMzNyaDFGRHRudXNYYWZKNU9UR2lHRXlIT2ZMR1pMT1MzWUVXMklTZFc2UFd0MWQwaU9oLUowVUFSelNPUHNoWjlIaUYtYy1fLTMzcVNHS0dLa1VvSU1xcGlIUG43MGcxUDZZZURzd1RubXVHQlp5bWk3MWY1XzVjWS1TSTZHX0Q2UWdfTVZucjRqZUZKV05zZmQzZW1JUV9rUTFnZUVyR3pWMGU?oc=5",
-        "title": "OPINION | Cyberattack wave exposes cracks in India’s banking infrastructure",
-        "official": false,
-        "forYou": ""
-      },
-      {
-        "at": "2026-12-29T22:21:00.000Z",
-        "cat": "cyber",
-        "sev": 2,
-        "source": "cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LbEJkZlVtMEJ1OE5OZ2o3UV9CMkdxN1hZZklnMFI2ZElUQnNKMERObnp6NWdvei02ZzhGZklkcEN6STVmYmM2Q0o3Yk9VRFJxREg3akdrU3RfUmYwazdXUmFIbUY?oc=5",
-        "title": "Rhode Island Courts Suspend Calendars After Cyberattack",
-        "official": false,
-        "forYou": ""
       }
     ],
-    "updatedAt": "2027-01-01T20:37:12.920Z"
+    "updatedAt": "2027-01-02T01:47:53.636Z"
   }
 }
